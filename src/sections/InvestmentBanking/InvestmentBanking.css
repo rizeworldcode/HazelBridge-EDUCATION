@@ -1,0 +1,656 @@
+/* Eduvera-inspired architectural layouts for the Investment Banking page */
+
+/* 1. Offerings Split + Sticky Course Features Sidebar */
+.ib-offerings {
+  padding-block: 6rem 6.5rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(
+    to right,
+    rgba(6, 33, 71, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+}
+
+.ib-offerings__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) 360px;
+  align-items: start;
+  gap: 2.75rem;
+}
+
+.ib-offerings__title {
+  margin-top: 0.75rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 0.9rem;
+}
+
+.ib-offerings__subtitle {
+  font-size: 0.98rem;
+  color: var(--color-muted);
+  line-height: 1.66;
+  max-width: 600px;
+  margin-bottom: 2.35rem;
+}
+
+.ib-offerings__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.ib-offerings__tile {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.05rem 1.15rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.1);
+  border-left: 4px solid #e59208;
+  box-shadow: 0 14px 30px -24px rgba(6, 33, 71, 0.22);
+}
+
+.ib-offerings__check {
+  color: #e59208;
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.ib-offerings__item-text {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1.35;
+}
+
+.ib-sidebar {
+  position: sticky;
+  top: 96px;
+}
+
+.ib-sidebar__card {
+  padding: 2.2rem 1.9rem;
+  border-radius: 6px;
+  background-color: #08234a;
+  border-top: 5px solid #e59208;
+  color: #ffffff;
+  box-shadow: 0 28px 54px -28px rgba(4, 20, 43, 0.55);
+}
+
+.ib-sidebar__title {
+  font-family: var(--font-sans);
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: #ffffff;
+  margin-bottom: 0.45rem;
+}
+
+.ib-sidebar__meta {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #fcd378;
+  line-height: 1.5;
+  padding-bottom: 1.35rem;
+  margin-bottom: 1.35rem;
+  border-bottom: 1px solid rgba(255, 244, 222, 0.14);
+}
+
+.ib-sidebar__section {
+  margin-bottom: 1.65rem;
+}
+
+.ib-sidebar__label {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #fcd378;
+  margin-bottom: 0.85rem;
+}
+
+.ib-sidebar__features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.ib-sidebar__feature {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.88rem;
+  color: #fff4de;
+}
+
+.ib-sidebar__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #e59208;
+  flex-shrink: 0;
+}
+
+.ib-sidebar__phone-box {
+  padding: 1.05rem 1.15rem;
+  border-radius: 6px;
+  background-color: rgba(255, 244, 222, 0.08);
+  border: 1px solid rgba(255, 244, 222, 0.16);
+  margin-bottom: 1.25rem;
+}
+
+.ib-sidebar__phone-title {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: rgba(255, 244, 222, 0.78);
+  margin-bottom: 0.4rem;
+}
+
+.ib-sidebar__phone-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.ib-sidebar__phone-link:hover {
+  color: #fcd378;
+}
+
+.ib-sidebar__socials {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.ib-sidebar__social-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  background-color: rgba(255, 244, 222, 0.08);
+  border: 1px solid rgba(255, 244, 222, 0.22);
+  color: #fff4de;
+  display: grid;
+  place-items: center;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.ib-sidebar__social-btn:hover {
+  background-color: #e59208;
+  border-color: #e59208;
+  color: #ffffff;
+}
+
+/* 2. What Sets GradeLearner Apart — 4-Column Staircase Cards */
+.ib-apart {
+  padding-block: 6rem 8rem;
+  background-color: #ffffff;
+}
+
+.ib-apart__header {
+  max-width: 720px;
+  margin-bottom: 3.5rem;
+}
+
+.ib-apart__title {
+  margin-top: 0.75rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+}
+
+.ib-apart__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.35rem;
+}
+
+.ib-apart__card {
+  min-height: 245px;
+  padding: 2rem 1.65rem;
+  border-radius: 6px;
+  background-color: #fff4de;
+  border: 1px solid rgba(6, 33, 71, 0.1);
+  border-top: 4px solid #e59208;
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+  transition: transform 0.24s var(--ease-framer);
+}
+
+.ib-apart__card:nth-child(even) {
+  margin-top: 2.5rem;
+  background-color: #062147;
+  color: #ffffff;
+}
+
+.ib-apart__card:hover {
+  transform: translateY(-4px);
+}
+
+.ib-apart__num {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 2.25rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: #e59208;
+  line-height: 1;
+  margin-bottom: 1.2rem;
+}
+
+.ib-apart__card-title {
+  font-family: var(--font-sans);
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.65rem;
+}
+
+.ib-apart__card:nth-child(even) .ib-apart__card-title {
+  color: #ffffff;
+}
+
+.ib-apart__card-desc {
+  font-size: 0.86rem;
+  color: var(--color-muted);
+  line-height: 1.65;
+}
+
+.ib-apart__card:nth-child(even) .ib-apart__card-desc {
+  color: rgba(255, 244, 222, 0.84);
+}
+
+/* 3. Languages and Tools Covered */
+.ib-tools {
+  padding-block: 6rem 6.5rem;
+  background-color: #061b3a;
+  background-image:
+    radial-gradient(circle at 86% 24%, rgba(229, 146, 8, 0.24), transparent 42%),
+    linear-gradient(to right, rgba(255, 244, 222, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 140px 100%;
+  color: #ffffff;
+}
+
+.ib-tools__header {
+  max-width: 720px;
+  margin-bottom: 3.25rem;
+}
+
+.ib-tools__eyebrow {
+  color: #fcd378;
+}
+
+.ib-tools__title {
+  margin-top: 0.75rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  color: #ffffff;
+}
+
+.ib-tools__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.ib-tools__card {
+  padding: 1.65rem 1.45rem;
+  border-radius: 6px;
+  background-color: rgba(255, 244, 222, 0.08);
+  border: 1px solid rgba(255, 244, 222, 0.16);
+  border-top: 4px solid #e59208;
+}
+
+.ib-tools__cat {
+  display: block;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #fcd378;
+  margin-bottom: 0.55rem;
+}
+
+.ib-tools__name {
+  font-family: var(--font-sans);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.35;
+}
+
+/* 4. Testimonials */
+.ib-testimonials {
+  padding-block: 6rem 6.5rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(
+    to right,
+    rgba(6, 33, 71, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+}
+
+.ib-testimonials__header {
+  max-width: 720px;
+  margin-bottom: 3.25rem;
+}
+
+.ib-testimonials__title {
+  margin-top: 0.75rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 0.85rem;
+}
+
+.ib-testimonials__subtitle {
+  font-size: 0.96rem;
+  color: var(--color-muted);
+  line-height: 1.66;
+}
+
+.ib-testimonials__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.ib-testimonials__card {
+  padding: 2rem 1.8rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.ib-testimonials__author {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 1.25rem;
+}
+
+.ib-testimonials__avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 0.85rem;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.ib-testimonials__name {
+  font-family: var(--font-sans);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.ib-testimonials__role {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #e59208;
+}
+
+.ib-testimonials__quote {
+  font-size: 0.9rem;
+  color: var(--color-muted);
+  line-height: 1.68;
+}
+
+/* 5. Still Have Questions + Contact Us Form */
+.ib-contact {
+  padding-block: 6rem 6.5rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(
+    to right,
+    rgba(6, 33, 71, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+  border-top: 1px solid rgba(6, 33, 71, 0.12);
+}
+
+.ib-contact__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.2fr);
+  align-items: start;
+  gap: 2.5rem;
+}
+
+.ib-contact__info {
+  padding: 2.5rem 2.25rem;
+  border-radius: 6px;
+  background-color: #08234a;
+  border-top: 5px solid #e59208;
+  color: #ffffff;
+  box-shadow: 0 26px 52px -28px rgba(4, 20, 43, 0.55);
+}
+
+.ib-contact__eyebrow {
+  color: #fcd378;
+}
+
+.ib-contact__title {
+  margin-top: 0.75rem;
+  font-family: var(--font-sans);
+  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: #ffffff;
+  margin-bottom: 0.9rem;
+}
+
+.ib-contact__subtitle {
+  font-size: 0.94rem;
+  color: rgba(255, 244, 222, 0.84);
+  line-height: 1.65;
+  margin-bottom: 1.75rem;
+}
+
+.ib-contact__call-box {
+  padding: 1.15rem 1.25rem;
+  border-radius: 6px;
+  background-color: rgba(255, 244, 222, 0.08);
+  border: 1px solid rgba(255, 244, 222, 0.16);
+  margin-bottom: 1.65rem;
+}
+
+.ib-contact__call-label {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #fcd378;
+  margin-bottom: 0.4rem;
+}
+
+.ib-contact__call-number {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.ib-contact__call-number:hover {
+  color: #fcd378;
+}
+
+.ib-contact__page-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.85rem 1.45rem;
+  border-radius: 6px;
+  background-color: rgba(255, 244, 222, 0.12);
+  border: 1px solid rgba(255, 244, 222, 0.26);
+  color: #fff4de;
+  font-size: 0.86rem;
+  font-weight: 700;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.ib-contact__page-link:hover {
+  background-color: #e59208;
+  border-color: #e59208;
+  color: #ffffff;
+}
+
+.ib-contact__form-card {
+  padding: 2.35rem 2.45rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 24px 48px -28px rgba(6, 33, 71, 0.24);
+}
+
+.ib-contact__form-title {
+  font-family: var(--font-sans);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 1.5rem;
+}
+
+.ib-contact__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.ib-contact__row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.ib-contact__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.ib-contact__label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.ib-contact__input,
+.ib-contact__textarea {
+  width: 100%;
+  padding: 0.78rem 0.95rem;
+  border-radius: 6px;
+  border: 1px solid rgba(6, 33, 71, 0.18);
+  background-color: #fffaf2;
+  font-family: inherit;
+  font-size: 0.88rem;
+  color: var(--color-ink);
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+}
+
+.ib-contact__input:focus,
+.ib-contact__textarea:focus {
+  outline: none;
+  background-color: #ffffff;
+  border-color: #e59208;
+  box-shadow: 0 0 0 3px rgba(229, 146, 8, 0.14);
+}
+
+.ib-contact__textarea {
+  min-height: 112px;
+  resize: vertical;
+}
+
+.ib-contact__success {
+  padding: 0.95rem 1.1rem;
+  border-radius: 6px;
+  background-color: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.ib-contact__submit {
+  width: 100%;
+  padding: 0.95rem 1.5rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 1040px) {
+  .ib-offerings__layout,
+  .ib-contact__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ib-sidebar {
+    position: static;
+  }
+
+  .ib-apart__grid,
+  .ib-tools__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ib-apart__card:nth-child(even) {
+    margin-top: 0;
+  }
+
+  .ib-testimonials__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .ib-offerings,
+  .ib-apart,
+  .ib-tools,
+  .ib-testimonials,
+  .ib-contact {
+    padding-block: 4.25rem;
+  }
+
+  .ib-offerings__grid,
+  .ib-apart__grid,
+  .ib-tools__grid,
+  .ib-contact__row {
+    grid-template-columns: 1fr;
+  }
+
+  .ib-apart__card {
+    min-height: auto;
+  }
+
+  .ib-contact__form-card {
+    padding: 1.5rem;
+  }
+}

@@ -1,0 +1,38 @@
+export const TRANSFORMATION_PATHS = [
+  {
+    id: 'corporate-leader',
+    startTitle: 'Corporate Leader',
+    startSub: 'C-suite · Senior Executive',
+    pathwayTitle: 'Doctor of Business Administration',
+    pathwaySub: 'Applied research · Executive doctorate',
+    outcomeTitle: 'Industry Authority',
+    outcomeSub: 'Board credibility · Academic standing',
+  },
+  {
+    id: 'founder',
+    startTitle: 'Founder',
+    startSub: 'Entrepreneur · Innovator',
+    pathwayTitle: 'Honorary Doctorate',
+    pathwaySub: 'Institutional recognition · Formal distinction',
+    outcomeTitle: 'Recognised Thought Leader',
+    outcomeSub: 'Public credibility · Keynote speaker',
+  },
+  {
+    id: 'senior-professional',
+    startTitle: 'Senior Professional',
+    startSub: 'Specialist · Domain Expert',
+    pathwayTitle: 'Doctor of Philosophy',
+    pathwaySub: 'Original research · Scholarly contribution',
+    outcomeTitle: 'Research Contributor',
+    outcomeSub: 'Published scholar · Academic identity',
+  },
+  {
+    id: 'consultant',
+    startTitle: 'Consultant',
+    startSub: 'Adviser · Independent Expert',
+    pathwayTitle: 'Academic Recognition',
+    pathwaySub: 'Doctoral or honorary · Verified distinction',
+    outcomeTitle: 'Global Credibility',
+    outcomeSub: 'Premium positioning · International standing',
+  },
+];

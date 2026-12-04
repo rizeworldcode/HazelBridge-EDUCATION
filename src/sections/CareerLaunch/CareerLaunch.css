@@ -1,0 +1,90 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.career-launch {
+  padding-block: 5.5rem 6rem;
+  background-color: #ffffff;
+}
+
+.career-launch__header {
+  max-width: 740px;
+  margin-bottom: 3.25rem;
+}
+
+.career-launch__eyebrow {
+  color: #b7860b;
+}
+
+.career-launch__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 1rem;
+}
+
+.career-launch__lead {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  margin-bottom: 0.85rem;
+}
+
+.career-launch__note {
+  color: var(--color-primary);
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.career-launch__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.career-launch__card {
+  padding: 1.5rem 1.35rem;
+  border-radius: 6px;
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.career-launch__card:hover {
+  border-color: rgba(212, 162, 76, 0.55);
+  box-shadow: var(--shadow-card);
+}
+
+.career-launch__icon {
+  color: #b7860b;
+  display: inline-grid;
+  place-items: center;
+  margin-bottom: 0.85rem;
+}
+
+.career-launch__card-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.5rem;
+}
+
+.career-launch__card-desc {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+  .career-launch__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .career-launch {
+    padding-block: 4rem;
+  }
+
+  .career-launch__grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,75 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.doc-exp {
+  padding-block: 5.5rem 6rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+
+.doc-exp__header {
+  max-width: 740px;
+  margin-bottom: 3.25rem;
+}
+
+.doc-exp__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 1rem;
+}
+
+.doc-exp__subtitle {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.doc-exp__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.doc-exp__card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.5rem 1.6rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.doc-exp__icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: var(--color-pill-bg);
+  color: var(--color-primary);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.doc-exp__card-title {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.4rem;
+}
+
+.doc-exp__card-desc {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+@media (max-width: 780px) {
+  .doc-exp {
+    padding-block: 4rem;
+  }
+
+  .doc-exp__grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,115 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.doc-journey {
+  padding-block: 5.5rem 6rem;
+  background-color: #ffffff;
+}
+
+.doc-journey__header {
+  max-width: 740px;
+  margin-bottom: 3.5rem;
+}
+
+.doc-journey__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 1rem;
+}
+
+.doc-journey__subtitle {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.doc-journey__columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3rem;
+  max-width: 980px;
+  margin-inline: auto;
+}
+
+.doc-journey__phase-pill {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.72rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.doc-journey__phase-pill--blue {
+  background-color: #eef4ff;
+  color: #e59208;
+}
+
+.doc-journey__phase-pill--cyan {
+  background-color: #ecfeff;
+  color: #0891b2;
+}
+
+.doc-journey__list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.65rem;
+}
+
+.doc-journey__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.15rem;
+  padding: 0.35rem 0 0.35rem 1.25rem;
+  border-left: 2px solid #e59208;
+}
+
+.doc-journey__item--cyan {
+  border-left-color: #e59208;
+}
+
+.doc-journey__num {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #e59208;
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.doc-journey__duration {
+  min-width: 88px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0891b2;
+  padding-top: 0.25rem;
+  flex-shrink: 0;
+}
+
+.doc-journey__item-title {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.35rem;
+}
+
+.doc-journey__item-desc {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+@media (max-width: 860px) {
+  .doc-journey {
+    padding-block: 4rem;
+  }
+
+  .doc-journey__columns {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}

@@ -1,0 +1,164 @@
+/* Eduvera-inspired staggered 3-column Recognition Pathways with Coral/Espresso centerpiece */
+.rec-paths {
+  padding-block: 6rem 7.5rem;
+  background-color: #ffffff;
+}
+
+.rec-paths--surface {
+  background-color: #fff4de;
+  background-image: linear-gradient(
+    to right,
+    rgba(6, 33, 71, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+}
+
+.rec-paths__header {
+  max-width: 700px;
+  margin-bottom: 3.5rem;
+}
+
+.rec-paths__title {
+  margin-top: 0.75rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 0.9rem;
+}
+
+.rec-paths__subtitle {
+  font-size: 0.96rem;
+  color: var(--color-muted);
+  line-height: 1.66;
+}
+
+.rec-paths__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.5rem;
+}
+
+.rec-paths__card {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.85rem;
+  border-radius: 6px;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  background-color: #fff4de;
+  box-shadow: 0 22px 44px -26px rgba(6, 33, 71, 0.22);
+  transition: transform 0.24s var(--ease-framer);
+}
+
+.rec-paths--surface .rec-paths__card {
+  background-color: #ffffff;
+}
+
+.rec-paths__card:hover {
+  transform: translateY(-4px);
+}
+
+.rec-paths__card--featured {
+  margin-top: 1.85rem;
+  background-color: #062147;
+  color: #ffffff;
+  border-color: #e59208;
+}
+
+.rec-paths--surface .rec-paths__card--featured {
+  background-color: #062147;
+}
+
+.rec-paths__icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  background-color: #e59208;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.35rem;
+}
+
+.rec-paths__card-title {
+  font-family: var(--font-sans);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.7rem;
+}
+
+.rec-paths__card--featured .rec-paths__card-title {
+  color: #ffffff;
+}
+
+.rec-paths__card-desc {
+  font-size: 0.84rem;
+  color: var(--color-muted);
+  line-height: 1.66;
+  margin-bottom: 1.35rem;
+}
+
+.rec-paths__card--featured .rec-paths__card-desc {
+  color: rgba(255, 244, 222, 0.85);
+}
+
+.rec-paths__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+  margin-top: auto;
+  margin-bottom: 1.45rem;
+}
+
+.rec-paths__tag {
+  padding: 0.26rem 0.66rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #062147;
+  font-size: 0.66rem;
+  font-weight: 700;
+}
+
+.rec-paths__card--featured .rec-paths__tag {
+  background-color: rgba(255, 244, 222, 0.14);
+  color: #fff4de;
+}
+
+.rec-paths__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  align-self: flex-start;
+  padding: 0.65rem 1.25rem;
+  border-radius: 6px;
+  background-color: #062147;
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.rec-paths__btn:hover {
+  background-color: #e59208;
+  transform: translateY(-1px);
+}
+
+.rec-paths__card--featured .rec-paths__btn {
+  background-color: #e59208;
+  color: #ffffff;
+}
+
+@media (max-width: 900px) {
+  .rec-paths__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rec-paths__card--featured {
+    margin-top: 0;
+  }
+}

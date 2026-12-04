@@ -1,0 +1,97 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.postdoc-achieve {
+  padding-block: 5.5rem 6rem;
+  background-color: #061b3a;
+  color: #ffffff;
+}
+
+.postdoc-achieve__header {
+  max-width: 740px;
+  margin-bottom: 3rem;
+}
+
+.postdoc-achieve__eyebrow {
+  color: #e2b458;
+}
+
+.postdoc-achieve__title {
+  margin-top: 0.75rem;
+  color: #ffffff;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 0.85rem;
+}
+
+.postdoc-achieve__subtitle {
+  font-size: 0.94rem;
+  color: rgba(255, 244, 222, 0.82);
+  line-height: 1.65;
+}
+
+.postdoc-achieve__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.5rem;
+  align-items: center;
+  max-width: 900px;
+  margin-inline: auto;
+}
+
+.postdoc-achieve__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.postdoc-achieve__item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.84rem;
+  color: #efe1ca;
+  line-height: 1.5;
+}
+
+.postdoc-achieve__check {
+  color: #fcd378;
+  display: inline-flex;
+  flex-shrink: 0;
+}
+
+.postdoc-achieve__card {
+  padding: 2rem;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.postdoc-achieve__card-eyebrow {
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #e2b458;
+  margin-bottom: 0.75rem;
+}
+
+.postdoc-achieve__card-lead {
+  font-size: 0.82rem;
+  color: rgba(255, 244, 222, 0.82);
+  margin-bottom: 0.65rem;
+}
+
+.postdoc-achieve__card-roles {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.55;
+}
+
+@media (max-width: 780px) {
+  .postdoc-achieve {
+    padding-block: 4rem;
+  }
+
+  .postdoc-achieve__grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,129 @@
+/* Eduvera-inspired atmospheric Deep Espresso architectural Hero for upGrad & Executive programmes */
+.upgrad-hero {
+  position: relative;
+  padding-block: 8.75rem 5.25rem;
+  background-color: #061b3a;
+  background-image:
+    radial-gradient(circle at 88% 28%, rgba(229, 146, 8, 0.26), transparent 42%),
+    radial-gradient(circle at 12% 90%, rgba(255, 244, 222, 0.08), transparent 34%),
+    linear-gradient(to right, rgba(255, 244, 222, 0.04) 1px, transparent 1px),
+    linear-gradient(180deg, #04142b 0%, #0a2b5c 100%);
+  background-size: 100% 100%, 100% 100%, 140px 100%, 100% 100%;
+  color: #ffffff;
+  border-bottom: 1px solid rgba(255, 244, 222, 0.12);
+}
+
+.upgrad-hero__inner {
+  max-width: 860px;
+}
+
+.upgrad-hero__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.95rem;
+  border-radius: 6px;
+  background-color: #e59208;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+}
+
+.upgrad-hero__eyebrow {
+  display: inline-flex;
+  color: #fcd378;
+  margin-bottom: 0.75rem;
+}
+
+.upgrad-hero__title {
+  font-family: var(--font-sans);
+  font-size: clamp(2.55rem, 4.9vw, 4rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  color: #ffffff;
+  margin-bottom: 1.35rem;
+}
+
+.upgrad-hero__subtitle {
+  max-width: 620px;
+  font-size: 0.98rem;
+  color: rgba(255, 244, 222, 0.84);
+  line-height: 1.66;
+  margin-bottom: 2.15rem;
+}
+
+.upgrad-hero__meta-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 2.25rem;
+}
+
+.upgrad-hero__meta-box {
+  padding: 0.95rem 1.1rem;
+  border-radius: 6px;
+  background-color: rgba(255, 244, 222, 0.08);
+  border: 1px solid rgba(255, 244, 222, 0.16);
+  backdrop-filter: blur(8px);
+}
+
+.upgrad-hero__meta-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #fcd378;
+  margin-bottom: 0.35rem;
+}
+
+.upgrad-hero__meta-value {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.upgrad-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+.upgrad-hero__btn-primary {
+  padding: 0.9rem 1.85rem;
+  font-size: 0.86rem;
+  border-radius: 6px;
+}
+
+.upgrad-hero__btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.9rem 1.65rem;
+  border-radius: 6px;
+  background-color: rgba(255, 244, 222, 0.08);
+  border: 1px solid rgba(255, 244, 222, 0.24);
+  color: #fff4de;
+  font-size: 0.86rem;
+  font-weight: 600;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.upgrad-hero__btn-secondary:hover {
+  border-color: #e59208;
+  background-color: rgba(255, 244, 222, 0.16);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .upgrad-hero {
+    padding-block: 7.25rem 4rem;
+  }
+}

@@ -1,0 +1,204 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.hon-inst {
+  padding-block: 5.5rem 6rem;
+  background-color: #ffffff;
+}
+
+.hon-inst--surface {
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+
+.hon-inst__header {
+  max-width: 740px;
+  margin-bottom: 3rem;
+}
+
+.hon-inst__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 0.85rem;
+}
+
+.hon-inst__subtitle {
+  color: var(--color-muted);
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+
+.hon-inst__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.hon-inst__card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.65rem 1.45rem 1.5rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.hon-inst__logo-wrap {
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.85rem;
+}
+
+.hon-inst__logo--crest {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.hon-inst__shield {
+  width: 34px;
+  height: 36px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.hon-inst__shield--crimson {
+  background-color: #991b1b;
+}
+
+.hon-inst__shield--green {
+  background-color: #166534;
+}
+
+.hon-inst__crest-title {
+  font-family: var(--font-sans); letter-spacing: -0.025em;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #062147;
+  line-height: 1.2;
+}
+
+.hon-inst__crest-title--green {
+  color: #166534;
+}
+
+.hon-inst__crest-sub {
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #b45309;
+}
+
+.hon-inst__logo--navy {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.5rem 0.75rem;
+  background-color: #08234a;
+  color: #ffffff;
+  border-radius: 4px;
+}
+
+.hon-inst__logo-abbr {
+  font-family: var(--font-sans); letter-spacing: -0.025em;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.hon-inst__logo-lines {
+  font-size: 0.5rem;
+  line-height: 1.25;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  max-width: 96px;
+  opacity: 0.92;
+}
+
+.hon-inst__loc {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: #5a6c85;
+  margin-bottom: 0.5rem;
+}
+
+.hon-inst__card-title {
+  font-family: var(--font-sans); letter-spacing: -0.025em;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1.2;
+  margin-bottom: 0.7rem;
+}
+
+.hon-inst__card-desc {
+  font-size: 0.78rem;
+  color: var(--color-muted);
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}
+
+.hon-inst__meta-block {
+  margin-bottom: 0.95rem;
+}
+
+.hon-inst__meta-label {
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #b45309;
+  margin-bottom: 0.25rem;
+}
+
+.hon-inst__meta-val {
+  font-size: 0.74rem;
+  color: var(--color-ink);
+  line-height: 1.5;
+}
+
+.hon-inst__btn {
+  margin-top: auto;
+  width: 100%;
+  justify-content: center;
+  padding-block: 0.72rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.hon-inst__footnote {
+  margin-top: 2.25rem;
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--color-muted);
+}
+
+.hon-inst__footnote-link {
+  color: var(--color-primary-bright);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .hon-inst__grid {
+    grid-template-columns: 1fr;
+    max-width: 440px;
+  }
+}
+
+@media (max-width: 560px) {
+  .hon-inst {
+    padding-block: 4rem;
+  }
+}

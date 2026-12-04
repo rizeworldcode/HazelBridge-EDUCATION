@@ -1,0 +1,39 @@
+.floating-actions__scroll-top {
+  position: fixed;
+  left: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 55;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e59208 0%, #c47600 100%);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  box-shadow: var(--shadow-primary);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.floating-actions__scroll-top:hover {
+  transform: translateY(-2px);
+}
+
+.floating-actions__whatsapp {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 55;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background-color: var(--color-whatsapp);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  box-shadow: var(--shadow-float);
+  transition: transform 0.2s ease;
+}
+
+.floating-actions__whatsapp:hover {
+  transform: scale(1.06);
+}

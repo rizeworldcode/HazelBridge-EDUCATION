@@ -1,0 +1,421 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.upgrad-aud {
+  padding-block: 6rem 6.5rem;
+  background-color: #ffffff;
+}
+
+.upgrad-aud--surface {
+  background-color: #fff4de;
+  background-image: linear-gradient(
+    to right,
+    rgba(6, 33, 71, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+}
+
+.upgrad-aud--dark {
+  background-color: #061b3a;
+  background-image: linear-gradient(
+    to right,
+    rgba(255, 244, 222, 0.04) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+  color: #ffffff;
+}
+
+.upgrad-aud--dark .eyebrow {
+  color: #e2b458;
+}
+
+.upgrad-aud--dark .upgrad-aud__title {
+  color: #ffffff;
+}
+
+.upgrad-aud--dark .upgrad-aud__subtitle {
+  color: rgba(255, 244, 222, 0.82);
+}
+
+.upgrad-aud__card--case {
+  background-color: rgba(255, 255, 255, 0.04);
+  border-color: rgba(148, 163, 184, 0.14);
+  box-shadow: none;
+  padding: 1.45rem 1.35rem;
+}
+
+.upgrad-aud__case-company {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #e2b458;
+  margin-bottom: 0.7rem;
+}
+
+.upgrad-aud__case-title {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.35;
+  margin-bottom: 0.55rem;
+}
+
+.upgrad-aud__case-desc {
+  font-size: 0.78rem;
+  color: rgba(255, 244, 222, 0.84);
+  line-height: 1.62;
+}
+
+.upgrad-aud--dark .upgrad-aud__nav-btn {
+  background-color: rgba(255, 255, 255, 0.04);
+  border-color: rgba(148, 163, 184, 0.22);
+  color: #efe1ca;
+}
+
+.upgrad-aud--dark .upgrad-aud__nav-btn:hover {
+  border-color: #e2b458;
+  color: #e2b458;
+}
+
+.upgrad-aud--dark .upgrad-aud__counter {
+  color: #e2b458;
+}
+
+.upgrad-aud--dark .upgrad-aud__dot {
+  background-color: rgba(148, 163, 184, 0.35);
+}
+
+.upgrad-aud--dark .upgrad-aud__dot--active {
+  background-color: #e2b458;
+}
+
+.upgrad-aud__header {
+  max-width: 740px;
+  margin-bottom: 3.25rem;
+}
+
+.upgrad-aud__title {
+  margin-top: 0.8rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 0.9rem;
+}
+
+.upgrad-aud__subtitle {
+  font-size: 0.96rem;
+  color: var(--color-muted);
+  line-height: 1.66;
+}
+
+.upgrad-aud__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.45rem;
+}
+
+.upgrad-aud__grid--mentor {
+  gap: 1.45rem;
+}
+
+.upgrad-aud__grid--photo {
+  gap: 1.45rem;
+}
+
+.upgrad-aud__card--photo {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.upgrad-aud__mentor-ring--icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fef3d6;
+  color: var(--color-primary);
+}
+
+.upgrad-aud__mentor-ring--square {
+  width: 118px;
+  height: 118px;
+  border-radius: 6px;
+  border-width: 1px;
+  border-color: var(--color-border);
+  box-shadow: none;
+}
+
+.upgrad-aud__photo-banner {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: #efe1ca;
+}
+
+.upgrad-aud__photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.upgrad-aud__photo-body {
+  padding: 1.25rem 1.35rem 1.45rem;
+}
+
+.upgrad-aud__card {
+  padding: 1.75rem 1.55rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.upgrad-aud__card--mentor {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.upgrad-aud__mentor-top {
+  padding: 1.25rem 1rem 1rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+  border-bottom: 1px solid #fff8eb;
+  display: grid;
+  place-items: center;
+}
+
+.upgrad-aud__mentor-top--with-badges {
+  grid-template-columns: auto minmax(0, 1fr);
+  place-items: center stretch;
+  gap: 0.75rem;
+  background-color: #ffffff;
+  padding: 1.15rem 1rem 1rem;
+}
+
+.upgrad-aud__mentor-top--with-badges .upgrad-aud__mentor-ring {
+  width: 84px;
+  height: 84px;
+}
+
+.upgrad-aud__affiliations {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.35rem 0.45rem;
+  align-items: center;
+}
+
+.upgrad-aud__aff-chip {
+  font-size: 0.56rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #1e293b;
+  text-align: center;
+  line-height: 1.15;
+  padding: 0.25rem 0.3rem;
+  border-radius: 6px;
+  background-color: #fff4de;
+  border: 1px solid #efe1ca;
+}
+
+.upgrad-aud__aff-chip--red {
+  color: #dc2626;
+}
+
+.upgrad-aud__aff-chip--navy {
+  color: #062147;
+}
+
+.upgrad-aud__aff-chip--orange {
+  color: #c2410c;
+}
+
+.upgrad-aud__mentor-ring {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: rgba(6, 33, 71, 0.65);
+  border: 3px solid #ffffff;
+  box-shadow: 0 6px 18px -10px rgba(6, 33, 71, 0.2);
+}
+
+.upgrad-aud__mentor-body {
+  padding: 1.1rem 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.upgrad-aud__mentor-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.upgrad-aud__mentor-name {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.upgrad-aud__linkedin {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  color: #5a6c85;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.upgrad-aud__mentor-role {
+  font-size: 0.72rem;
+  color: var(--color-muted);
+}
+
+.upgrad-aud__mentor-inst {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-primary-bright);
+  margin-bottom: 0.65rem;
+}
+
+.upgrad-aud__card-desc--clamp {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.upgrad-aud__show-more {
+  margin-top: auto;
+  padding-top: 0.6rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--color-primary-bright);
+}
+
+.upgrad-aud__show-icon {
+  display: inline-flex;
+  transition: transform 0.2s ease;
+}
+
+.upgrad-aud__show-icon--open {
+  transform: rotate(180deg);
+}
+
+.upgrad-aud__avatar-ring {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #08234a;
+  border: 2px solid #fef3d6;
+  margin-bottom: 1rem;
+}
+
+.upgrad-aud__avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.upgrad-aud__card-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1.35;
+  margin-bottom: 0.55rem;
+}
+
+.upgrad-aud__card-desc {
+  font-size: 0.76rem;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+.upgrad-aud__controls {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.upgrad-aud__nav-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.upgrad-aud__nav-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.16);
+  color: #062147;
+  display: grid;
+  place-items: center;
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.upgrad-aud__nav-btn:hover {
+  border-color: #e59208;
+  background-color: #e59208;
+  color: #ffffff;
+}
+
+.upgrad-aud__counter {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--color-primary-bright);
+}
+
+.upgrad-aud__dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.upgrad-aud__dot {
+  width: 6px;
+  height: 4px;
+  border-radius: var(--radius-pill);
+  background-color: #cbd5e1;
+  transition: width 0.2s ease, background-color 0.2s ease;
+}
+
+.upgrad-aud__dot--active {
+  width: 16px;
+  background-color: var(--color-primary-bright);
+}
+
+@media (max-width: 780px) {
+  .upgrad-aud {
+    padding-block: 4rem;
+  }
+
+  .upgrad-aud__grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+  }
+}

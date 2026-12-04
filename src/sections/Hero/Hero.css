@@ -1,0 +1,215 @@
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: flex-end;
+  padding-top: 7rem;
+  padding-bottom: clamp(2.5rem, 6vh, 4.5rem);
+  background-color: #04142b;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.hero__backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero__bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.8s var(--ease-framer), opacity 0.45s ease;
+}
+
+.hero__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(4, 20, 43, 0.86) 0%,
+    rgba(6, 33, 71, 0.48) 34%,
+    rgba(6, 33, 71, 0.08) 58%,
+    transparent 100%
+  );
+}
+
+.hero__inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.hero__bottom-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+  align-items: end;
+  gap: 3.5rem;
+}
+
+.hero__recognition {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 1.1rem;
+}
+
+.hero__recognition-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.24rem 0.72rem;
+  border-radius: var(--radius-pill);
+  background-color: rgba(255, 255, 255, 0.94);
+  color: var(--color-primary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.hero__title {
+  font-family: var(--font-sans);
+  font-size: clamp(2.85rem, 5.6vw, 4.75rem);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  color: #ffffff;
+}
+
+.hero__highlight {
+  color: #f7b733;
+}
+
+.hero__right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+  padding-bottom: 0.35rem;
+}
+
+.hero__subtitle {
+  max-width: 460px;
+  font-size: 0.98rem;
+  line-height: 1.62;
+  color: rgba(255, 244, 222, 0.92);
+}
+
+.hero__cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.hero__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.45rem 0.45rem 0.45rem 1.25rem;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: var(--color-ink);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  box-shadow: 0 16px 32px -10px rgba(0, 0, 0, 0.45);
+  transition: transform 0.25s var(--ease-framer), box-shadow 0.25s ease;
+}
+
+.hero__cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 38px -10px rgba(229, 146, 8, 0.45);
+}
+
+.hero__cta-arrow {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background-color: var(--color-primary);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.25s var(--ease-framer);
+}
+
+.hero__cta:hover .hero__cta-arrow svg {
+  transform: translateX(3px);
+}
+
+.hero__meta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.15rem;
+}
+
+.hero__ticker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.36rem 0.8rem;
+  border-radius: var(--radius-pill);
+  background-color: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.hero__ticker strong {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.hero__ticker-program {
+  color: #f7b733;
+  font-weight: 700;
+}
+
+.hero__status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-whatsapp);
+  flex-shrink: 0;
+}
+
+.hero__partners {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.74rem;
+}
+
+.hero__partners-label {
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.62);
+  font-weight: 600;
+}
+
+.hero__partner-name {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+@media (max-width: 960px) {
+  .hero {
+    min-height: 92vh;
+    padding-top: 6.5rem;
+    padding-bottom: 2.75rem;
+  }
+
+  .hero__bottom-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+}

@@ -1,0 +1,197 @@
+/* Eduvera-inspired Deep Espresso Certificate Showcase Frame */
+.ai-certificate {
+  padding-block: 6rem 6.5rem;
+  background-color: #ffffff;
+}
+
+.ai-certificate__header {
+  max-width: 720px;
+  margin-bottom: 3.25rem;
+}
+
+.ai-certificate__eyebrow {
+  color: #e59208;
+}
+
+.ai-certificate__title {
+  margin-top: 0.8rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 0.95rem;
+}
+
+.ai-certificate__subtitle {
+  color: var(--color-muted);
+  font-size: 0.96rem;
+  line-height: 1.66;
+  max-width: 580px;
+}
+
+.ai-certificate__frame {
+  position: relative;
+  max-width: 780px;
+  margin-inline: auto;
+  padding: 3rem 3.25rem 2.5rem;
+  border-radius: 6px;
+  background: radial-gradient(circle at 8% 18%, rgba(229, 146, 8, 0.36), transparent 36%),
+    radial-gradient(circle at 92% 84%, rgba(252, 211, 120, 0.25), transparent 38%),
+    linear-gradient(135deg, #051733 0%, #062147 58%, #08234a 100%);
+  border: 2px solid rgba(255, 244, 222, 0.24);
+  color: #ffffff;
+  text-align: center;
+  box-shadow: 0 32px 64px -24px rgba(4, 20, 43, 0.55);
+  overflow: hidden;
+}
+
+.ai-certificate__meta-top {
+  position: absolute;
+  top: 1.35rem;
+  right: 1.6rem;
+  text-align: right;
+  font-size: 0.66rem;
+  line-height: 1.55;
+  color: rgba(255, 244, 222, 0.78);
+}
+
+.ai-certificate__brand {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  margin-bottom: 1.55rem;
+}
+
+.ai-certificate__logo-card {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.48rem 1rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+}
+
+.ai-certificate__logo-img {
+  height: 54px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.ai-certificate__heading {
+  font-family: var(--font-sans);
+  font-size: clamp(2rem, 4.2vw, 2.95rem);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  line-height: 1.05;
+}
+
+.ai-certificate__subheading {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  margin-top: 0.5rem;
+  margin-bottom: 1.5rem;
+  color: #fcd378;
+}
+
+.ai-certificate__ack {
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: rgba(255, 244, 222, 0.78);
+  margin-bottom: 0.75rem;
+}
+
+.ai-certificate__name-pill {
+  display: inline-block;
+  min-width: 260px;
+  padding: 0.6rem 2.35rem;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #e59208 0%, #c47600 100%);
+  font-size: 1.12rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #ffffff;
+  margin-bottom: 1.25rem;
+}
+
+.ai-certificate__body {
+  font-size: 0.85rem;
+  line-height: 1.66;
+  color: rgba(255, 244, 222, 0.84);
+  max-width: 500px;
+  margin-inline: auto;
+  margin-bottom: 2.35rem;
+}
+
+.ai-certificate__body strong {
+  color: #ffffff;
+}
+
+.ai-certificate__footer {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 1.25rem;
+  font-size: 0.72rem;
+}
+
+.ai-certificate__sign-left {
+  text-align: left;
+  padding-left: 1rem;
+}
+
+.ai-certificate__sign-right {
+  text-align: right;
+  padding-right: 1rem;
+}
+
+.ai-certificate__sign-val {
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.15rem;
+}
+
+.ai-certificate__sign-label {
+  color: rgba(255, 244, 222, 0.74);
+  font-size: 0.66rem;
+}
+
+.ai-certificate__seal {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fde68a 0%, #ca8a04 65%, #854d0e 100%);
+  border: 3px dashed rgba(255, 244, 222, 0.75);
+  display: grid;
+  place-items: center;
+  color: #061b3a;
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 640px) {
+  .ai-certificate {
+    padding-block: 4.25rem;
+  }
+
+  .ai-certificate__frame {
+    padding: 3.5rem 1.35rem 2rem;
+  }
+
+  .ai-certificate__footer {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .ai-certificate__sign-left,
+  .ai-certificate__sign-right {
+    text-align: center;
+    padding: 0;
+  }
+}

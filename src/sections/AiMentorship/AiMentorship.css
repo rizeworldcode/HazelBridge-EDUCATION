@@ -1,0 +1,119 @@
+/* Eduvera-inspired asymmetric split Mentorship showcase with Coral featured frame */
+.ai-mentorship {
+  padding-block: 6rem 6.5rem;
+  background-color: #ffffff;
+}
+
+.ai-mentorship__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 3.75rem;
+}
+
+.ai-mentorship__eyebrow {
+  color: #e59208;
+}
+
+.ai-mentorship__title {
+  margin-top: 0.8rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 3.8vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 1.4rem;
+}
+
+.ai-mentorship__paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  margin-bottom: 2.15rem;
+}
+
+.ai-mentorship__text {
+  font-size: 0.96rem;
+  color: var(--color-muted);
+  line-height: 1.72;
+}
+
+.ai-mentorship__cta {
+  padding: 0.9rem 1.85rem;
+  font-size: 0.88rem;
+  border-radius: 6px;
+}
+
+.ai-mentorship__dark-shell {
+  padding: 1.25rem;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #e59208 0%, #c47600 100%);
+  box-shadow: 0 28px 54px -26px rgba(229, 146, 8, 0.45);
+}
+
+.ai-mentorship__dark-inner {
+  padding: 2.25rem 2rem;
+  border-radius: 6px;
+  background-color: #08234a;
+  border: 1px solid rgba(255, 244, 222, 0.16);
+}
+
+.ai-mentorship__card-eyebrow {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #fcd378;
+  margin-bottom: 0.9rem;
+}
+
+.ai-mentorship__card-title {
+  font-family: var(--font-sans);
+  font-size: clamp(1.55rem, 2.5vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.18;
+  color: #ffffff;
+  margin-bottom: 0.95rem;
+}
+
+.ai-mentorship__card-desc {
+  font-size: 0.88rem;
+  color: rgba(255, 244, 222, 0.82);
+  line-height: 1.66;
+  margin-bottom: 1.6rem;
+}
+
+.ai-mentorship__points {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.78rem;
+}
+
+.ai-mentorship__point {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 0.86rem;
+  color: #fff4de;
+}
+
+.ai-mentorship__point-icon {
+  color: #e59208;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+  .ai-mentorship {
+    padding-block: 4.25rem;
+  }
+
+  .ai-mentorship__grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}

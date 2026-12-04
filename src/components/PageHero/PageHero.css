@@ -1,0 +1,93 @@
+/* Eduvera-inspired atmospheric Deep Espresso architectural Hero for core pages */
+.page-hero {
+  position: relative;
+  padding-block: 8.75rem 5.5rem;
+  background-color: #061b3a;
+  background-image:
+    radial-gradient(circle at 86% 24%, rgba(229, 146, 8, 0.24), transparent 40%),
+    radial-gradient(circle at 14% 88%, rgba(255, 244, 222, 0.08), transparent 36%),
+    linear-gradient(to right, rgba(255, 244, 222, 0.04) 1px, transparent 1px),
+    linear-gradient(180deg, #051733 0%, #0a2b5c 100%);
+  background-size: 100% 100%, 100% 100%, 140px 100%, 100% 100%;
+  color: #ffffff;
+  border-bottom: 1px solid rgba(255, 244, 222, 0.12);
+}
+
+.page-hero__inner {
+  max-width: 820px;
+}
+
+.page-hero .eyebrow {
+  color: #fcd378;
+}
+
+.page-hero__title {
+  margin-top: 1rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.65rem, 5.2vw, 4.25rem);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  color: #ffffff;
+  margin-bottom: 1.45rem;
+}
+
+.page-hero__subtitle {
+  max-width: 600px;
+  font-size: 1.05rem;
+  color: rgba(255, 244, 222, 0.82);
+  line-height: 1.68;
+  margin-bottom: 1.75rem;
+}
+
+.page-hero__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.42rem 0.95rem;
+  border-radius: 6px;
+  background-color: rgba(229, 146, 8, 0.22);
+  border: 1px solid rgba(252, 211, 120, 0.42);
+  color: #fff4de;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.page-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.95rem;
+}
+
+.page-hero__btn-primary {
+  padding: 0.9rem 1.7rem;
+  font-size: 0.88rem;
+  border-radius: 6px;
+}
+
+.page-hero__btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.9rem 1.65rem;
+  border-radius: 6px;
+  background-color: rgba(255, 244, 222, 0.08);
+  border: 1px solid rgba(255, 244, 222, 0.25);
+  color: #fff4de;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.page-hero__btn-secondary:hover {
+  background-color: rgba(255, 244, 222, 0.16);
+  border-color: #e59208;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 720px) {
+  .page-hero {
+    padding-block: 7.5rem 4.25rem;
+  }
+}

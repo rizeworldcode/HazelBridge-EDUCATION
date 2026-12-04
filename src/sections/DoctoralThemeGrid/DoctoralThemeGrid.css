@@ -1,0 +1,113 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.doc-themes {
+  padding-block: 5.5rem 6rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+.doc-themes--white {
+  background-color: #ffffff;
+  background-image: none;
+}
+
+.doc-themes__header {
+  max-width: 740px;
+  margin-bottom: 3rem;
+}
+
+.doc-themes__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 0.85rem;
+}
+
+.doc-themes__subtitle {
+  color: var(--color-muted);
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+
+.doc-themes__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+.doc-themes__grid--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 1120px;
+}
+
+.doc-themes__card {
+  padding: 1.65rem 1.75rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.doc-themes__card-title {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.4rem;
+}
+
+.doc-themes__card-desc {
+  font-size: 0.78rem;
+  color: var(--color-muted);
+  line-height: 1.5;
+  margin-bottom: 1.15rem;
+}
+
+.doc-themes__group + .doc-themes__group {
+  margin-top: 0.9rem;
+}
+
+.doc-themes__label {
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #5a6c85;
+  margin-bottom: 0.45rem;
+}
+
+.doc-themes__pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.doc-themes__pill {
+  padding: 0.28rem 0.6rem;
+  border-radius: 6px;
+  background-color: #fff8eb;
+  color: var(--color-ink);
+  font-size: 0.68rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.doc-themes__pill--industry {
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  color: var(--color-muted);
+}
+
+@media (max-width: 980px) {
+  .doc-themes__grid--three {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 780px) {
+  .doc-themes {
+    padding-block: 4rem;
+  }
+
+  .doc-themes__grid,
+  .doc-themes__grid--three {
+    grid-template-columns: 1fr;
+  }
+}

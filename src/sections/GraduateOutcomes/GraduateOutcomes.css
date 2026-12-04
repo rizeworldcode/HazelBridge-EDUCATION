@@ -1,0 +1,130 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.grad-outcomes {
+  padding-block: 5.5rem 6rem;
+  background-color: #ffffff;
+}
+
+.grad-outcomes__header {
+  max-width: 740px;
+  margin-bottom: 3.25rem;
+}
+
+.grad-outcomes__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 1rem;
+}
+
+.grad-outcomes__subtitle {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.grad-outcomes__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.grad-outcomes__card {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.grad-outcomes__journey {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+.grad-outcomes__stage {
+  padding: 0.95rem 1rem;
+  border-radius: 10px;
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+}
+
+.grad-outcomes__stage--now {
+  background-color: #fff4de;
+  border-color: rgba(6, 33, 71, 0.16);
+}
+
+.grad-outcomes__stage-label {
+  display: block;
+  font-size: 0.63rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-muted-light);
+  margin-bottom: 0.35rem;
+}
+
+.grad-outcomes__stage--now .grad-outcomes__stage-label {
+  color: var(--color-primary);
+}
+
+.grad-outcomes__stage-text {
+  font-size: 0.78rem;
+  color: var(--color-ink);
+  line-height: 1.5;
+}
+
+.grad-outcomes__quote {
+  font-family: var(--font-sans); letter-spacing: -0.025em;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--color-ink);
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+}
+
+.grad-outcomes__author {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.grad-outcomes__avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.grad-outcomes__name {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.grad-outcomes__role {
+  font-size: 0.76rem;
+  color: var(--color-muted);
+}
+
+@media (max-width: 860px) {
+  .grad-outcomes {
+    padding-block: 4rem;
+  }
+
+  .grad-outcomes__grid,
+  .grad-outcomes__journey {
+    grid-template-columns: 1fr;
+  }
+}

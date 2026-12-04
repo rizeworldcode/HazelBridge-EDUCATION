@@ -1,0 +1,115 @@
+/* Eduvera-inspired Warm Cream grid + 4-column staircase stepped pillars */
+.different {
+  padding-block: 6rem 8rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(
+    to right,
+    rgba(6, 33, 71, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+}
+
+.different__header {
+  max-width: 720px;
+  margin-bottom: 3.75rem;
+}
+
+.different__title {
+  margin-top: 0.8rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.15rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 1rem;
+}
+
+.different__subtitle {
+  color: var(--color-muted);
+  font-size: 0.98rem;
+  line-height: 1.66;
+  max-width: 600px;
+}
+
+.different__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.35rem;
+}
+
+.different__card {
+  min-height: 270px;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.7rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.1);
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.24);
+  transition: transform 0.24s var(--ease-framer), border-color 0.2s ease;
+}
+
+.different__card:hover {
+  transform: translateY(-4px);
+  border-color: #e59208;
+}
+
+.different__card:nth-child(even) {
+  margin-top: 2.75rem;
+}
+
+.different__number {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: #e59208;
+  line-height: 1;
+  margin-bottom: 1.25rem;
+}
+
+.different__card-title {
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.7rem;
+  line-height: 1.3;
+}
+
+.different__card-desc {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  line-height: 1.66;
+}
+
+@media (max-width: 1024px) {
+  .different__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .different__card:nth-child(even) {
+    margin-top: 1.75rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .different {
+    padding-block: 4.5rem;
+  }
+
+  .different__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .different__card {
+    min-height: auto;
+  }
+
+  .different__card:nth-child(even) {
+    margin-top: 0;
+  }
+}

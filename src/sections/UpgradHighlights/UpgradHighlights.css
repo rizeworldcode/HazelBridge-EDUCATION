@@ -1,0 +1,98 @@
+/* Eduvera-inspired Warm Cream grid + Coral/Espresso Highlight tiles */
+.upgrad-hl {
+  padding-block: 6rem 6.5rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(
+    to right,
+    rgba(6, 33, 71, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+}
+
+.upgrad-hl--white {
+  background-color: #ffffff;
+  background-image: none;
+}
+
+.upgrad-hl__header {
+  max-width: 720px;
+  margin-bottom: 3.25rem;
+}
+
+.upgrad-hl__title {
+  margin-top: 0.8rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 0.9rem;
+}
+
+.upgrad-hl__subtitle {
+  font-size: 0.96rem;
+  color: var(--color-muted);
+  line-height: 1.66;
+}
+
+.upgrad-hl__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+.upgrad-hl__card {
+  display: flex;
+  align-items: center;
+  gap: 1.05rem;
+  padding: 1.55rem 1.5rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  border-left: 4px solid #e59208;
+  box-shadow: 0 20px 42px -28px rgba(6, 33, 71, 0.22);
+  transition: transform 0.2s var(--ease-framer);
+}
+
+.upgrad-hl--white .upgrad-hl__card {
+  background-color: #fff4de;
+}
+
+.upgrad-hl__card:hover {
+  transform: translateY(-3px);
+}
+
+.upgrad-hl__icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  background-color: #062147;
+  color: #fff4de;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.upgrad-hl__text {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1.45;
+}
+
+@media (max-width: 860px) {
+  .upgrad-hl__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .upgrad-hl {
+    padding-block: 4.25rem;
+  }
+
+  .upgrad-hl__grid {
+    grid-template-columns: 1fr;
+  }
+}

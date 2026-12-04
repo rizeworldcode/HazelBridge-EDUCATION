@@ -1,0 +1,143 @@
+/* Eduvera-inspired Warm Cream grid + 3-col upGrad Programme Directory */
+.upgrad-grid-sec {
+  padding-block: 6rem 6.5rem;
+  background-color: #ffffff;
+}
+
+.upgrad-grid-sec--surface {
+  background-color: #fff4de;
+  background-image: linear-gradient(
+    to right,
+    rgba(6, 33, 71, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+}
+
+.upgrad-grid-sec__header {
+  max-width: 720px;
+  margin-bottom: 3.5rem;
+}
+
+.upgrad-grid-sec__title {
+  margin-top: 0.8rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 0.9rem;
+}
+
+.upgrad-grid-sec__subtitle {
+  font-size: 0.96rem;
+  color: var(--color-muted);
+  line-height: 1.66;
+}
+
+.upgrad-grid-sec__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.upgrad-grid-sec__card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.85rem 1.7rem 1.65rem;
+  border-radius: 6px;
+  background-color: #fff4de;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+  transition: transform 0.24s var(--ease-framer), border-color 0.2s ease;
+}
+
+.upgrad-grid-sec--surface .upgrad-grid-sec__card {
+  background-color: #ffffff;
+}
+
+.upgrad-grid-sec__card:hover {
+  transform: translateY(-4px);
+  border-color: #e59208;
+}
+
+.upgrad-grid-sec__card--featured {
+  border-color: #e59208;
+  border-top: 4px solid #e59208;
+}
+
+.upgrad-grid-sec__pill {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.34rem 0.78rem;
+  border-radius: 6px;
+  background-color: #062147;
+  color: #fff4de;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.upgrad-grid-sec__logo-row {
+  margin-bottom: 0.85rem;
+}
+
+.upgrad-grid-sec__institute {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #e59208;
+  margin-bottom: 0.5rem;
+}
+
+.upgrad-grid-sec__card-title {
+  font-family: var(--font-sans);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1.28;
+  margin-bottom: 0.75rem;
+}
+
+.upgrad-grid-sec__card-desc {
+  font-size: 0.84rem;
+  color: var(--color-muted);
+  line-height: 1.62;
+  margin-bottom: 1.6rem;
+  flex: 1;
+}
+
+.upgrad-grid-sec__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #062147;
+}
+
+.upgrad-grid-sec__link:hover {
+  color: #e59208;
+  text-decoration: underline;
+}
+
+@media (max-width: 960px) {
+  .upgrad-grid-sec__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .upgrad-grid-sec {
+    padding-block: 4.25rem;
+  }
+
+  .upgrad-grid-sec__grid {
+    grid-template-columns: 1fr;
+  }
+}

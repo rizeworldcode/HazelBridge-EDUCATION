@@ -1,0 +1,103 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.doc-specs {
+  padding-block: 5.5rem 6rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+.doc-specs--white {
+  background-color: #ffffff;
+  background-image: none;
+}
+
+.doc-specs__header {
+  max-width: 740px;
+  margin-bottom: 3rem;
+}
+
+.doc-specs__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 1rem;
+}
+
+.doc-specs__subtitle {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.doc-specs__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.doc-specs__grid--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 1060px;
+}
+
+.doc-specs__grid--five {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  max-width: 1120px;
+}
+
+.doc-specs__card {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  min-height: 92px;
+  padding: 1.25rem 1rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1.35;
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.doc-specs__card--icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 102px;
+}
+
+.doc-specs--white .doc-specs__card--icon {
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+
+.doc-specs__gold-icon {
+  color: #ca8a04;
+  display: inline-grid;
+  place-items: center;
+}
+
+.doc-specs__card:hover {
+  border-color: rgba(229, 146, 8, 0.35);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .doc-specs__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .doc-specs {
+    padding-block: 4rem;
+  }
+
+  .doc-specs__grid {
+    grid-template-columns: 1fr;
+  }
+}

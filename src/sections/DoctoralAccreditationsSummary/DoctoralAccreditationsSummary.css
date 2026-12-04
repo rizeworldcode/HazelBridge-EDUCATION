@@ -1,0 +1,198 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.doc-accred-sum {
+  padding-block: 5rem 5.5rem;
+  background-color: #ffffff;
+}
+
+.doc-accred-sum--surface {
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+
+.doc-accred-sum__inner {
+  max-width: 980px;
+}
+
+.doc-accred-sum__head {
+  margin-bottom: 2rem;
+}
+
+.doc-accred-sum__title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.45rem;
+}
+
+.doc-accred-sum__subtitle {
+  font-size: 0.84rem;
+  color: var(--color-muted);
+}
+
+.doc-accred-sum__block {
+  margin-bottom: 2.25rem;
+}
+
+.doc-accred-sum__subhead {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.9rem;
+}
+
+.doc-accred-sum__badges {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.doc-accred-sum__badges--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 480px;
+}
+
+.doc-accred-sum__badge-card {
+  padding: 1.35rem 1rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  text-align: center;
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.doc-accred-sum__badge-code {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--color-primary-bright);
+  margin-bottom: 0.65rem;
+}
+
+.doc-accred-sum__badge-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.doc-accred-sum__meanings {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.doc-accred-sum__meaning-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.45rem 1.5rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+}
+
+.doc-accred-sum__meaning-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  margin-bottom: 0.85rem;
+}
+
+.doc-accred-sum__mono {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #fff4de;
+  color: var(--color-primary-bright);
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.doc-accred-sum__meaning-name {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1.35;
+  margin-bottom: 0.2rem;
+}
+
+.doc-accred-sum__scope {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.7rem;
+  color: #0e7490;
+  font-weight: 600;
+}
+
+.doc-accred-sum__meaning-desc {
+  font-size: 0.76rem;
+  color: var(--color-muted);
+  line-height: 1.6;
+  margin-bottom: 0.9rem;
+}
+
+.doc-accred-sum__learn {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--color-primary-bright);
+}
+
+.doc-accred-sum__why {
+  padding: 1.5rem 1.75rem;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #f0f9ff 0%, #fff4de 100%);
+  border: 1px solid #fef3d6;
+}
+
+.doc-accred-sum__why-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 1.1rem;
+}
+
+.doc-accred-sum__stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.doc-accred-sum__stat-val {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--color-primary-bright);
+  margin-bottom: 0.25rem;
+}
+
+.doc-accred-sum__stat-label {
+  font-size: 0.74rem;
+  color: var(--color-muted);
+  line-height: 1.45;
+}
+
+@media (max-width: 820px) {
+  .doc-accred-sum__badges {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .doc-accred-sum__meanings,
+  .doc-accred-sum__stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 540px) {
+  .doc-accred-sum {
+    padding-block: 4rem;
+  }
+
+  .doc-accred-sum__badges {
+    grid-template-columns: 1fr;
+  }
+}

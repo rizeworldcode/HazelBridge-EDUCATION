@@ -1,0 +1,104 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.doc-outcomes {
+  padding-block: 5.5rem 6rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+.doc-outcomes--white {
+  background-color: #ffffff;
+  background-image: none;
+}
+
+.doc-outcomes__header {
+  max-width: 740px;
+  margin-bottom: 3.25rem;
+}
+
+.doc-outcomes__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 1rem;
+}
+
+.doc-outcomes__subtitle {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.doc-outcomes__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.doc-outcomes__grid--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.doc-outcomes__grid--five {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.doc-outcomes__card {
+  text-align: center;
+  padding: 2rem 1.35rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.doc-outcomes__card-title {
+  font-family: var(--font-sans); letter-spacing: -0.025em;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  line-height: 1.25;
+  margin-bottom: 0.65rem;
+}
+
+.doc-outcomes__card-desc {
+  font-size: 0.78rem;
+  color: var(--color-muted);
+  line-height: 1.55;
+}
+
+.doc-outcomes--white .doc-outcomes__card {
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+
+.doc-outcomes--left .doc-outcomes__grid {
+}
+
+.doc-outcomes--left .doc-outcomes__card {
+  text-align: left;
+  padding: 1.35rem 1.45rem;
+}
+
+.doc-outcomes--left .doc-outcomes__card-title {
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 960px) {
+  .doc-outcomes__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 540px) {
+  .doc-outcomes {
+    padding-block: 4rem;
+  }
+
+  .doc-outcomes__grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,104 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.hon-ex {
+  padding-block: 5.5rem 6rem;
+  background-color: #ffffff;
+}
+
+.hon-ex--surface {
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+
+.hon-ex__header {
+  max-width: 740px;
+  margin-bottom: 3rem;
+}
+
+.hon-ex__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 0.85rem;
+}
+
+.hon-ex__subtitle {
+  color: var(--color-muted);
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+
+.hon-ex__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+.hon-ex__card {
+  border-radius: 6px;
+  overflow: hidden;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.hon-ex__top {
+  padding: 0.95rem 1.25rem;
+  background-color: #fbf7ed;
+  border-bottom: 1px solid #f1e6c9;
+}
+
+.hon-ex__role {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #5a6c85;
+  margin-bottom: 0.25rem;
+}
+
+.hon-ex__honorific {
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #b45309;
+  line-height: 1.35;
+}
+
+.hon-ex__body {
+  padding: 1.15rem 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.hon-ex__label {
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #5a6c85;
+  margin-bottom: 0.25rem;
+}
+
+.hon-ex__text {
+  font-size: 0.78rem;
+  color: var(--color-ink);
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .hon-ex__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 580px) {
+  .hon-ex {
+    padding-block: 4rem;
+  }
+
+  .hon-ex__grid {
+    grid-template-columns: 1fr;
+  }
+}

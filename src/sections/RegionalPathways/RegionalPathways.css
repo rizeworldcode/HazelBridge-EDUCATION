@@ -1,0 +1,107 @@
+/* Eduvera-inspired Warm Cream grid + stepped 2-column Regional Pathways showcase */
+.regional-paths {
+  padding-block: 6rem 7.5rem;
+  background-color: #ffffff;
+}
+
+.regional-paths--surface {
+  background-color: #fff4de;
+  background-image: linear-gradient(
+    to right,
+    rgba(6, 33, 71, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+}
+
+.regional-paths__header {
+  max-width: 700px;
+  margin-bottom: 3.5rem;
+}
+
+.regional-paths__title {
+  margin-top: 0.75rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 0.9rem;
+}
+
+.regional-paths__subtitle {
+  font-size: 0.96rem;
+  color: var(--color-muted);
+  line-height: 1.66;
+}
+
+.regional-paths__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.65rem;
+}
+
+.regional-paths__card {
+  padding: 2.15rem 2rem;
+  border-radius: 6px;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  border-left: 4px solid #e59208;
+  background-color: #ffffff;
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+  transition: transform 0.22s var(--ease-framer);
+}
+
+.regional-paths__card:nth-child(even) {
+  margin-top: 1.75rem;
+}
+
+.regional-paths__card:hover {
+  transform: translateY(-4px);
+}
+
+.regional-paths__region {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #e59208;
+  margin-bottom: 0.75rem;
+}
+
+.regional-paths__desc {
+  font-size: 0.88rem;
+  color: var(--color-muted);
+  line-height: 1.66;
+  margin-bottom: 1.35rem;
+}
+
+.regional-paths__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.regional-paths__tag {
+  padding: 0.3rem 0.72rem;
+  border-radius: 6px;
+  border: 1px solid rgba(6, 33, 71, 0.1);
+  background-color: #fff4de;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #062147;
+}
+
+@media (max-width: 720px) {
+  .regional-paths {
+    padding-block: 4.25rem 4.75rem;
+  }
+
+  .regional-paths__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .regional-paths__card:nth-child(even) {
+    margin-top: 0;
+  }
+}

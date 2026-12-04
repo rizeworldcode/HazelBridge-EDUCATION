@@ -1,0 +1,142 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.doc-steps {
+  padding-block: 5.5rem 6rem;
+  background-color: #ffffff;
+}
+
+.doc-steps--surface {
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+
+.doc-steps__header {
+  max-width: 740px;
+  margin-bottom: 3rem;
+}
+
+.doc-steps__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 0.9rem;
+}
+
+.doc-steps__subtitle {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.doc-steps__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.doc-steps__grid--single {
+  grid-template-columns: 1fr;
+  max-width: 680px;
+}
+
+.doc-steps__grid--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 880px;
+}
+
+.doc-steps--vertical .doc-steps__card {
+  flex-direction: column;
+  gap: 0.95rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+
+.doc-steps--surface.doc-steps--vertical .doc-steps__card {
+  background-color: #ffffff;
+}
+
+@media (max-width: 860px) {
+  .doc-steps__grid--three {
+    grid-template-columns: 1fr;
+  }
+}
+
+.doc-steps__card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.1rem;
+  padding: 1.5rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  border-left-width: 3px;
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.doc-steps__card--gold {
+  border-left-color: #ca9a24;
+}
+
+.doc-steps__card--blue {
+  border-left-color: var(--color-primary-bright);
+}
+
+.doc-steps__card--cyan {
+  border-left-color: #e59208;
+}
+
+.doc-steps__badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.doc-steps__badge--gold {
+  background-color: #ca9a24;
+}
+
+.doc-steps__badge--blue {
+  background-color: var(--color-primary-bright);
+}
+
+.doc-steps__badge--cyan {
+  background-color: #e59208;
+}
+
+.doc-steps__meta {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #b45309;
+  margin-bottom: 0.35rem;
+}
+
+.doc-steps__card-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.35rem;
+}
+
+.doc-steps__card-desc {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+  line-height: 1.55;
+}
+
+@media (max-width: 760px) {
+  .doc-steps {
+    padding-block: 4rem;
+  }
+
+  .doc-steps__grid {
+    grid-template-columns: 1fr;
+  }
+}

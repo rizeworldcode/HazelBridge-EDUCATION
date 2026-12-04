@@ -1,0 +1,148 @@
+/* Eduvera-inspired Warm Cream grid + 3-column stepped Salary projection cards */
+.ai-salary {
+  padding-block: 6rem 6.5rem;
+  background-color: #ffffff;
+}
+
+.ai-salary__header {
+  max-width: 720px;
+  margin-bottom: 3.5rem;
+}
+
+.ai-salary__title {
+  margin-top: 0.8rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 0.95rem;
+}
+
+.ai-salary__subtitle {
+  color: var(--color-muted);
+  font-size: 0.96rem;
+  line-height: 1.66;
+  max-width: 560px;
+}
+
+.ai-salary__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.5rem;
+  margin-bottom: 2.25rem;
+}
+
+.ai-salary__card {
+  padding: 2rem 1.85rem;
+  border-radius: 6px;
+  background-color: #fff4de;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.ai-salary__card:nth-child(2) {
+  margin-top: 1.75rem;
+  border-color: #e59208;
+  border-top: 4px solid #e59208;
+}
+
+.ai-salary__level {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #e59208;
+  margin-bottom: 0.6rem;
+}
+
+.ai-salary__range {
+  font-family: var(--font-sans);
+  font-size: clamp(1.55rem, 2.5vw, 1.95rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--color-ink);
+  line-height: 1.15;
+  margin-bottom: 0.35rem;
+}
+
+.ai-salary__period {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-muted);
+  margin-bottom: 1.25rem;
+}
+
+.ai-salary__bar-track {
+  height: 8px;
+  border-radius: 4px;
+  background-color: rgba(6, 33, 71, 0.12);
+  overflow: hidden;
+  margin-bottom: 1.45rem;
+}
+
+.ai-salary__bar-fill {
+  height: 100%;
+  border-radius: 4px;
+}
+
+.ai-salary__bar-fill--cyan {
+  background-color: #b86600;
+}
+
+.ai-salary__bar-fill--purple {
+  background-color: #e59208;
+}
+
+.ai-salary__bar-fill--gold {
+  background-color: #062147;
+}
+
+.ai-salary__roles {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.ai-salary__role {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.ai-salary__check--cyan {
+  color: #b86600;
+}
+
+.ai-salary__check--purple {
+  color: #e59208;
+}
+
+.ai-salary__check--gold {
+  color: #062147;
+}
+
+.ai-salary__footnote {
+  text-align: left;
+  font-size: 0.76rem;
+  color: var(--color-muted);
+}
+
+@media (max-width: 860px) {
+  .ai-salary {
+    padding-block: 4.25rem;
+  }
+
+  .ai-salary__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-salary__card:nth-child(2) {
+    margin-top: 0;
+  }
+}

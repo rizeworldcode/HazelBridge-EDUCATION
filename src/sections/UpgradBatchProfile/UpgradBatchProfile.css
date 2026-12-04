@@ -1,0 +1,101 @@
+/* Eduvera-inspired Warm Cream grid + 3-col architectural Batch Profile cards */
+.upgrad-batch {
+  padding-block: 6rem 6.5rem;
+  background-color: #ffffff;
+}
+
+.upgrad-batch--surface {
+  background-color: #fff4de;
+  background-image: linear-gradient(
+    to right,
+    rgba(6, 33, 71, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+}
+
+.upgrad-batch__header {
+  max-width: 720px;
+  margin-bottom: 3.25rem;
+}
+
+.upgrad-batch__title {
+  margin-top: 0.8rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 0.9rem;
+}
+
+.upgrad-batch__subtitle {
+  font-size: 0.96rem;
+  color: var(--color-muted);
+  line-height: 1.66;
+}
+
+.upgrad-batch__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.upgrad-batch__card {
+  padding: 2rem 1.75rem;
+  border-radius: 6px;
+  background-color: #fff4de;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  border-top: 4px solid #e59208;
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.upgrad-batch--surface .upgrad-batch__card {
+  background-color: #ffffff;
+}
+
+.upgrad-batch__card-title {
+  font-family: var(--font-sans);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 1.15rem;
+}
+
+.upgrad-batch__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.78rem;
+}
+
+.upgrad-batch__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  font-size: 0.82rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid rgba(6, 33, 71, 0.08);
+}
+
+.upgrad-batch__label {
+  color: var(--color-muted);
+}
+
+.upgrad-batch__val {
+  font-weight: 700;
+  color: #e59208;
+  flex-shrink: 0;
+}
+
+@media (max-width: 820px) {
+  .upgrad-batch__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .upgrad-batch {
+    padding-block: 4.25rem;
+  }
+}

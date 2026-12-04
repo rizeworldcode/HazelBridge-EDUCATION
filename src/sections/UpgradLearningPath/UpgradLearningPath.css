@@ -1,0 +1,119 @@
+/* Eduvera-inspired Warm Cream grid + Coral-stepped Learning Path cards */
+.upgrad-path {
+  padding-block: 6rem 6.5rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(
+    to right,
+    rgba(6, 33, 71, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+}
+
+.upgrad-path--white {
+  background-color: #ffffff;
+  background-image: none;
+}
+
+.upgrad-path__header {
+  max-width: 720px;
+  margin-bottom: 3.5rem;
+}
+
+.upgrad-path__title {
+  margin-top: 0.8rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 0.9rem;
+}
+
+.upgrad-path__subtitle {
+  font-size: 0.96rem;
+  color: var(--color-muted);
+  line-height: 1.66;
+}
+
+.upgrad-path__row {
+  display: flex;
+  align-items: stretch;
+  gap: 0.75rem;
+}
+
+.upgrad-path__row--five {
+  gap: 0.65rem;
+}
+
+.upgrad-path__card {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 1.65rem 1.35rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  border-top: 4px solid #e59208;
+  box-shadow: 0 20px 42px -28px rgba(6, 33, 71, 0.22);
+}
+
+.upgrad-path--white .upgrad-path__card {
+  background-color: #fff4de;
+}
+
+.upgrad-path__badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  background-color: #e59208;
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  margin-bottom: 1.05rem;
+}
+
+.upgrad-path__card-title {
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1.32;
+  margin-bottom: 0.6rem;
+}
+
+.upgrad-path__card-desc {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+  line-height: 1.58;
+}
+
+.upgrad-path__arrow {
+  display: inline-flex;
+  align-items: center;
+  color: #e59208;
+  flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+  .upgrad-path__row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.1rem;
+  }
+
+  .upgrad-path__arrow {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .upgrad-path {
+    padding-block: 4.25rem;
+  }
+
+  .upgrad-path__row {
+    grid-template-columns: 1fr;
+  }
+}

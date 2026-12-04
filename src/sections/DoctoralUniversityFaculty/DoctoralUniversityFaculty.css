@@ -1,0 +1,156 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.doc-uni-fac {
+  padding-block: 5.5rem 6rem;
+  background-color: #ffffff;
+}
+
+.doc-uni-fac--surface {
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+
+.doc-uni-fac__header {
+  max-width: 740px;
+  margin-bottom: 3rem;
+}
+
+.doc-uni-fac__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 0.9rem;
+}
+
+.doc-uni-fac__subtitle {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.doc-uni-fac__leaders {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  max-width: 760px;
+  margin-inline: auto;
+  margin-bottom: 2.75rem;
+}
+
+.doc-uni-fac__leaders--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 1060px;
+}
+
+.doc-uni-fac__leaders:last-child {
+  margin-bottom: 0;
+}
+
+.doc-uni-fac__leader-card {
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  overflow: hidden;
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.doc-uni-fac__leader-media {
+  background: radial-gradient(circle at 50% 60%, #fff8eb 0%, #fff4de 100%);
+  aspect-ratio: 4 / 3.4;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.doc-uni-fac__leader-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.doc-uni-fac__leader-fallback {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.doc-uni-fac__leader-body {
+  padding: 1.15rem 1.35rem;
+  border-top: 1px solid var(--color-border);
+  background-color: #ffffff;
+}
+
+.doc-uni-fac__leader-name {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.25rem;
+}
+
+.doc-uni-fac__leader-role {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-primary-bright);
+  line-height: 1.4;
+}
+
+.doc-uni-fac__leader-bio {
+  margin-top: 0.75rem;
+  font-size: 0.82rem;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+.doc-uni-fac__roster-box {
+  max-width: 960px;
+  margin-inline: auto;
+  padding: 1.85rem 2rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.doc-uni-fac__roster-title {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 1.15rem;
+}
+
+.doc-uni-fac__roster-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.65rem 1.25rem;
+}
+
+.doc-uni-fac__member-item {
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--color-muted);
+  line-height: 1.45;
+}
+
+@media (max-width: 960px) {
+  .doc-uni-fac__leaders--three,
+  .doc-uni-fac__roster-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .doc-uni-fac {
+    padding-block: 4rem;
+  }
+
+  .doc-uni-fac__leaders,
+  .doc-uni-fac__leaders--three,
+  .doc-uni-fac__roster-grid {
+    grid-template-columns: 1fr;
+  }
+}

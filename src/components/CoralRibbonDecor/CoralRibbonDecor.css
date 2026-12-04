@@ -1,0 +1,120 @@
+.coral-ribbon {
+  pointer-events: none;
+  color: #f59e0b;
+  line-height: 0;
+}
+
+.coral-ribbon svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+.coral-ribbon__path {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: hb-ribbon-loop 4.2s cubic-bezier(0.45, 0.05, 0.25, 1) infinite;
+}
+
+/* Primary showcase variants */
+.coral-ribbon--footer {
+  width: 340px;
+  max-width: 100%;
+  opacity: 0.96;
+}
+
+.coral-ribbon--programs {
+  position: absolute;
+  left: -2.25rem;
+  bottom: -0.75rem;
+  width: 245px;
+  z-index: 0;
+}
+
+.coral-ribbon--accent {
+  position: absolute;
+  top: -2.75rem;
+  right: 0.5rem;
+  width: 155px;
+  z-index: 0;
+}
+
+/* Subtle recurring section corner accents across all pages */
+.coral-ribbon--top-right {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  width: 155px;
+  opacity: 0.2;
+  z-index: 0;
+}
+
+.coral-ribbon--bottom-left {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 1.5rem;
+  width: 165px;
+  opacity: 0.2;
+  z-index: 0;
+}
+
+.coral-ribbon--top-left {
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+  width: 150px;
+  opacity: 0.18;
+  z-index: 0;
+}
+
+.coral-ribbon--bottom-right {
+  position: absolute;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  width: 155px;
+  opacity: 0.22;
+  z-index: 0;
+}
+
+@keyframes hb-ribbon-loop {
+  0% {
+    stroke-dashoffset: 100;
+  }
+  12% {
+    stroke-dashoffset: 84;
+  }
+  48% {
+    stroke-dashoffset: 0;
+  }
+  62% {
+    stroke-dashoffset: 0;
+  }
+  92% {
+    stroke-dashoffset: -100;
+  }
+  100% {
+    stroke-dashoffset: -100;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .coral-ribbon__path {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (max-width: 960px) {
+  .coral-ribbon--footer {
+    width: 240px;
+  }
+
+  .coral-ribbon--top-right,
+  .coral-ribbon--bottom-left,
+  .coral-ribbon--top-left,
+  .coral-ribbon--bottom-right {
+    width: 105px;
+    opacity: 0.14;
+  }
+}

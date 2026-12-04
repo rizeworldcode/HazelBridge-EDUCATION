@@ -1,0 +1,164 @@
+/* Eduvera-inspired Warm Cream grid + stepped 4-column Opportunity showcase */
+.ai-opportunity {
+  padding-block: 6rem 7.5rem;
+  background-color: #ffffff;
+}
+
+.ai-opportunity--surface {
+  background-color: #fff4de;
+  background-image: linear-gradient(
+    to right,
+    rgba(6, 33, 71, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+}
+
+.ai-opportunity__header {
+  max-width: 720px;
+  margin-bottom: 3.5rem;
+}
+
+.ai-opportunity__title {
+  margin-top: 0.8rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 1rem;
+}
+
+.ai-opportunity__subtitle {
+  color: var(--color-muted);
+  font-size: 0.96rem;
+  line-height: 1.66;
+  max-width: 580px;
+}
+
+.ai-opportunity__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.35rem;
+}
+
+.ai-opportunity__card {
+  padding: 2rem 1.6rem;
+  border-radius: 6px;
+  background-color: #fff4de;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  border-top: 4px solid #e59208;
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+  transition: transform 0.22s var(--ease-framer);
+}
+
+.ai-opportunity--surface .ai-opportunity__card {
+  background-color: #ffffff;
+}
+
+.ai-opportunity__card:nth-child(even) {
+  margin-top: 2.25rem;
+}
+
+.ai-opportunity__card:hover {
+  transform: translateY(-4px);
+}
+
+.ai-opportunity__card--purple {
+  border-top-color: #062147;
+}
+
+.ai-opportunity__card--blue {
+  border-top-color: #e59208;
+}
+
+.ai-opportunity__card--green {
+  border-top-color: #2f855a;
+}
+
+.ai-opportunity__card--gold {
+  border-top-color: #d4a24c;
+}
+
+.ai-opportunity__icon {
+  margin-bottom: 1.15rem;
+  display: inline-grid;
+  place-items: center;
+}
+
+.ai-opportunity__icon--purple {
+  color: #062147;
+}
+
+.ai-opportunity__icon--blue {
+  color: #e59208;
+}
+
+.ai-opportunity__icon--green {
+  color: #2f855a;
+}
+
+.ai-opportunity__icon--gold {
+  color: #d4a24c;
+}
+
+.ai-opportunity__stat {
+  font-family: var(--font-sans);
+  font-size: 2.35rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: var(--color-ink);
+  line-height: 1.05;
+  margin-bottom: 0.55rem;
+}
+
+.ai-opportunity__label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #e59208;
+  line-height: 1.4;
+  margin-bottom: 0.85rem;
+}
+
+.ai-opportunity__desc {
+  font-size: 0.83rem;
+  color: var(--color-muted);
+  line-height: 1.62;
+}
+
+.ai-opportunity__quote {
+  max-width: 820px;
+  margin-top: 3.25rem;
+  padding: 2rem 2.25rem;
+  border-radius: 6px;
+  background-color: #062147;
+  border-left: 5px solid #e59208;
+  font-family: var(--font-sans);
+  font-size: 1.18rem;
+  font-weight: 600;
+  line-height: 1.55;
+  color: #fff4de;
+}
+
+@media (max-width: 1024px) {
+  .ai-opportunity__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .ai-opportunity {
+    padding-block: 4.25rem;
+  }
+
+  .ai-opportunity__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-opportunity__card:nth-child(even) {
+    margin-top: 0;
+  }
+}

@@ -1,0 +1,113 @@
+/* Eduvera-inspired Warm Cream grid + 4-column stepped staircase reach cards */
+.global-reach {
+  padding-block: 6rem 8rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(
+    to right,
+    rgba(6, 33, 71, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+}
+
+.global-reach__header {
+  max-width: 700px;
+  margin-bottom: 3.75rem;
+}
+
+.global-reach__title {
+  margin-top: 0.8rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.1rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 1rem;
+}
+
+.global-reach__subtitle {
+  color: var(--color-muted);
+  font-size: 0.98rem;
+  line-height: 1.66;
+  max-width: 590px;
+}
+
+.global-reach__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.35rem;
+}
+
+.global-reach__card {
+  padding: 2rem 1.6rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.1);
+  box-shadow: 0 22px 44px -26px rgba(6, 33, 71, 0.24);
+  transition: transform 0.24s var(--ease-framer), border-color 0.2s ease;
+}
+
+.global-reach__card:nth-child(even) {
+  margin-top: 2.5rem;
+}
+
+.global-reach__card:hover {
+  transform: translateY(-4px);
+  border-color: #e59208;
+}
+
+.global-reach__count {
+  font-family: var(--font-sans);
+  font-size: 2.4rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: #062147;
+  line-height: 1.05;
+  margin-bottom: 0.6rem;
+}
+
+.global-reach__region {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #e59208;
+  margin-bottom: 0.5rem;
+}
+
+.global-reach__countries {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--color-muted);
+  line-height: 1.5;
+  margin-bottom: 1rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid rgba(6, 33, 71, 0.1);
+}
+
+.global-reach__desc {
+  font-size: 0.84rem;
+  color: var(--color-muted);
+  line-height: 1.62;
+}
+
+@media (max-width: 1024px) {
+  .global-reach__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .global-reach {
+    padding-block: 4.5rem;
+  }
+
+  .global-reach__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .global-reach__card:nth-child(even) {
+    margin-top: 0;
+  }
+}

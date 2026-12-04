@@ -1,0 +1,102 @@
+/* Eduvera-inspired Deep Espresso dark Credibility Standards architectural showcase */
+.cred-std {
+  padding-block: 6rem 6.25rem;
+  background-color: #061b3a;
+  background-image:
+    radial-gradient(circle at 86% 24%, rgba(229, 146, 8, 0.22), transparent 40%),
+    linear-gradient(to right, rgba(255, 244, 222, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 140px 100%;
+  color: #ffffff;
+}
+
+.cred-std__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.18fr);
+  gap: 3rem;
+  align-items: center;
+}
+
+.cred-std__eyebrow {
+  color: #fcd378;
+  margin-bottom: 0.95rem;
+}
+
+.cred-std__title {
+  font-family: var(--font-sans);
+  font-size: clamp(2rem, 3.6vw, 2.85rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  color: #ffffff;
+  margin-bottom: 1.15rem;
+}
+
+.cred-std__subtitle {
+  font-size: 0.94rem;
+  color: rgba(255, 244, 222, 0.82);
+  line-height: 1.68;
+  margin-bottom: 2rem;
+}
+
+.cred-std__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.9rem 1.7rem;
+  border-radius: 6px;
+  border: 0;
+  background-color: #e59208;
+  color: #ffffff;
+  font-size: 0.86rem;
+  font-weight: 700;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.cred-std__cta:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+
+.cred-std__cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.cred-std__card {
+  padding: 1.65rem 1.45rem;
+  border-radius: 6px;
+  background-color: rgba(255, 244, 222, 0.07);
+  border: 1px solid rgba(255, 244, 222, 0.16);
+}
+
+.cred-std__card-title {
+  font-family: var(--font-sans);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.cred-std__card-desc {
+  font-size: 0.82rem;
+  color: rgba(255, 244, 222, 0.78);
+  line-height: 1.62;
+}
+
+@media (max-width: 860px) {
+  .cred-std__grid {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .cred-std {
+    padding-block: 4.25rem 4.5rem;
+  }
+
+  .cred-std__cards {
+    grid-template-columns: 1fr;
+  }
+}

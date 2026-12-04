@@ -1,0 +1,161 @@
+/* Eduvera-inspired atmospheric Deep Espresso & Coral Hero for Executive AI / Career programmes */
+.ai-hero {
+  position: relative;
+  padding-block: 8.75rem 4.75rem;
+  background-color: #051733;
+  background-image:
+    radial-gradient(circle at 86% 26%, rgba(229, 146, 8, 0.28), transparent 40%),
+    radial-gradient(circle at 8% 88%, rgba(255, 244, 222, 0.08), transparent 34%),
+    linear-gradient(to right, rgba(255, 244, 222, 0.04) 1px, transparent 1px),
+    linear-gradient(180deg, #04142b 0%, #0a2b5c 100%);
+  background-size: 100% 100%, 100% 100%, 140px 100%, 100% 100%;
+  color: #ffffff;
+}
+
+.ai-hero__top {
+  max-width: 780px;
+}
+
+.ai-hero__badge {
+  display: inline-block;
+  padding: 0.38rem 0.95rem;
+  border-radius: 6px;
+  background-color: #e59208;
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.ai-hero__title {
+  font-family: var(--font-sans);
+  font-size: clamp(2.65rem, 5vw, 4.15rem);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  color: #ffffff;
+  margin-bottom: 1.35rem;
+}
+
+.ai-hero__lead {
+  font-size: 1.08rem;
+  line-height: 1.62;
+  color: #fff4de;
+  margin-bottom: 1rem;
+}
+
+.ai-hero__subtitle {
+  font-size: 0.95rem;
+  line-height: 1.68;
+  color: rgba(255, 244, 222, 0.78);
+  margin-bottom: 2.15rem;
+}
+
+.ai-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem;
+  padding-bottom: 3rem;
+}
+
+.ai-hero__btn-primary {
+  padding: 0.9rem 1.85rem;
+  font-size: 0.88rem;
+  border-radius: 6px;
+}
+
+.ai-hero__btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.9rem 1.55rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 244, 222, 0.25);
+  background-color: rgba(255, 244, 222, 0.08);
+  color: #fff4de;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.ai-hero__btn-ghost:hover {
+  border-color: #e59208;
+  background-color: rgba(255, 244, 222, 0.16);
+  transform: translateY(-2px);
+}
+
+.ai-hero__divider {
+  border-top: 1px solid rgba(255, 244, 222, 0.14);
+  padding-top: 2.25rem;
+}
+
+.ai-hero__stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.15rem;
+  margin-bottom: 1.5rem;
+}
+
+.ai-hero__stat-card {
+  display: flex;
+  align-items: center;
+  gap: 0.95rem;
+  padding: 1.15rem 1.25rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 244, 222, 0.16);
+  background-color: rgba(255, 244, 222, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+.ai-hero__stat-icon {
+  color: #e59208;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.ai-hero__stat-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #fcd378;
+  line-height: 1.3;
+  margin-bottom: 0.15rem;
+}
+
+.ai-hero__stat-value {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.ai-hero__split-note {
+  text-align: center;
+  font-size: 0.8rem;
+  color: rgba(255, 244, 222, 0.78);
+  margin-bottom: 1.35rem;
+}
+
+.ai-hero__refund {
+  font-size: 0.74rem;
+  color: rgba(255, 244, 222, 0.62);
+}
+
+@media (max-width: 960px) {
+  .ai-hero__stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 540px) {
+  .ai-hero {
+    padding-block: 7.25rem 3.75rem;
+  }
+
+  .ai-hero__stats {
+    grid-template-columns: 1fr;
+  }
+}

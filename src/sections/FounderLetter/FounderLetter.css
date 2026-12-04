@@ -1,0 +1,158 @@
+/* Eduvera-inspired Arch Portrait + Espresso Quote Founder Letter section */
+.founder-letter {
+  padding-block: 6rem 6.5rem;
+  background-color: #ffffff;
+}
+
+.founder-letter__header {
+  max-width: 720px;
+  margin-bottom: 3.5rem;
+}
+
+.founder-letter__title {
+  margin-top: 0.8rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.1rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+}
+
+.founder-letter__layout {
+  display: grid;
+  grid-template-columns: 270px minmax(0, 1fr);
+  align-items: start;
+  gap: 3.25rem;
+  margin-bottom: 3.75rem;
+}
+
+.founder-letter__profile {
+  position: sticky;
+  top: 100px;
+  text-align: left;
+  padding: 1.25rem;
+  border-radius: 10px;
+  background-color: #fff4de;
+  border: 1px solid rgba(6, 33, 71, 0.1);
+}
+
+.founder-letter__photo-wrap {
+  border-radius: 140px 140px 8px 8px;
+  overflow: hidden;
+  border: 2px solid #e59208;
+  margin-bottom: 1.1rem;
+  background-color: #062147;
+}
+
+.founder-letter__photo {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.founder-letter__name {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.founder-letter__role {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #e59208;
+}
+
+.founder-letter__body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.founder-letter__paragraph {
+  font-size: 0.96rem;
+  color: var(--color-muted);
+  line-height: 1.75;
+}
+
+.founder-letter__quote-box {
+  margin-top: 1rem;
+  padding: 2.15rem 2.35rem;
+  border-radius: 6px;
+  border-left: 5px solid #e59208;
+  background-color: #062147;
+  color: #ffffff;
+}
+
+.founder-letter__quote-line {
+  font-family: var(--font-sans);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.52;
+  color: #ffffff;
+}
+
+.founder-letter__quote-line + .founder-letter__quote-line {
+  margin-top: 0.9rem;
+}
+
+.founder-letter__quote-author {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.4rem;
+  color: #fcd378;
+}
+
+.founder-letter__quote-dash {
+  width: 28px;
+  height: 2px;
+  background-color: #e59208;
+}
+
+.founder-letter__tags {
+  padding: 1.15rem 1.65rem;
+  border-radius: 6px;
+  background-color: #fff4de;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.35rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.founder-letter__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.35rem;
+}
+
+.founder-letter__tag:not(:last-child)::after {
+  content: '·';
+  color: #e59208;
+  font-weight: 800;
+}
+
+@media (max-width: 820px) {
+  .founder-letter {
+    padding-block: 4.5rem;
+  }
+
+  .founder-letter__layout {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+
+  .founder-letter__profile {
+    position: static;
+    max-width: 260px;
+  }
+
+  .founder-letter__tag:not(:last-child)::after {
+    content: none;
+  }
+}

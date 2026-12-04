@@ -1,0 +1,234 @@
+/* Eduvera-inspired Deep Espresso curriculum & learning timeline showcase */
+.ai-journey {
+  padding-block: 6rem 6.5rem;
+  background-color: #061b3a;
+  background-image: linear-gradient(
+    to right,
+    rgba(255, 244, 222, 0.04) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+  color: #ffffff;
+}
+
+.ai-journey__header {
+  max-width: 720px;
+  margin-bottom: 3.75rem;
+}
+
+.ai-journey__eyebrow {
+  color: #fcd378;
+}
+
+.ai-journey__title {
+  margin-top: 0.8rem;
+  font-family: var(--font-sans);
+  color: #ffffff;
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 1rem;
+}
+
+.ai-journey__subtitle {
+  color: rgba(255, 244, 222, 0.82);
+  font-size: 0.96rem;
+  line-height: 1.66;
+  max-width: 580px;
+}
+
+.ai-journey__timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.ai-journey__row {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.ai-journey__rail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ai-journey__step {
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.ai-journey__step--blue {
+  background-color: #e59208;
+}
+
+.ai-journey__step--purple {
+  background-color: #c47600;
+}
+
+.ai-journey__step--green {
+  background-color: #2f855a;
+}
+
+.ai-journey__step--cyan {
+  background-color: #b86600;
+}
+
+.ai-journey__step--gold {
+  background-color: #d4a24c;
+  color: #061b3a;
+  box-shadow: 0 0 24px rgba(212, 162, 76, 0.4);
+}
+
+.ai-journey__line {
+  width: 2px;
+  flex-grow: 1;
+  margin-top: 0.65rem;
+  background-color: rgba(255, 244, 222, 0.16);
+}
+
+.ai-journey__card {
+  padding: 1.95rem 2.15rem;
+  border-radius: 6px;
+  background-color: rgba(255, 244, 222, 0.06);
+  border: 1px solid rgba(255, 244, 222, 0.14);
+}
+
+.ai-journey__card--featured {
+  border-color: #e59208;
+  background: linear-gradient(135deg, rgba(229, 146, 8, 0.16) 0%, rgba(6, 33, 71, 0.85) 60%);
+}
+
+.ai-journey__head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-bottom: 0.55rem;
+}
+
+.ai-journey__month {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.ai-journey__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.22rem 0.7rem;
+  border-radius: 6px;
+  background-color: #e59208;
+  color: #ffffff;
+  font-size: 0.66rem;
+  font-weight: 700;
+}
+
+.ai-journey__month--blue,
+.ai-journey__month--purple,
+.ai-journey__month--cyan {
+  color: #fcd378;
+}
+
+.ai-journey__month--green {
+  color: #86efac;
+}
+
+.ai-journey__month--gold {
+  color: #fde68a;
+}
+
+.ai-journey__card-title {
+  font-family: var(--font-sans);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1.15rem;
+}
+
+.ai-journey__card--featured .ai-journey__card-title {
+  color: #fff4de;
+  margin-bottom: 0.65rem;
+}
+
+.ai-journey__card-desc {
+  font-size: 0.86rem;
+  color: rgba(255, 244, 222, 0.82);
+  margin-bottom: 1.25rem;
+}
+
+.ai-journey__card-desc--solo {
+  margin-bottom: 0;
+  line-height: 1.65;
+}
+
+.ai-journey__topics {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem 1.5rem;
+}
+
+.ai-journey__topics--boxed {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.ai-journey__topic {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.84rem;
+  color: rgba(255, 244, 222, 0.86);
+}
+
+.ai-journey__topics--boxed .ai-journey__topic {
+  padding: 0.75rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid rgba(252, 211, 120, 0.28);
+  background-color: rgba(255, 244, 222, 0.06);
+  font-size: 0.78rem;
+  color: #fff4de;
+}
+
+.ai-journey__topic-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: #e59208;
+}
+
+@media (max-width: 860px) {
+  .ai-journey__topics--boxed {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .ai-journey {
+    padding-block: 4.25rem;
+  }
+
+  .ai-journey__row {
+    grid-template-columns: 38px minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .ai-journey__topics,
+  .ai-journey__topics--boxed {
+    grid-template-columns: 1fr;
+  }
+}

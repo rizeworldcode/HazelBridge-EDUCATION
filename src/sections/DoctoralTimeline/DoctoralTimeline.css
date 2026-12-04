@@ -1,0 +1,130 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.doc-timeline {
+  padding-block: 5.5rem 6rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+.doc-timeline--white {
+  background-color: #ffffff;
+  background-image: none;
+}
+
+.doc-timeline__header {
+  max-width: 740px;
+  margin-bottom: 3.25rem;
+}
+
+.doc-timeline__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 0.85rem;
+}
+
+.doc-timeline__subtitle {
+  color: var(--color-muted);
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+
+.doc-timeline__list {
+  max-width: 700px;
+  margin-inline: auto;
+}
+
+.doc-timeline__cols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.5rem;
+  max-width: 880px;
+  margin-inline: auto;
+}
+
+.doc-timeline__cols .doc-timeline__list {
+  max-width: none;
+  margin-inline: 0;
+}
+
+.doc-timeline__item {
+  display: flex;
+  align-items: stretch;
+  gap: 1.5rem;
+}
+
+.doc-timeline__rail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.doc-timeline__badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: var(--color-primary-bright);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 6px 16px -6px rgba(229, 146, 8, 0.45);
+}
+
+.doc-timeline__line {
+  width: 1px;
+  flex: 1;
+  min-height: 2.25rem;
+  background-color: var(--color-border);
+  margin-block: 0.35rem;
+}
+
+.doc-timeline__body {
+  padding-top: 0.15rem;
+  padding-bottom: 2.15rem;
+}
+
+.doc-timeline__item:last-child .doc-timeline__body {
+  padding-bottom: 0;
+}
+
+.doc-timeline__period {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #5a6c85;
+  margin-bottom: 0.2rem;
+}
+
+.doc-timeline__step-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.3rem;
+}
+
+.doc-timeline__step-desc {
+  font-size: 0.78rem;
+  color: var(--color-muted);
+  line-height: 1.55;
+}
+
+@media (max-width: 760px) {
+  .doc-timeline {
+    padding-block: 4rem;
+  }
+
+  .doc-timeline__cols {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .doc-timeline__cols .doc-timeline__list + .doc-timeline__list {
+    margin-top: 2.15rem;
+  }
+
+  .doc-timeline__item {
+    gap: 1rem;
+  }
+}

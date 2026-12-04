@@ -1,0 +1,80 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.postdoc-guide {
+  padding-block: 5.5rem 6rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+.postdoc-guide--white {
+  background-color: #ffffff;
+  background-image: none;
+}
+
+.postdoc-guide__header {
+  max-width: 740px;
+  margin-bottom: 3rem;
+}
+
+.postdoc-guide__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 0.85rem;
+}
+
+.postdoc-guide__subtitle {
+  font-size: 0.94rem;
+  color: var(--color-muted);
+  line-height: 1.65;
+}
+
+.postdoc-guide__card {
+  max-width: 720px;
+  margin-inline: auto;
+  padding: 2.35rem 2rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+  text-align: center;
+}
+
+.postdoc-guide__icon {
+  width: 34px;
+  height: 34px;
+  margin-inline: auto;
+  margin-bottom: 1rem;
+  color: var(--color-primary-bright);
+  display: grid;
+  place-items: center;
+}
+
+.postdoc-guide__card-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.65rem;
+}
+
+.postdoc-guide__card-desc {
+  max-width: 560px;
+  margin-inline: auto;
+  font-size: 0.78rem;
+  color: var(--color-muted);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.postdoc-guide__btn {
+  padding: 0.78rem 1.45rem;
+  font-size: 0.78rem;
+}
+
+@media (max-width: 600px) {
+  .postdoc-guide {
+    padding-block: 4rem;
+  }
+
+  .postdoc-guide__card {
+    padding: 1.85rem 1.25rem;
+  }
+}

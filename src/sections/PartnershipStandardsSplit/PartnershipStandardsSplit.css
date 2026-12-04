@@ -1,0 +1,107 @@
+/* Eduvera-inspired Warm Cream grid + Coral narrative showcase & crisp 2x2 standard cards */
+.part-split {
+  padding-block: 6rem 6.5rem;
+  background-color: #ffffff;
+}
+
+.part-split--surface {
+  background-color: #fff4de;
+  background-image: linear-gradient(
+    to right,
+    rgba(6, 33, 71, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+}
+
+.part-split__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.25fr);
+  gap: 2rem;
+  align-items: stretch;
+}
+
+.part-split__dark {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2.65rem 2.35rem;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #e59208 0%, #c47600 100%);
+  color: #ffffff;
+  box-shadow: 0 28px 54px -26px rgba(229, 146, 8, 0.48);
+}
+
+.part-split__eyebrow {
+  color: #fff4de;
+  margin-bottom: 1rem;
+}
+
+.part-split__title {
+  font-family: var(--font-sans);
+  font-size: clamp(1.7rem, 2.7vw, 2.25rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: #ffffff;
+  margin-bottom: 1.25rem;
+}
+
+.part-split__text {
+  font-size: 0.88rem;
+  color: rgba(255, 244, 222, 0.94);
+  line-height: 1.68;
+}
+
+.part-split__text + .part-split__text {
+  margin-top: 0.95rem;
+}
+
+.part-split__cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.part-split__card {
+  padding: 1.85rem 1.6rem;
+  border-radius: 6px;
+  background-color: #fff4de;
+  border: 1px solid rgba(6, 33, 71, 0.1);
+}
+
+.part-split--surface .part-split__card {
+  background-color: #ffffff;
+  box-shadow: 0 20px 42px -28px rgba(6, 33, 71, 0.22);
+}
+
+.part-split__card-title {
+  font-family: var(--font-sans);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1.32;
+  margin-bottom: 0.6rem;
+}
+
+.part-split__card-desc {
+  font-size: 0.82rem;
+  color: var(--color-muted);
+  line-height: 1.64;
+}
+
+@media (max-width: 860px) {
+  .part-split__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .part-split {
+    padding-block: 4rem 4.5rem;
+  }
+
+  .part-split__cards {
+    grid-template-columns: 1fr;
+  }
+}

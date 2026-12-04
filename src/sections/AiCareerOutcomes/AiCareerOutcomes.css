@@ -1,0 +1,131 @@
+/* Eduvera-inspired Deep Espresso dark 4-col Career Outcomes stepped cards */
+.ai-outcomes {
+  padding-block: 6rem 7.5rem;
+  background-color: #061b3a;
+  background-image: linear-gradient(
+    to right,
+    rgba(255, 244, 222, 0.04) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+  color: #ffffff;
+}
+
+.ai-outcomes__header {
+  max-width: 720px;
+  margin-bottom: 3.5rem;
+}
+
+.ai-outcomes__eyebrow {
+  color: #fcd378;
+}
+
+.ai-outcomes__title {
+  margin-top: 0.8rem;
+  font-family: var(--font-sans);
+  color: #ffffff;
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 1rem;
+}
+
+.ai-outcomes__subtitle {
+  color: rgba(255, 244, 222, 0.8);
+  font-size: 0.96rem;
+  line-height: 1.66;
+  max-width: 580px;
+}
+
+.ai-outcomes__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.35rem;
+}
+
+.ai-outcomes__card {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.55rem;
+  border-radius: 6px;
+  background-color: rgba(255, 244, 222, 0.06);
+  border: 1px solid rgba(255, 244, 222, 0.14);
+  border-top: 4px solid #e59208;
+  transition: border-color 0.2s ease, transform 0.22s var(--ease-framer);
+}
+
+.ai-outcomes__card:nth-child(even) {
+  margin-top: 2rem;
+}
+
+.ai-outcomes__card:hover {
+  border-color: #e59208;
+  transform: translateY(-4px);
+}
+
+.ai-outcomes__icon {
+  color: #e59208;
+  margin-bottom: 1.15rem;
+  display: inline-grid;
+  place-items: center;
+}
+
+.ai-outcomes__card-title {
+  font-family: var(--font-sans);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.7rem;
+  line-height: 1.3;
+}
+
+.ai-outcomes__card-desc {
+  font-size: 0.83rem;
+  color: rgba(255, 244, 222, 0.78);
+  line-height: 1.62;
+  margin-bottom: 1.35rem;
+  flex-grow: 1;
+}
+
+.ai-outcomes__meta {
+  padding-top: 0.95rem;
+  border-top: 1px solid rgba(255, 244, 222, 0.14);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  line-height: 1.45;
+  color: rgba(255, 244, 222, 0.82);
+}
+
+.ai-outcomes__suitability-label {
+  color: #fcd378;
+  font-weight: 700;
+}
+
+.ai-outcomes__growth-label {
+  color: #fde68a;
+  font-weight: 700;
+}
+
+@media (max-width: 1100px) {
+  .ai-outcomes__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .ai-outcomes {
+    padding-block: 4.25rem;
+  }
+
+  .ai-outcomes__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-outcomes__card:nth-child(even) {
+    margin-top: 0;
+  }
+}

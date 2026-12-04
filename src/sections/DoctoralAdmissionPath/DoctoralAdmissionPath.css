@@ -1,0 +1,91 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.doc-admit-path {
+  padding-block: 5.5rem 6rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+.doc-admit-path--white {
+  background-color: #ffffff;
+  background-image: none;
+}
+
+.doc-admit-path__header {
+  max-width: 740px;
+  margin-bottom: 3.25rem;
+}
+
+.doc-admit-path__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 0.85rem;
+}
+
+.doc-admit-path__subtitle {
+  font-size: 0.94rem;
+  color: var(--color-muted);
+  line-height: 1.65;
+}
+
+.doc-admit-path__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3rem;
+  max-width: 900px;
+  margin-inline: auto;
+}
+
+.doc-admit-path__col-title {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 1.35rem;
+}
+
+.doc-admit-path__steps,
+.doc-admit-path__reqs {
+  display: flex;
+  flex-direction: column;
+  gap: 1.05rem;
+}
+
+.doc-admit-path__step,
+.doc-admit-path__req {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  font-size: 0.82rem;
+  color: var(--color-ink);
+  line-height: 1.45;
+}
+
+.doc-admit-path__num {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: var(--color-primary-bright);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.doc-admit-path__check {
+  color: var(--color-primary-bright);
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+@media (max-width: 760px) {
+  .doc-admit-path {
+    padding-block: 4rem;
+  }
+
+  .doc-admit-path__grid {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+}

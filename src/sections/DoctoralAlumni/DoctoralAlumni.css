@@ -1,0 +1,114 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.doc-alumni {
+  padding-block: 5.5rem 6rem;
+  background-color: #ffffff;
+}
+
+.doc-alumni--surface {
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+
+.doc-alumni__header {
+  max-width: 740px;
+  margin-bottom: 3.25rem;
+}
+
+.doc-alumni__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 1rem;
+}
+
+.doc-alumni__subtitle {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.doc-alumni__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+.doc-alumni__grid--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.doc-alumni__grid--four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.doc-alumni__card {
+  padding: 1.75rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.doc-alumni__author {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 1.15rem;
+}
+
+.doc-alumni__avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  background-color: var(--color-pill-bg);
+}
+
+.doc-alumni__avatar-fallback {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: var(--color-primary-bright);
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.doc-alumni__name {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1.25;
+}
+
+.doc-alumni__role {
+  font-size: 0.75rem;
+  color: var(--color-muted);
+  line-height: 1.35;
+}
+
+.doc-alumni__quote {
+  font-size: 0.82rem;
+  color: var(--color-muted);
+  line-height: 1.65;
+}
+
+@media (max-width: 960px) {
+  .doc-alumni__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .doc-alumni {
+    padding-block: 4rem;
+  }
+
+  .doc-alumni__grid {
+    grid-template-columns: 1fr;
+  }
+}

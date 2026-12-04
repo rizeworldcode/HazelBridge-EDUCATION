@@ -1,0 +1,160 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.doc-credits {
+  padding-block: 5.5rem 6rem;
+  background-color: #ffffff;
+}
+
+.doc-credits--surface {
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+
+.doc-credits__header {
+  max-width: 740px;
+  margin-bottom: 3rem;
+}
+
+.doc-credits__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 1rem;
+}
+
+.doc-credits__subtitle {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.doc-credits__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+.doc-credits__grid--four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-width: 1120px;
+}
+
+.doc-credits__grid--detailed {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 1120px;
+}
+
+.doc-credits__card {
+  padding: 2.15rem 1.5rem;
+  border-radius: 6px;
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  text-align: center;
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.doc-credits__card--detailed {
+  padding: 1.75rem;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+
+.doc-credits--surface .doc-credits__card {
+  background-color: #ffffff;
+}
+
+.doc-credits__card--detailed .doc-credits__top {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 1.15rem;
+  margin-bottom: 1.1rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.doc-credits__num {
+  font-family: var(--font-sans); letter-spacing: -0.025em;
+  font-size: 3.1rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-primary-bright);
+  margin-bottom: 0.35rem;
+}
+
+.doc-credits__card--detailed .doc-credits__num {
+  font-size: 2.4rem;
+  margin-bottom: 0;
+  min-width: 52px;
+}
+
+.doc-credits__unit {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-muted-light);
+  margin-bottom: 0.6rem;
+}
+
+.doc-credits__card--detailed .doc-credits__unit {
+  margin-bottom: 0.18rem;
+}
+
+.doc-credits__label {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.doc-credits__courses {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.doc-credits__course-row {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 0.75rem;
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.doc-credits__course-code {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--color-primary);
+}
+
+.doc-credits__course-title {
+  color: var(--color-ink-soft);
+  font-weight: 500;
+}
+
+.doc-credits__course-cr {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--color-muted);
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .doc-credits__grid--four,
+  .doc-credits__grid--detailed {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .doc-credits {
+    padding-block: 4rem;
+  }
+
+  .doc-credits__grid {
+    grid-template-columns: 1fr;
+  }
+}

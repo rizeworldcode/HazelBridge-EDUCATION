@@ -1,0 +1,195 @@
+@import './variables.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 96px;
+}
+
+main section {
+  position: relative;
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background-color: var(--color-bg);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin-inline: auto;
+  padding-inline: var(--container-padding);
+}
+
+/* Video-matched framed uppercase eyebrow */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.eyebrow::before,
+.eyebrow::after {
+  content: '|';
+  opacity: 0.42;
+  font-weight: 500;
+}
+
+/* Modern geometric display headings matching the Eduvera video typography */
+.section-heading {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  color: var(--color-ink);
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 0.8rem 1.5rem;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #e59208 0%, #c47600 100%);
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  box-shadow: var(--shadow-primary);
+  transition: transform 0.28s var(--ease-framer), box-shadow 0.28s var(--ease-framer),
+    background-color 0.22s ease;
+}
+
+.btn-primary svg {
+  transition: transform 0.28s var(--ease-framer);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 30px -8px rgba(217, 130, 7, 0.5);
+}
+
+.btn-primary:hover svg {
+  transform: translateX(3px);
+}
+
+/* Architectural vertical grid lines pattern for cream surface sections */
+.surface-grid-lines,
+[class*='--surface'] {
+  background-image: linear-gradient(
+    to right,
+    transparent calc(100% - 1px),
+    rgba(6, 33, 71, 0.06) calc(100% - 1px)
+  );
+  background-size: 25% 100%;
+}
+
+/* Scroll-triggered Framer-style reveal animations (SSR-safe via html.has-motion) */
+html.has-motion .hb-reveal-heading {
+  opacity: 0.28;
+  transform: translateY(14px);
+  filter: saturate(0.4);
+  transition: opacity 0.85s var(--ease-framer), transform 0.85s var(--ease-framer),
+    filter 0.85s var(--ease-framer);
+}
+
+html.has-motion .hb-reveal-heading.is-inview {
+  opacity: 1;
+  transform: translateY(0);
+  filter: saturate(1);
+}
+
+html.has-motion .hb-reveal-card {
+  opacity: 0;
+  transform: translateY(26px) scale(0.985);
+  transition: opacity 0.72s var(--ease-framer), transform 0.72s var(--ease-framer),
+    box-shadow 0.25s ease, border-color 0.25s ease;
+  transition-delay: calc(var(--hb-stagger, 0) * 70ms);
+}
+
+html.has-motion .hb-reveal-card.is-inview {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+html.has-motion .hb-reveal-pill {
+  opacity: 0;
+  transform: translateY(10px) rotate(-3deg) scale(0.94);
+  transition: opacity 0.55s var(--ease-framer), transform 0.55s var(--ease-framer);
+  transition-delay: calc(var(--hb-stagger, 0) * 90ms);
+}
+
+html.has-motion .hb-reveal-pill.is-inview {
+  opacity: 1;
+  transform: translateY(0) rotate(0deg) scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.has-motion .hb-reveal-heading,
+  html.has-motion .hb-reveal-card,
+  html.has-motion .hb-reveal-pill {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    transition: none;
+  }
+}
+
+@keyframes hb-float-slow {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-9px) rotate(6deg);
+  }
+}
+
+@keyframes hb-spin-gentle {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

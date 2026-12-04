@@ -1,0 +1,297 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.doc-adm {
+  padding-block: 5.5rem 6rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+.doc-adm--white {
+  background-color: #ffffff;
+  background-image: none;
+}
+
+.doc-adm__header {
+  max-width: 740px;
+  margin-bottom: 3rem;
+}
+
+.doc-adm__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 0.9rem;
+}
+
+.doc-adm__subtitle {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.doc-adm__criteria-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.15rem;
+  margin-bottom: 2rem;
+}
+
+.doc-adm__criterion-card {
+  padding: 1.45rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.doc-adm__criterion-label {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.doc-adm__criterion-text {
+  font-size: 0.82rem;
+  color: var(--color-ink-soft);
+  line-height: 1.6;
+}
+
+.doc-adm__split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 1.5rem;
+  margin-bottom: 3.5rem;
+}
+
+.doc-adm__two-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3.5rem;
+}
+
+.doc-adm__checklist--tight {
+  margin-bottom: 0;
+}
+
+.doc-adm__submit-card {
+  padding: 2rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.doc-adm__card-heading {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 1.15rem;
+}
+
+.doc-adm__checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: 1.5rem;
+}
+
+.doc-adm__check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.85rem;
+  color: var(--color-ink-soft);
+  line-height: 1.5;
+}
+
+.doc-adm__check-icon {
+  color: var(--color-primary-bright);
+  margin-top: 0.1rem;
+  flex-shrink: 0;
+}
+
+.doc-adm__direct-box {
+  padding: 1.25rem;
+  border-radius: 6px;
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+}
+
+.doc-adm__direct-title {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.4rem;
+}
+
+.doc-adm__direct-text {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+.doc-adm__fees-card {
+  padding: 2.15rem;
+  border-radius: 6px;
+  background: radial-gradient(circle at 85% 20%, rgba(229, 146, 8, 0.18), transparent 55%),
+    #061b3a;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+.doc-adm__fees-eyebrow {
+  color: #38bdf8;
+}
+
+.doc-adm__fees-title {
+  margin-top: 0.6rem;
+  color: #ffffff;
+  font-size: 1.7rem;
+  margin-bottom: 0.75rem;
+}
+
+.doc-adm__fees-sub {
+  font-size: 0.84rem;
+  color: rgba(6, 33, 71, 0.65);
+  line-height: 1.6;
+  margin-bottom: 1.75rem;
+}
+
+.doc-adm__fee-stats {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+  margin-bottom: 1.75rem;
+}
+
+.doc-adm__fee-box {
+  padding: 1.1rem 1.25rem;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.doc-adm__fee-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(6, 33, 71, 0.65);
+  margin-bottom: 0.3rem;
+}
+
+.doc-adm__fee-val {
+  font-size: 1.28rem;
+  font-weight: 700;
+  color: #e2b458;
+}
+
+.doc-adm__support-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #cbd5e1;
+  margin-bottom: 0.65rem;
+}
+
+.doc-adm__support-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.doc-adm__support-pill {
+  padding: 0.4rem 0.85rem;
+  border-radius: var(--radius-pill);
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #fff4de;
+}
+
+.doc-adm__apply-title {
+  text-align: center;
+  font-size: clamp(1.5rem, 2.8vw, 2rem);
+  margin-bottom: 2rem;
+}
+
+.doc-adm__apply-title--left {
+  text-align: left;
+  font-size: clamp(1.35rem, 2.4vw, 1.65rem);
+  margin-bottom: 1.35rem;
+}
+
+.doc-adm__apply-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.doc-adm__apply-grid--four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.doc-adm__step-card {
+  padding: 1.5rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.doc-adm__step-num {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--color-primary-bright);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-bottom: 0.85rem;
+}
+
+.doc-adm__step-title {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.45rem;
+}
+
+.doc-adm__step-desc {
+  font-size: 0.81rem;
+  color: var(--color-muted);
+  line-height: 1.55;
+}
+
+@media (max-width: 960px) {
+  .doc-adm__criteria-grid,
+  .doc-adm__apply-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .doc-adm__split,
+  .doc-adm__two-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .doc-adm {
+    padding-block: 4rem;
+  }
+
+  .doc-adm__criteria-grid,
+  .doc-adm__apply-grid {
+    grid-template-columns: 1fr;
+  }
+}

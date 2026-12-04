@@ -1,0 +1,110 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.doc-inst {
+  padding-block: 5.5rem 6rem;
+  background-color: #ffffff;
+}
+
+.doc-inst--surface {
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+
+.doc-inst--surface .doc-inst__facts-card {
+  background-color: #ffffff;
+}
+
+.doc-inst__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.doc-inst__header {
+  margin-bottom: 1.5rem;
+}
+
+.doc-inst__title {
+  margin-top: 0.65rem;
+  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+}
+
+.doc-inst__photo-wrap {
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: var(--shadow-card);
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+
+.doc-inst__photo {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.doc-inst__facts-card {
+  padding: 2.25rem;
+  border-radius: 6px;
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+}
+
+.doc-inst__facts-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 1.5rem;
+}
+
+.doc-inst__facts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.doc-inst__fact {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
+.doc-inst__fact-icon {
+  color: var(--color-primary);
+  display: grid;
+  place-items: center;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.doc-inst--gold .doc-inst__fact-icon {
+  color: #ca8a04;
+}
+
+.doc-inst__fact-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.2rem;
+}
+
+.doc-inst__fact-desc {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 860px) {
+  .doc-inst {
+    padding-block: 4rem;
+  }
+
+  .doc-inst__grid {
+    grid-template-columns: 1fr;
+  }
+}

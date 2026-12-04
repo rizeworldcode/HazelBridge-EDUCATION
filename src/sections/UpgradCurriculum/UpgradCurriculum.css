@@ -1,0 +1,200 @@
+/* Eduvera-inspired architectural Curriculum accordion timeline */
+.upgrad-curr {
+  padding-block: 6rem 6.5rem;
+  background-color: #ffffff;
+}
+
+.upgrad-curr--surface {
+  background-color: #fff4de;
+  background-image: linear-gradient(
+    to right,
+    rgba(6, 33, 71, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+}
+
+.upgrad-curr__header {
+  max-width: 720px;
+  margin-bottom: 3.5rem;
+}
+
+.upgrad-curr__title {
+  margin-top: 0.7rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 0.85rem;
+}
+
+.upgrad-curr__subtitle {
+  font-size: 0.96rem;
+  color: var(--color-muted);
+  line-height: 1.66;
+}
+
+.upgrad-curr__timeline {
+  max-width: 880px;
+}
+
+.upgrad-curr__row {
+  display: flex;
+  align-items: stretch;
+  gap: 1.25rem;
+}
+
+.upgrad-curr__rail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 1.45rem;
+  flex-shrink: 0;
+}
+
+.upgrad-curr__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background-color: #ffffff;
+  border: 2px solid rgba(6, 33, 71, 0.28);
+}
+
+.upgrad-curr__dot--active {
+  background-color: #e59208;
+  border-color: #e59208;
+  box-shadow: 0 0 0 4px rgba(229, 146, 8, 0.16);
+}
+
+.upgrad-curr__stem {
+  width: 2px;
+  flex: 1;
+  background-color: rgba(6, 33, 71, 0.14);
+  margin-top: 0.45rem;
+}
+
+.upgrad-curr__row:last-child .upgrad-curr__stem {
+  display: none;
+}
+
+.upgrad-curr__card {
+  flex: 1 1 0;
+  min-width: 0;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  background-color: #fffaf2;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 18px 36px -28px rgba(6, 33, 71, 0.22);
+}
+
+.upgrad-curr--surface .upgrad-curr__card {
+  background-color: #ffffff;
+}
+
+.upgrad-curr__card--open {
+  border-color: #e59208;
+}
+
+.upgrad-curr__row:last-child .upgrad-curr__card {
+  margin-bottom: 0;
+}
+
+.upgrad-curr__trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  text-align: left;
+}
+
+.upgrad-curr__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.45rem;
+}
+
+.upgrad-curr__pill {
+  padding: 0.22rem 0.65rem;
+  border-radius: 6px;
+  background-color: #062147;
+  color: #fff4de;
+  font-size: 0.64rem;
+  font-weight: 700;
+}
+
+.upgrad-curr__weeks {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #e59208;
+}
+
+.upgrad-curr__mod-title {
+  font-family: var(--font-sans);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1.4;
+}
+
+.upgrad-curr__chevron {
+  color: #e59208;
+  display: inline-flex;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.upgrad-curr__card--open .upgrad-curr__chevron {
+  transform: rotate(180deg);
+}
+
+.upgrad-curr__body {
+  padding: 1rem 1.5rem 1.35rem;
+  border-top: 1px solid rgba(6, 33, 71, 0.1);
+}
+
+.upgrad-curr__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.upgrad-curr__item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.84rem;
+  color: var(--color-ink);
+  line-height: 1.48;
+}
+
+.upgrad-curr__check {
+  color: #e59208;
+  display: inline-flex;
+  flex-shrink: 0;
+}
+
+.upgrad-curr__deliverable {
+  display: inline-block;
+  margin-top: 0.95rem;
+  padding: 0.34rem 0.78rem;
+  border-radius: 6px;
+  background-color: #fff4de;
+  border: 1px solid rgba(6, 33, 71, 0.14);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #062147;
+}
+
+@media (max-width: 600px) {
+  .upgrad-curr {
+    padding-block: 4.25rem;
+  }
+
+  .upgrad-curr__row {
+    gap: 0.8rem;
+  }
+}

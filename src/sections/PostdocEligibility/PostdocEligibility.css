@@ -1,0 +1,83 @@
+/* Eduvera-inspired architectural subpage section geometry */
+.postdoc-elig {
+  padding-block: 5.5rem 6rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+.postdoc-elig--white {
+  background-color: #ffffff;
+  background-image: none;
+}
+
+.postdoc-elig__header {
+  max-width: 740px;
+  margin-bottom: 3rem;
+}
+
+.postdoc-elig__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 0.85rem;
+}
+
+.postdoc-elig__subtitle {
+  font-size: 0.94rem;
+  color: var(--color-muted);
+  line-height: 1.65;
+}
+
+.postdoc-elig__wrap {
+  max-width: 920px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.postdoc-elig__lead-card,
+.postdoc-elig__card {
+  padding: 1.5rem 1.65rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  box-shadow: 0 22px 44px -28px rgba(6, 33, 71, 0.22);
+}
+
+.postdoc-elig--white .postdoc-elig__lead-card,
+.postdoc-elig--white .postdoc-elig__card {
+  background-color: #fff4de;
+  background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);
+  background-size: 140px 100%;
+}
+
+.postdoc-elig__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.postdoc-elig__card-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.45rem;
+}
+
+.postdoc-elig__card-desc {
+  font-size: 0.78rem;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+@media (max-width: 820px) {
+  .postdoc-elig__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .postdoc-elig {
+    padding-block: 4rem;
+  }
+}

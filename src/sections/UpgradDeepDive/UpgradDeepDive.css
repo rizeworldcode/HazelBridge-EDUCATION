@@ -1,0 +1,85 @@
+/* Eduvera-inspired Warm Cream grid + Coral-bordered Deep Dive cards */
+.upgrad-dive {
+  padding-block: 6rem 6.5rem;
+  background-color: #fff4de;
+  background-image: linear-gradient(
+    to right,
+    rgba(6, 33, 71, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+}
+
+.upgrad-dive--white {
+  background-color: #ffffff;
+  background-image: none;
+}
+
+.upgrad-dive__header {
+  max-width: 720px;
+  margin-bottom: 3.5rem;
+}
+
+.upgrad-dive__title {
+  margin-top: 0.8rem;
+  font-family: var(--font-sans);
+  font-size: clamp(2.15rem, 4vw, 3.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+}
+
+.upgrad-dive__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.upgrad-dive__item {
+  padding: 2rem 1.85rem;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  border-left: 4px solid #e59208;
+  box-shadow: 0 20px 42px -28px rgba(6, 33, 71, 0.22);
+}
+
+.upgrad-dive--white .upgrad-dive__item {
+  background-color: #fff4de;
+}
+
+.upgrad-dive__heading-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.65rem;
+}
+
+.upgrad-dive__icon {
+  color: #e59208;
+  display: inline-flex;
+  flex-shrink: 0;
+}
+
+.upgrad-dive__item-title {
+  font-family: var(--font-sans);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.upgrad-dive__desc {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  line-height: 1.66;
+}
+
+@media (max-width: 760px) {
+  .upgrad-dive {
+    padding-block: 4.25rem;
+  }
+
+  .upgrad-dive__list {
+    grid-template-columns: 1fr;
+  }
+}
