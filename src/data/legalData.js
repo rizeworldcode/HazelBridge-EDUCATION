@@ -8,7 +8,7 @@ export const PRIVACY_POLICY_DATA = {
   sidebarTitle: 'Privacy Policy Clauses',
   sidebarNote: 'Includes UK GDPR & PECR sections (13–18), added November 2026.',
   sidebarContactLabel: 'Data Protection Contact',
-  sidebarContactEmail: 'hazelbridgeedu.com',
+  sidebarContactEmail: 'Admissions@hazelbridgeedu.com',
   sections: [
     {
       id: 'section-1',
@@ -153,7 +153,7 @@ export const PRIVACY_POLICY_DATA = {
         {
           type: 'paragraph',
           text: 'To exercise these rights, contact us at: ',
-          email: 'hazelbridgeedu.com',
+          email: 'Admissions@hazelbridgeedu.com',
         },
       ],
     },
@@ -232,8 +232,8 @@ export const PRIVACY_POLICY_DATA = {
         {
           type: 'contact-meta',
           items: [
-            { label: 'Email', value: 'hazelbridgeedu.com', href: 'mailto:hazelbridgeedu.com' },
-            { label: 'General', value: 'hazelbridgeedu.com', href: 'mailto:hazelbridgeedu.com' },
+            { label: 'Email', value: 'Admissions@hazelbridgeedu.com', href: 'mailto:Admissions@hazelbridgeedu.com' },
+            { label: 'General', value: 'Admissions@hazelbridgeedu.com', href: 'mailto:Admissions@hazelbridgeedu.com' },
             { label: 'Website', value: 'www.hazelbridgeedu.com', href: 'https://www.hazelbridgeedu.com' },
           ],
         },
@@ -259,7 +259,7 @@ export const PRIVACY_POLICY_DATA = {
         {
           type: 'paragraph',
           text: 'The controller of your personal data is AcdyOn Technologies LLC, Wyoming, United States. Contact us about data protection at ',
-          email: 'hazelbridgeedu.com',
+          email: 'Admissions@hazelbridgeedu.com',
           suffix: '.',
         },
       ],
@@ -300,7 +300,7 @@ export const PRIVACY_POLICY_DATA = {
         {
           type: 'paragraph',
           text: 'UK law generally requires consent for cookies and similar technologies that are not strictly necessary. You can block or delete them through your browser settings, and you can object to this use of your data by emailing ',
-          email: 'hazelbridgeedu.com',
+          email: 'Admissions@hazelbridgeedu.com',
           suffix: '.',
         },
         {
@@ -310,7 +310,7 @@ export const PRIVACY_POLICY_DATA = {
         {
           type: 'paragraph',
           text: 'If you want to know where we got your details, email ',
-          email: 'hazelbridgeedu.com',
+          email: 'Admissions@hazelbridgeedu.com',
           suffix:
             ' and we will tell you the source. If we obtain your data from someone other than you, we will give you this privacy information within one month at the latest, or when we first contact you, unless a legal exception applies.',
         },
@@ -367,7 +367,7 @@ export const PRIVACY_POLICY_DATA = {
         {
           type: 'paragraph',
           text: 'Your data is transferred to and processed outside the United Kingdom, including in the United States and India, and in other countries where our providers or partner institutions operate. UK law requires such transfers to be covered by UK adequacy regulations, appropriate safeguards, or a permitted exception. You can ask us which of these applies to your data by emailing ',
-          email: 'hazelbridgeedu.com',
+          email: 'Admissions@hazelbridgeedu.com',
           suffix: '.',
         },
         {
@@ -405,7 +405,7 @@ export const PRIVACY_POLICY_DATA = {
         {
           type: 'paragraph',
           text: 'To use any right, email ',
-          email: 'hazelbridgeedu.com',
+          email: 'Admissions@hazelbridgeedu.com',
           suffix:
             '. There is normally no fee. We may need to verify your identity. We respond within one month, which can be extended by up to two further months for complex or multiple requests; if so, we will tell you within the first month.',
         },
@@ -419,7 +419,7 @@ export const PRIVACY_POLICY_DATA = {
         {
           type: 'paragraph',
           text: 'If you are unhappy with how we handle your personal data, email ',
-          email: 'hazelbridgeedu.com',
+          email: 'Admissions@hazelbridgeedu.com',
           suffix:
             ' with the subject "Data protection complaint". We will acknowledge your complaint within 30 days, look into it without undue delay, and tell you the outcome.',
         },
@@ -434,7 +434,7 @@ export const PRIVACY_POLICY_DATA = {
   footerCallout: {
     title: 'Privacy enquiries',
     prefix: 'Contact ',
-    email: 'hazelbridgeedu.com',
+    email: 'Admissions@hazelbridgeedu.com',
     suffix: ' for all data protection matters.',
   },
 };
@@ -449,7 +449,7 @@ export const TERMS_CONDITIONS_DATA = {
   sidebarTitle: 'Terms & Conditions Clauses',
   sidebarNote: 'Governs platform usage, service scope, fees, and institutional disclaimers.',
   sidebarContactLabel: 'Legal & Admissions Enquiries',
-  sidebarContactEmail: 'hazelbridgeedu.com',
+  sidebarContactEmail: 'Admissions@hazelbridgeedu.com',
   sections: [
     {
       id: 'section-1',
@@ -678,7 +678,7 @@ export const TERMS_CONDITIONS_DATA = {
         {
           type: 'contact-meta',
           items: [
-            { label: 'Email', value: 'hazelbridgeedu.com', href: 'mailto:hazelbridgeedu.com' },
+            { label: 'Email', value: 'Admissions@hazelbridgeedu.com', href: 'mailto:Admissions@hazelbridgeedu.com' },
             { label: 'Website', value: 'www.hazelbridgeedu.com', href: 'https://www.hazelbridgeedu.com' },
           ],
         },
@@ -692,7 +692,7 @@ export const TERMS_CONDITIONS_DATA = {
   footerCallout: {
     title: 'Questions about these terms?',
     prefix: 'Contact ',
-    email: 'hazelbridgeedu.com',
+    email: 'Admissions@hazelbridgeedu.com',
     suffix: '',
   },
 };
@@ -708,7 +708,7 @@ export const REFUND_POLICY_DATA = {
   sidebarNote:
     'Covers cooling-off period, institutional submission rules, timelines, and non-refundable components.',
   sidebarContactLabel: 'Refund & Support Enquiries',
-  sidebarContactEmail: 'hazelbridgeedu.com',
+  sidebarContactEmail: 'Admissions@hazelbridgeedu.com',
   sections: [
     {
       id: 'section-1',
@@ -769,7 +769,7 @@ export const REFUND_POLICY_DATA = {
         {
           type: 'paragraph',
           text: 'Refund requests under this clause must be submitted in writing to: ',
-          email: 'hazelbridgeedu.com',
+          email: 'Admissions@hazelbridgeedu.com',
         },
         {
           type: 'paragraph',
@@ -954,7 +954,7 @@ export const REFUND_POLICY_DATA = {
         {
           type: 'contact-meta',
           items: [
-            { label: 'Email', value: 'hazelbridgeedu.com', href: 'mailto:hazelbridgeedu.com' },
+            { label: 'Email', value: 'Admissions@hazelbridgeedu.com', href: 'mailto:Admissions@hazelbridgeedu.com' },
             { label: 'Website', value: 'www.hazelbridgeedu.com', href: 'https://www.hazelbridgeedu.com' },
           ],
         },
@@ -970,7 +970,7 @@ export const REFUND_POLICY_DATA = {
   footerCallout: {
     title: 'Questions about this policy?',
     prefix: 'Contact us at ',
-    email: 'hazelbridgeedu.com',
+    email: 'Admissions@hazelbridgeedu.com',
     suffix: ' — we aim to respond within 2 business days.',
   },
 };
@@ -986,7 +986,7 @@ export const COOKIE_POLICY_DATA = {
   sidebarNote:
     'Explains cookie categories, third-party analytics tools, retention windows, and opt-out controls.',
   sidebarContactLabel: 'Cookie & Privacy Enquiries',
-  sidebarContactEmail: 'hazelbridgeedu.com',
+  sidebarContactEmail: 'Admissions@hazelbridgeedu.com',
   sections: [
     {
       id: 'section-1',
@@ -1120,7 +1120,7 @@ export const COOKIE_POLICY_DATA = {
         {
           type: 'contact-meta',
           items: [
-            { label: 'Email', value: 'hazelbridgeedu.com', href: 'mailto:hazelbridgeedu.com' },
+            { label: 'Email', value: 'Admissions@hazelbridgeedu.com', href: 'mailto:Admissions@hazelbridgeedu.com' },
             { label: 'Website', value: 'www.hazelbridgeedu.com', href: 'https://www.hazelbridgeedu.com' },
           ],
         },
