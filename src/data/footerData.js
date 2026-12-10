@@ -86,14 +86,13 @@ export const FOOTER_OFFICES = [
     code: 'US',
     entity: 'HazelBridge Education LLC',
     email: 'Admissions@hazelbridgeedu.com',
-    phone: '+1 213 534 7859',
     address: '5911 Balcones Drive, Suite 100, Austin, Texas, 78731',
   },
   {
     id: 'in',
     heading: 'INDIA',
     code: 'IN',
-    entity: 'REBB Ventures Private Limited',
+    entity: 'HazelBridge Education Private Limited',
     email: 'Admissions@hazelbridgeedu.com',
     phone: '+91 8502065088',
     address: 'G02, C-125, Sector 63, Noida',
@@ -109,5 +108,5 @@ export const FOOTER_LEGAL_LINKS = [
 
 export const FOOTER_ENTITIES = [
   'USA Entity: HazelBridge Education LLC - Austin, Texas, United States',
-  'India Operational Entity: REBB Ventures Private Limited - Noida, UP, India',
+  'India Operational Entity: HazelBridge Education Private Limited - Noida, UP, India',
 ];

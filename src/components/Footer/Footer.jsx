@@ -83,7 +83,7 @@ export default function Footer() {
             <div className="footer__kv-row">
               <span className="footer__kv-label">Contact Us</span>
               <div className="footer__kv-values">
-                {FOOTER_OFFICES.map((office) => (
+                {FOOTER_OFFICES.filter((office) => office.phone).map((office) => (
                   <span key={`${office.id}-phone`}>
                     {office.code}: {office.phone}
                   </span>
@@ -193,15 +193,17 @@ export default function Footer() {
                   <span>{office.email}</span>
                 </a>
 
-                <a
-                  href={`tel:${office.phone.replace(/\s+/g, '')}`}
-                  className="footer__office-row footer__office-row--link"
-                >
-                  <span className="footer__office-icon" aria-hidden="true">
-                    <PhoneIcon />
-                  </span>
-                  <span>{office.phone}</span>
-                </a>
+                {office.phone && (
+                  <a
+                    href={`tel:${office.phone.replace(/\s+/g, '')}`}
+                    className="footer__office-row footer__office-row--link"
+                  >
+                    <span className="footer__office-icon" aria-hidden="true">
+                      <PhoneIcon />
+                    </span>
+                    <span>{office.phone}</span>
+                  </a>
+                )}
 
                 <div className="footer__office-row">
                   <span className="footer__office-icon" aria-hidden="true">

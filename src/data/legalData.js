@@ -102,7 +102,7 @@ export const PRIVACY_POLICY_DATA = {
             },
             {
               label: 'Operational Partners',
-              text: 'REBB Ventures Private Limited (India) and affiliated entities that assist in delivering our services.',
+              text: 'HazelBridge Education Private Limited (India) and affiliated entities that assist in delivering our services.',
             },
             {
               label: 'Service Providers',
@@ -241,7 +241,7 @@ export const PRIVACY_POLICY_DATA = {
           type: 'entities',
           items: [
             'AcdyOn Technologies LLC, Wyoming, United States',
-            'REBB Ventures Private Limited, Noida, UP, India',
+            'HazelBridge Education Private Limited, Noida, UP, India',
           ],
         },
       ],
@@ -361,7 +361,7 @@ export const PRIVACY_POLICY_DATA = {
             'Email, phone, SMS, and messaging providers, including WhatsApp',
             'Analytics and advertising providers, including Google, Meta, Microsoft, and OpenAI',
             'Partner universities and academic institutions relevant to your enquiry or application',
-            'REBB Ventures Private Limited (India) and our professional advisers',
+            'HazelBridge Education Private Limited (India) and our professional advisers',
           ],
         },
         {
@@ -662,7 +662,7 @@ export const TERMS_CONDITIONS_DATA = {
         },
         {
           type: 'paragraph',
-          text: 'For services delivered through REBB Ventures Private Limited, the laws of India may apply to the extent relevant to the service engagement. The applicable jurisdiction will be specified in your service agreement.',
+          text: 'For services delivered through HazelBridge Education Private Limited, the laws of India may apply to the extent relevant to the service engagement. The applicable jurisdiction will be specified in your service agreement.',
         },
       ],
     },
@@ -961,7 +961,7 @@ export const REFUND_POLICY_DATA = {
         {
           type: 'entities',
           items: [
-            'Operational Entities: AcdyOn Technologies LLC (USA) and affiliated operational partners including REBB Ventures Private Limited (India)',
+            'Operational Entities: AcdyOn Technologies LLC (USA) and affiliated operational partners including HazelBridge Education Private Limited (India)',
           ],
         },
       ],

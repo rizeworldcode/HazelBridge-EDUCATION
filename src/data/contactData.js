@@ -6,7 +6,6 @@ export const CONTACT_HERO_DATA = {
 };
 
 export const CONTACT_PHONES = [
-  { id: 'us', country: 'UNITED STATES', code: 'US', phone: '+1 213 534 7859' },
   { id: 'in', country: 'INDIA', code: 'IN', phone: '+91 8502065088' },
 ];
 
