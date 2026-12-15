@@ -64,7 +64,7 @@ export default function AiCertificate({
             </div>
 
             <div className="ai-certificate__sign-right">
-              <div className="ai-certificate__sign-val">SHISHIR SINGH</div>
+              <div className="ai-certificate__sign-val">SACHIN YADAV</div>
               <div className="ai-certificate__sign-label">Founder &amp; CEO</div>
             </div>
           </div>

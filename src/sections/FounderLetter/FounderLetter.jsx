@@ -1,4 +1,3 @@
-import founderImg from '../../assets/founder.jpg';
 import { FOUNDER_LETTER_DATA } from '../../data/aboutData';
 import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor';
 import './FounderLetter.css';
@@ -20,12 +19,8 @@ export default function FounderLetter() {
 
         <div className="founder-letter__layout">
           <aside className="founder-letter__profile">
-            <div className="founder-letter__photo-wrap">
-              <img
-                src={founderImg}
-                alt={`${FOUNDER_LETTER_DATA.founderName}, ${FOUNDER_LETTER_DATA.founderRole}`}
-                className="founder-letter__photo"
-              />
+            <div className="founder-letter__monogram" aria-hidden="true">
+              SY
             </div>
             <div className="founder-letter__name">{FOUNDER_LETTER_DATA.founderName}</div>
             <div className="founder-letter__role">{FOUNDER_LETTER_DATA.founderRole}</div>

@@ -36,18 +36,20 @@
   border: 1px solid rgba(6, 33, 71, 0.1);
 }
 
-.founder-letter__photo-wrap {
-  border-radius: 140px 140px 8px 8px;
-  overflow: hidden;
-  border: 2px solid #e59208;
+.founder-letter__monogram {
+  width: 68px;
+  height: 68px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
   margin-bottom: 1.1rem;
   background-color: #062147;
-}
-
-.founder-letter__photo {
-  width: 100%;
-  aspect-ratio: 3 / 4;
-  object-fit: cover;
+  border: 2px solid #e59208;
+  color: #fcd378;
+  font-family: var(--font-serif, Georgia, serif);
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
 }
 
 .founder-letter__name {

@@ -183,7 +183,7 @@ export const ACADEMIC_ADVANCEMENT_DATA = {
 export const FOUNDER_LETTER_DATA = {
   eyebrow: 'WHY HAZELBRIDGE EDUCATION EXISTS',
   title: 'A letter from the founder',
-  founderName: 'Shishir Singh',
+  founderName: 'Sachin Yadav',
   founderRole: 'Founder, HazelBridge Education',
   paragraphs: [
     'HazelBridge Education was created because I saw the same story repeat itself too many times — accomplished professionals with 15, 20, sometimes 30 years of industry leadership, domain expertise, and measurable impact, yet without the academic credentials that reflected any of it.',
