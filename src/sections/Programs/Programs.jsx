@@ -10,6 +10,7 @@ import {
 } from '../../components/Icons/Icons';
 import campusPhoto from '../../assets/kennedy-phd-campus.jpg';
 import { useRouter } from '../../context/useRouter';
+import { isPagePaused } from '../../data/pausedPages';
 import { PROGRAMS_LIST } from '../../data/programsData';
 import './Programs.css';
 
@@ -36,7 +37,10 @@ const PROGRAM_ROUTES = {
  */
 export default function Programs() {
   const { navigate } = useRouter();
-  const [openId, setOpenId] = useState(PROGRAMS_LIST[0]?.id || null);
+  const visiblePrograms = PROGRAMS_LIST.filter(
+    (program) => !isPagePaused(PROGRAM_ROUTES[program.id]),
+  );
+  const [openId, setOpenId] = useState(visiblePrograms[0]?.id || null);
 
   const toggleRow = (id) => {
     setOpenId((prev) => (prev === id ? null : id));
@@ -71,7 +75,7 @@ export default function Programs() {
 
           <div className="programs__accordion-col">
             <div className="programs__list">
-              {PROGRAMS_LIST.map((program) => {
+              {visiblePrograms.map((program) => {
                 const isOpen = openId === program.id;
                 const IconComponent = PROGRAM_ICONS[program.icon] || BadgeCheckIcon;
                 const targetPage = PROGRAM_ROUTES[program.id];

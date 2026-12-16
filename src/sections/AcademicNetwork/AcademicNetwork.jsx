@@ -1,4 +1,5 @@
 import { NETWORK_STATS, UNIVERSITY_PARTNERS } from '../../data/networkData';
+import { isUniversityPaused } from '../../data/pausedPages';
 import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor';
 import UniversityLogoImg from '../../components/UniversityLogoImg/UniversityLogoImg';
 import './AcademicNetwork.css';
@@ -37,7 +38,13 @@ function GeometricStarDivider() {
  * and a full-width oversized horizontal typography marquee.
  */
 export default function AcademicNetwork() {
-  const repeatedPartners = [...UNIVERSITY_PARTNERS, ...UNIVERSITY_PARTNERS];
+  const activePartners = UNIVERSITY_PARTNERS.filter(
+    (partner) => !isUniversityPaused(partner.name) && !isUniversityPaused(partner.id),
+  );
+  const repeatedPartners =
+    activePartners.length === 1
+      ? Array(4).fill(activePartners[0])
+      : [...activePartners, ...activePartners];
 
   return (
     <section id="network" className="network">

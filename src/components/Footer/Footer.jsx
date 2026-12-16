@@ -9,6 +9,7 @@ import {
   PhoneIcon,
   SmallBuildingIcon,
 } from '../Icons/Icons';
+import { filterActiveItems } from '../../data/pausedPages';
 import {
   FOOTER_DIRECTORY_GROUPS,
   FOOTER_ENTITIES,
@@ -104,7 +105,7 @@ export default function Footer() {
             <div className="footer__kv-row">
               <h3 className="footer__kv-label">Explore</h3>
               <ul className="footer__links">
-                {FOOTER_EXPLORE_LINKS.map((link) => (
+                {filterActiveItems(FOOTER_EXPLORE_LINKS).map((link) => (
                   <li key={link.label}>
                     <a
                       href={link.href}
@@ -147,7 +148,12 @@ export default function Footer() {
         </div>
 
         <nav className="footer__directory" aria-label="Programmes & Pathways Directory">
-          {FOOTER_DIRECTORY_GROUPS.map((group) => (
+          {FOOTER_DIRECTORY_GROUPS.map((group) => ({
+            ...group,
+            links: filterActiveItems(group.links),
+          }))
+            .filter((group) => group.links.length > 0)
+            .map((group) => (
             <div key={group.id} className="footer__dir-col">
               <h3 className="footer__dir-heading">{group.title}</h3>
               <ul className="footer__dir-list">

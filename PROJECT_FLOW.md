@@ -53,13 +53,18 @@ institute/
 │   ├── App.jsx                   <-- PAGE_COMPONENTS route registry
 │   ├── context/RouterContext.jsx <-- PAGE_TO_PATH URL map & navigate(pageId, hash)
 │   ├── components/
-│   │   ├── Icons/Icons.jsx       <-- Inline SVGs (no external icon library)
+│   │   ├── Icons/Icons.jsx       <-- React Icons (react-icons/fa6, hi2, io5)
+│   │   ├── UniversityLogoImg/    <-- Contrast-safe university partner logo frame
 │   │   ├── Navbar/
 │   │   │   ├── Navbar.jsx        <-- Top nav + mobile accordion drawer
-│   │   │   └── SplitMegaMenu.jsx <-- Doctoral split mega menu (checks item.page)
-│   │   └── Footer/Footer.jsx
+│   │   │   ├── NavDropdown.jsx   <-- Programs / Universities dropdown (filters pausedPages)
+│   │   │   └── SplitMegaMenu.jsx <-- Doctoral split mega menu (filters pausedPages)
+│   │   └── Footer/Footer.jsx     <-- Footer + clickable 5-col directory (filters pausedPages)
 │   ├── data/
+│   │   ├── pausedPages.js        <-- CENTRAL TEMPORARY PAUSE LIST (hide/restore pages without deleting!)
+│   │   ├── universityLogos.js    <-- Partner university logo mapping (`/public/logo/*`)
 │   │   ├── doctoralMenuData.js   <-- Doctoral mega-menu categories & items
+│   │   ├── footerData.js         <-- Footer directory, US/India offices, legal links
 │   │   ├── navigation.js         <-- Top-level nav bar items
 │   │   └── <program>Data.js      <-- Structured section copy & FAQ arrays per page
 │   ├── pages/
@@ -122,6 +127,7 @@ Reuse existing sections inside `src/sections/` and pass the exact expected prop 
 | Cybersecurity & AI Mastery | `cybersecurity-ai` | `/programs/cybersecurity-ai` | `CybersecurityPage` | Done |
 | AI for Business Leaders | `ai-business-leaders` | `/programs/ai-business-leaders` | `AiBusinessLeadersPage` | Done |
 | Corporate Training | `corporate-training` | `/programs/corporate-training` | `CorporateTrainingPage` | Done |
+| Investment Banking | `investment-banking` | `/programs/investment-banking` | `InvestmentBankingPage` | Done |
 
 ### Universities Dropdown (`src/data/navigation.js`)
 | Category | Menu Item | `pageId` | Route | Component | Status |
@@ -165,6 +171,47 @@ Reuse existing sections inside `src/sections/` and pass the exact expected prop 
 
 ---
 
+---
+
+## 5B. Temporary Paused Pages & Quick Restore Guide
+
+> **How to Pause or Restore Pages (For Future AI Agents / Developers):**
+> When the user tags `@PROJECT_FLOW.md` and asks to **pause/hide** pages for a few days OR **restore/unpause** previously paused pages back to their exact original positions:
+> 1. **DO NOT delete page files, components, routes in `App.jsx`/`RouterContext.jsx`, or menu items in `navigation.js`/`doctoralMenuData.js`/`footerData.js`.**
+> 2. Open `src/data/pausedPages.js` and add or remove the `pageId` keys inside `PAUSED_PAGES = [...]`.
+> 3. `PAUSED_PAGES` automatically hides paused pages from:
+>    - `RouterContext.jsx` (blocks direct URL access by redirecting cleanly to `'home'`)
+>    - `Navbar.jsx`, `NavDropdown.jsx`, `SplitMegaMenu.jsx` (desktop dropdowns & mobile drawer)
+>    - `Footer.jsx` (`FOOTER_EXPLORE_LINKS` & `FOOTER_DIRECTORY_GROUPS`)
+>    - `DoctoralDirectory.jsx`, `UniversityPartnersCarousel.jsx`, `UpgradProgramGrid.jsx`, `HonoraryInstitutions.jsx`, `Programs.jsx`, `FindYourPath.jsx`
+> 4. To restore all pages after 3–4 days: set `PAUSED_PAGES = []` (or remove only the requested IDs) and update the table below + run `npm run lint` and `npm run build`.
+
+### Currently Paused Pages Registry
+
+> **Restore Command:** When user asks to restore these pages, clear `PAUSED_PAGES = []` inside [pausedPages.js](file:///c:/Users/Admin/Desktop/ady/institute/src/data/pausedPages.js), mark rows below as `Active`, and run `npm run lint` + `npm run build`.
+
+| Page Name | `pageId` | Original Route | Category / Original Locations | Paused Date | Status |
+| --- | --- | --- | --- | --- | --- |
+| LSMT DBA | `lsmt-dba` | `/doctoral/lsmt-dba` | Doctoral → DBA, All DBA, Partner Universities, Footer DBA, Home Hero/Marquee/Network | 2026-12-16 | Paused |
+| EIMT DBA | `eimt-dba` | `/doctoral/eimt-dba` | Doctoral → DBA, All DBA, Partner Universities, Footer DBA, Home Hero/Marquee/Network | 2026-12-16 | Paused |
+| Birchwood DBA | `birchwood-dba` | `/doctoral/birchwood-dba` | Doctoral → DBA, All DBA, Partner Universities, Footer DBA, Home Hero/Marquee/Network | 2026-12-16 | Paused |
+| Florida Coastal University DBA | `florida-coastal-dba` | `/doctoral/florida-coastal-dba` | Doctoral → DBA, Partner Universities, Footer DBA | 2026-12-16 | Paused |
+| Florida Coastal University DCS | `dcs` | `/doctoral/dcs` | Doctoral → DCS & Ed.D., Footer PhD/DCS/Ed.D. | 2026-12-16 | Paused |
+| Florida Coastal University Ed.D. | `edd` | `/doctoral/edd` | Doctoral → DCS & Ed.D., Footer PhD/DCS/Ed.D. | 2026-12-16 | Paused |
+| Sabal University DBA | `sabal-dba` | `/doctoral/sabal-dba` | Doctoral → DBA, Partner Universities, Footer DBA | 2026-12-16 | Paused |
+| Sabal University Ed.D. | `sabal-edd` | `/doctoral/sabal-edd` | Doctoral → DCS & Ed.D., Footer PhD/DCS/Ed.D. | 2026-12-16 | Paused |
+| IIIT-Bangalore & IIM Udaipur | `iiitb-iimu-cto` | `/programs/iiitb-iimu-cto` | Doctoral → upGrad: Leadership & AI, Partner Universities, All upGrad, Footer upGrad | 2026-12-16 | Paused |
+| University of Waterloo | `waterloo-ai-cto` | `/programs/waterloo-ai-cto` | Doctoral → upGrad: Leadership & AI, Partner Universities, All upGrad, Footer upGrad | 2026-12-16 | Paused |
+| ESGCI, Paris | `esgci-paris-dba` | `/programs/esgci-paris-dba` | Doctoral → upGrad: Leadership & AI, Partner Universities, All upGrad, Footer upGrad | 2026-12-16 | Paused |
+| Golden Gate University (GenAI) | `ggu-genai-dba` | `/programs/ggu-genai-dba` | Doctoral → upGrad: Leadership & AI, All upGrad, Footer upGrad | 2026-12-16 | Paused |
+| SSBM Geneva Global DBA | `ssbm-global-dba` | `/programs/ssbm-global-dba` | Doctoral → upGrad: Doctorate (DBA), Partner Universities, All upGrad, Footer upGrad | 2026-12-16 | Paused |
+| Edgewood University DBA | `edgewood-dba` | `/programs/edgewood-dba` | Doctoral → upGrad: Doctorate (DBA), Partner Universities, All upGrad, Footer upGrad | 2026-12-16 | Paused |
+| Golden Gate University (SF) DBA | `ggu-sf-dba` | `/programs/ggu-sf-dba` | Doctoral → upGrad: Doctorate (DBA), Partner Universities, All upGrad, Footer upGrad | 2026-12-16 | Paused |
+| Rushford Business School DBA | `rushford-dba` | `/programs/rushford-dba` | Doctoral → upGrad: Doctorate (DBA), Partner Universities, All upGrad, Footer upGrad | 2026-12-16 | Paused |
+| All upGrad Programmes | `all-upgrad` | `/programs/all-upgrad` | Doctoral → upGrad: Doctorate (DBA), Footer Explore & upGrad Directory | 2026-12-16 | Paused |
+
+---
+
 ## 6. Verification Checklist (Run Before Every Response)
 
 ```powershell
@@ -178,6 +225,12 @@ Plus verify the active page renders cleanly in Node SSR via Vite `ssrLoadModule`
 
 ## 7. Recent Changelog
 
+- **Paused 17 Doctoral & upGrad Pages Temporarily (`src/data/pausedPages.js`):** Temporarily paused `lsmt-dba`, `eimt-dba`, `birchwood-dba`, `florida-coastal-dba`, `dcs`, `edd`, `sabal-dba`, `sabal-edd`, and all 9 `upGrad` pages (`iiitb-iimu-cto`, `waterloo-ai-cto`, `esgci-paris-dba`, `ggu-genai-dba`, `ssbm-global-dba`, `edgewood-dba`, `ggu-sf-dba`, `rushford-dba`, `all-upgrad`), hiding them from Navigation, Footer, Partner Universities, Directories, direct URLs, and Home tickers/networks (`Hero.jsx`, `AcademicNetwork.jsx`, `UniversityNetwork.jsx`) while keeping all page code preserved for 1-step restore.
+
+- **Temporary Paused Pages System (`src/data/pausedPages.js`) + `PROJECT_FLOW.md` Restore Guide:** Added centralized `PAUSED_PAGES` registry and `isPagePaused` / `filterActiveItems` wired into `RouterContext.jsx`, `Navbar.jsx`, `NavDropdown.jsx`, `SplitMegaMenu.jsx`, `Footer.jsx`, `DoctoralDirectory.jsx`, `UniversityPartnersCarousel.jsx`, `UpgradProgramGrid.jsx`, `HonoraryInstitutions.jsx`, `Programs.jsx`, and `FindYourPath.jsx` so any page can be temporarily hidden and later restored in one edit without losing original structure or links.
+- **Founder Update (`Sachin Yadav` on `/about` + AI Certificates):** Removed old portrait image (`founder.jpg`) and `SY` monogram, redesigned [FounderLetter.jsx](file:///c:/Users/Admin/Desktop/ady/institute/src/sections/FounderLetter/FounderLetter.jsx) with a Midnight Navy + Golden Amber executive signature card prominently featuring `Sachin Yadav`, and updated signatory to `SACHIN YADAV` in [AiCertificate.jsx](file:///c:/Users/Admin/Desktop/ady/institute/src/sections/AiCertificate/AiCertificate.jsx).
+- **Contact, Offices & Brand Details Cleanup:** Removed UK office/address/entities (`HazelBridge Education Ltd`), removed `+1 213 534 7859` phone number, updated India entity from `REBB Ventures Private Limited` to `HazelBridge Education Private Limited` with address `G02, C-125, Sector 63, Noida`, updated all site emails to `Admissions@hazelbridgeedu.com`, and synced US/social links (`+91 8502065088`, Austin TX `5911 Balcones Drive, Suite 100, Austin, Texas, 78731`, LinkedIn/Facebook/Instagram).
+- **Footer Dropdown Directory, Clean URLs (Zero `#`), React Icons, Real University Logos & Certificates:** Added clickable 5-column `FOOTER_DIRECTORY_GROUPS` in Footer, updated `RouterContext.jsx` + nav/CTAs to keep URLs clean without `#`, switched all 52 UI & social icons in `Icons.jsx` to solid `react-icons` (`fa6`, `hi2`, `io5`), added 14 real university logos (`public/logo/*` via `universityLogos.js` + `UniversityLogoImg.jsx`), and added real certificate showcase cards (`UpgradCertificate` & `DoctoralCredentials`) across all 8 upGrad pages, 5 Core DBA pages, 2 PhD pages, All PhD showcase, and Kennedy Honorary page.
 - **HazelBridge Logo Brand Palette Alignment (Midnight Navy + Golden Amber + Warm Cream):** Aligned the site-wide theme palette with the official HazelBridge Education logo (`Deep Midnight Navy` `#061b3a` / `#062147`, `Golden Amber` `#e59208` / `#c47600` / `#f59e0b`, `Champagne Gold` `#fcd378`, preserving harmonizing `Warm Cream` `#fff4de`, soft stone `#f7f6f3`, and white surfaces) across [variables.css](file:///c:/Users/Admin/Desktop/ady/institute/src/styles/variables.css), [global.css](file:///c:/Users/Admin/Desktop/ady/institute/src/styles/global.css), [Navbar.css](file:///c:/Users/Admin/Desktop/ady/institute/src/components/Navbar/Navbar.css), [CoralRibbonDecor.css](file:///c:/Users/Admin/Desktop/ady/institute/src/components/CoralRibbonDecor/CoralRibbonDecor.css), [Hero.css](file:///c:/Users/Admin/Desktop/ady/institute/src/sections/Hero/Hero.css), [investmentBankingData.js](file:///c:/Users/Admin/Desktop/ady/institute/src/data/investmentBankingData.js), and all component/section stylesheets.
 - **Investment Banking Page (`/programs/investment-banking`):** Created [investmentBankingData.js](file:///c:/Users/Admin/Desktop/ady/institute/src/data/investmentBankingData.js), [InvestmentBanking.jsx](file:///c:/Users/Admin/Desktop/ady/institute/src/sections/InvestmentBanking/InvestmentBanking.jsx), [InvestmentBanking.css](file:///c:/Users/Admin/Desktop/ady/institute/src/sections/InvestmentBanking/InvestmentBanking.css), and full [InvestmentBankingPage.jsx](file:///c:/Users/Admin/Desktop/ady/institute/src/pages/InvestmentBankingPage.jsx) featuring `PageHero` (`Duration: 16 Weeks | Mode: Live Online (Weekday & Weekend)`), 19 offerings + sticky `Course Features` sidebar (`+91 92177 57282`), 4-col staircase `What Sets GradeLearner Apart?`, `Languages and Tools Covered`, `Testimonials`, 14-item FAQ (`Got Questions? We’ve Got Answers`), and `Still Have Questions?` + `Contact Us` inquiry form.
 - **Legal Pages — Cookie Policy (`/cookie-policy`, All 4 Legal Pages Complete!):** Added `COOKIE_POLICY_DATA` to [legalData.js](file:///c:/Users/Admin/Desktop/ady/institute/src/data/legalData.js) and created [CookiePolicyPage.jsx](file:///c:/Users/Admin/Desktop/ady/institute/src/pages/CookiePolicyPage.jsx) (Sections `1–7`), completing all 4 footer legal routes (`/privacy-policy`, `/terms-and-conditions`, `/refund-policy`, `/cookie-policy`).

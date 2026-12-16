@@ -2,6 +2,7 @@ import { ArrowRightIcon, SparklesIcon } from '../../components/Icons/Icons';
 import { useRouter } from '../../context/useRouter';
 import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor';
 import UniversityLogoImg from '../../components/UniversityLogoImg/UniversityLogoImg';
+import { filterActiveItems } from '../../data/pausedPages';
 import { getUniversityLogo } from '../../data/universityLogos';
 import './UpgradProgramGrid.css';
 
@@ -27,7 +28,7 @@ export default function UpgradProgramGrid({ data, surface = false }) {
         </div>
 
         <div className="upgrad-grid-sec__grid">
-          {data.cards.map((card) => (
+          {filterActiveItems(data.cards).map((card) => (
             <article
               key={card.id}
               className={`upgrad-grid-sec__card${

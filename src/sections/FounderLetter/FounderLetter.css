@@ -30,39 +30,53 @@
   position: sticky;
   top: 100px;
   text-align: left;
-  padding: 1.25rem;
-  border-radius: 10px;
-  background-color: #fff4de;
-  border: 1px solid rgba(6, 33, 71, 0.1);
+  padding: 2rem 1.75rem;
+  border-radius: 12px;
+  background: linear-gradient(155deg, #062147 0%, #0a2d61 100%);
+  border: 1px solid rgba(229, 146, 8, 0.35);
+  border-top: 4px solid #e59208;
+  box-shadow: 0 24px 48px -24px rgba(6, 33, 71, 0.35);
 }
 
-.founder-letter__monogram {
-  width: 68px;
-  height: 68px;
-  border-radius: 14px;
-  display: grid;
-  place-items: center;
-  margin-bottom: 1.1rem;
-  background-color: #062147;
-  border: 2px solid #e59208;
-  color: #fcd378;
-  font-family: var(--font-serif, Georgia, serif);
-  font-size: 1.45rem;
+.founder-letter__desk-label {
+  display: block;
+  font-size: 0.68rem;
   font-weight: 700;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #fcd378;
+  margin-bottom: 0.65rem;
 }
 
 .founder-letter__name {
   font-family: var(--font-sans);
   font-size: 1rem;
   font-weight: 700;
-  color: var(--color-ink);
+  color: #ffffff;
+}
+
+.founder-letter__name--hero {
+  font-family: var(--font-serif, Georgia, 'Times New Roman', serif);
+  font-size: clamp(1.8rem, 2.5vw, 2.2rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+.founder-letter__accent-bar {
+  display: block;
+  width: 48px;
+  height: 3px;
+  border-radius: 99px;
+  background-color: #e59208;
+  margin-block: 0.9rem 0.85rem;
 }
 
 .founder-letter__role {
-  font-size: 0.8rem;
+  font-size: 0.88rem;
   font-weight: 600;
-  color: #e59208;
+  color: #fcd378;
 }
 
 .founder-letter__body {
@@ -151,7 +165,7 @@
 
   .founder-letter__profile {
     position: static;
-    max-width: 260px;
+    max-width: 340px;
   }
 
   .founder-letter__tag:not(:last-child)::after {

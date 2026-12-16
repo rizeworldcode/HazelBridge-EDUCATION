@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useRouter } from '../../context/useRouter';
 import { NAV_LINKS } from '../../data/navigation';
+import { filterActiveItems, isPagePaused } from '../../data/pausedPages';
 import {
   ChevronDownIcon,
   CloseIcon,
@@ -87,7 +88,7 @@ export default function Navbar() {
 
         <nav className="navbar__nav" aria-label="Primary navigation">
           <ul className="navbar__list">
-            {NAV_LINKS.map((link) => {
+            {NAV_LINKS.filter((link) => !isPagePaused(link.page)).map((link) => {
               const hasItems = Boolean(link.items);
               const isOpen = openDropdown === link.label;
               const isActivePage =
@@ -165,7 +166,7 @@ export default function Navbar() {
       {mobileOpen && (
         <div className="navbar__mobile-drawer">
           <ul className="navbar__mobile-list">
-            {NAV_LINKS.map((link) => {
+            {NAV_LINKS.filter((link) => !isPagePaused(link.page)).map((link) => {
               const hasItems = Boolean(link.items || link.splitMenu);
               const isExpanded = mobileSubmenu === link.label;
 
@@ -187,7 +188,13 @@ export default function Navbar() {
                         { isExpanded && link.splitMenu ? (
                           <div className="navbar__mobile-sublist">
                           {
-                                link.splitMenu.categories.map((category) => (
+                                link.splitMenu.categories
+                                  .map((category) => ({
+                                    ...category,
+                                    items: filterActiveItems(category.items),
+                                  }))
+                                  .filter((category) => category.items.length > 0)
+                                  .map((category) => (
                                   <div key={category.id} className="navbar__mobile-group">
                                     <span className="navbar__mobile-group-label">
                                       {category.label}
@@ -217,7 +224,7 @@ export default function Navbar() {
                         ) : (
                           isExpanded && (
                             <div className="navbar__mobile-sublist">
-                              {link.items.map((subItem) => (
+                              {filterActiveItems(link.items).map((subItem) => (
                                 <a
                                   key={subItem.label}
                                   href={subItem.href}

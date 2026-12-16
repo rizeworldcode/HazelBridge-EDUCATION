@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { isPagePaused } from '../data/pausedPages';
 import { RouterContext } from './routerInstance';
 
 const PAGE_TO_PATH = {
@@ -51,7 +52,8 @@ const PATH_TO_PAGE = Object.fromEntries(
 
 function getPageFromLocation() {
   const normalizedPath = window.location.pathname.replace(/\/+$/, '') || '/';
-  return PATH_TO_PAGE[normalizedPath] || 'home';
+  const matched = PATH_TO_PAGE[normalizedPath] || 'home';
+  return isPagePaused(matched) ? 'home' : matched;
 }
 
 function getPathForPage(targetPage) {
@@ -74,13 +76,14 @@ export function RouterProvider({ children }) {
   }, []);
 
   const navigate = useCallback((targetPage, hash = '') => {
-    const nextPath = getPathForPage(targetPage);
+    const safePage = isPagePaused(targetPage) ? 'home' : targetPage;
+    const nextPath = getPathForPage(safePage);
 
     if (window.location.pathname !== nextPath || window.location.hash) {
       window.history.pushState({}, '', nextPath);
     }
 
-    setPage(targetPage);
+    setPage(safePage);
 
     if (hash && hash.startsWith('#')) {
       const targetId = hash.slice(1);
