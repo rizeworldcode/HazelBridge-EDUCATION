@@ -6,14 +6,14 @@ export const CONTACT_HERO_DATA = {
 };
 
 export const CONTACT_PHONES = [
-  { id: 'in', country: 'INDIA', code: 'IN', phone: '+91 8502065088' },
+  { id: 'in', country: 'INDIA', code: 'IN', phone: '+91 9205278866' },
 ];
 
 export const CONTACT_EMAIL = 'Admissions@hazelbridgeedu.com';
 
 export const CONTACT_OFFICES = [
   '5911 Balcones Drive, Suite 100, Austin, Texas, 78731',
-  'G02, C-125, Sector 63, Noida',
+  'C-127, Sector 63, Noida, 201301, Uttar Pradesh, India',
 ];
 
 export const FORM_COUNTRIES = [

@@ -19,10 +19,11 @@ export default function FounderLetter() {
 
         <div className="founder-letter__layout">
           <aside className="founder-letter__profile">
-            <div className="founder-letter__monogram" aria-hidden="true">
-              SY
+            <span className="founder-letter__desk-label">FROM THE DESK OF</span>
+            <div className="founder-letter__name founder-letter__name--hero">
+              {FOUNDER_LETTER_DATA.founderName}
             </div>
-            <div className="founder-letter__name">{FOUNDER_LETTER_DATA.founderName}</div>
+            <span className="founder-letter__accent-bar" aria-hidden="true" />
             <div className="founder-letter__role">{FOUNDER_LETTER_DATA.founderRole}</div>
           </aside>
 

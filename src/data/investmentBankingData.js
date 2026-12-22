@@ -62,7 +62,7 @@ export const INVESTMENT_BANKING_SIDEBAR = {
     },
   ],
   contactTitle: 'For Details About The Course',
-  phone: '+91 8502065088',
+  phone: '+91 9205278866',
 };
 
 export const INVESTMENT_BANKING_APART = {
@@ -203,7 +203,7 @@ export const INVESTMENT_BANKING_FAQ = [
     id: 'emi',
     question: 'Are EMI or installment options available?',
     answer:
-      'Flexible payment plans and installment options are available upon counselling confirmation. Reach out to our course desk at +91 8502065088 for plan details.',
+      'Flexible payment plans and installment options are available upon counselling confirmation. Reach out to our course desk at +91 9205278866 for plan details.',
   },
   {
     id: 'access-duration',
@@ -227,7 +227,7 @@ export const INVESTMENT_BANKING_FAQ = [
     id: 'counsellor',
     question: 'Can I speak to a counsellor before enrolling?',
     answer:
-      'Yes. Call our course desk any time at +91 8502065088 or use the Contact Us form below to speak with a programme counsellor before enrolling.',
+      'Yes. Call our course desk any time at +91 9205278866 or use the Contact Us form below to speak with a programme counsellor before enrolling.',
   },
   {
     id: 'difference',
@@ -243,6 +243,6 @@ export const INVESTMENT_BANKING_SUPPORT = {
   subtitle: 'Didn’t find what you were looking for? We’re happy to help',
   contactPageLabel: 'Contact Us',
   callLabel: 'Call Us Any Time',
-  phone: '+91 8502065088',
+  phone: '+91 9205278866',
   formTitle: 'Contact Us',
 };

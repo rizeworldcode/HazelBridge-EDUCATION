@@ -94,8 +94,8 @@ export const FOOTER_OFFICES = [
     code: 'IN',
     entity: 'HazelBridge Education Private Limited',
     email: 'Admissions@hazelbridgeedu.com',
-    phone: '+91 8502065088',
-    address: 'G02, C-125, Sector 63, Noida',
+    phone: '+91 9205278866',
+    address: 'C-127, Sector 63, Noida, 201301, Uttar Pradesh, India',
   },
 ];
 

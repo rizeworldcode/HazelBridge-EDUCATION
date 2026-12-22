@@ -21,11 +21,11 @@ export default function FloatingActions() {
       </button>
 
       <a
-        href="https://wa.me/918502065088"
+        href="https://wa.me/919205278866"
         target="_blank"
         rel="noopener noreferrer"
         className="floating-actions__whatsapp"
-        aria-label="Chat on WhatsApp (+91 8502065088)"
+        aria-label="Chat on WhatsApp (+91 9205278866)"
       >
         <WhatsAppIcon />
       </a>
