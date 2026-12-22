@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { useRouter } from '../../context/useRouter';
+import { filterActiveItems } from '../../data/pausedPages';
 import { ChevronRightIcon, SparklesIcon } from '../Icons/Icons';
 import './SplitMegaMenu.css';
 
@@ -9,9 +10,12 @@ import './SplitMegaMenu.css';
  */
 export default function SplitMegaMenu({ menu, onSelect }) {
   const { navigate } = useRouter();
-  const [activeId, setActiveId] = useState(menu.categories[0]?.id);
+  const visibleCategories = menu.categories
+    .map((cat) => ({ ...cat, items: filterActiveItems(cat.items) }))
+    .filter((cat) => cat.items.length > 0);
+  const [activeId, setActiveId] = useState(visibleCategories[0]?.id);
   const activeCategory =
-    menu.categories.find((cat) => cat.id === activeId) || menu.categories[0];
+    visibleCategories.find((cat) => cat.id === activeId) || visibleCategories[0];
 
   const handleItemClick = (event, item) => {
     event.preventDefault();
@@ -35,7 +39,7 @@ export default function SplitMegaMenu({ menu, onSelect }) {
 
       <div className="split-menu__body">
         <div className="split-menu__sidebar" role="tablist" aria-orientation="vertical">
-          {menu.categories.map((category) => {
+          {visibleCategories.map((category) => {
             const isActive = category.id === activeCategory.id;
             return (
               <button
@@ -57,7 +61,7 @@ export default function SplitMegaMenu({ menu, onSelect }) {
         </div>
 
         <div className="split-menu__panel" role="tabpanel">
-          {activeCategory.items.map((item) => (
+          {(activeCategory?.items || []).map((item) => (
             <a
               key={item.title}
               href={item.href}

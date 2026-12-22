@@ -10,6 +10,7 @@ import {
 import { useRouter } from '../../context/useRouter';
 import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor';
 import UniversityLogoImg from '../../components/UniversityLogoImg/UniversityLogoImg';
+import { filterActiveItems } from '../../data/pausedPages';
 import { getUniversityLogo } from '../../data/universityLogos';
 import './UniversityPartnersCarousel.css';
 
@@ -141,8 +142,9 @@ export default function UniversityPartnersCarousel({ data, surface = false }) {
   const { navigate } = useRouter();
   const [startIndex, setStartIndex] = useState(0);
   const pageSize = 3;
-  const total = data.cards.length;
-  const visibleCards = data.cards.slice(startIndex, startIndex + pageSize);
+  const activeCards = filterActiveItems(data.cards);
+  const total = activeCards.length;
+  const visibleCards = activeCards.slice(startIndex, startIndex + pageSize);
   const endNum = startIndex + visibleCards.length;
   const rangeLabel = `${startIndex + 1}–${endNum} / ${total}`;
 

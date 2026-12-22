@@ -2,6 +2,7 @@ import { useRouter } from '../../context/useRouter';
 import { RibbonAwardIcon, ShieldIcon } from '../../components/Icons/Icons';
 import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor';
 import UniversityLogoImg from '../../components/UniversityLogoImg/UniversityLogoImg';
+import { filterActiveItems } from '../../data/pausedPages';
 import { getUniversityLogo } from '../../data/universityLogos';
 import './DoctoralDirectory.css';
 
@@ -57,6 +58,7 @@ export default function DoctoralDirectory({
   columns = 3,
 }) {
   const { navigate } = useRouter();
+  const visibleCards = filterActiveItems(data.cards);
 
   return (
     <section
@@ -82,10 +84,10 @@ export default function DoctoralDirectory({
 
         <div
           className={`doc-dir__grid ${
-            columns === 2 ? 'doc-dir__grid--two' : ''
+            columns === 2 || visibleCards.length <= 2 ? 'doc-dir__grid--two' : ''
           }`}
         >
-          {data.cards.map((card) => (
+          {visibleCards.map((card) => (
             <article key={card.id} className="doc-dir__card">
               <UniversityCrestMark card={card} />
 

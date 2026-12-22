@@ -10,6 +10,7 @@ import {
 } from '../../components/Icons/Icons';
 import { useRouter } from '../../context/useRouter';
 import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor';
+import { filterActiveItems } from '../../data/pausedPages';
 import { GOAL_PATHWAYS } from '../../data/pathData';
 import './FindYourPath.css';
 
@@ -29,8 +30,9 @@ const VISIBLE_COUNT = 3;
 export default function FindYourPath() {
   const { navigate } = useRouter();
   const [startIndex, setStartIndex] = useState(0);
-  const maxStart = Math.max(0, GOAL_PATHWAYS.length - VISIBLE_COUNT);
-  const visibleCards = GOAL_PATHWAYS.slice(startIndex, startIndex + VISIBLE_COUNT);
+  const activePathways = filterActiveItems(GOAL_PATHWAYS);
+  const maxStart = Math.max(0, activePathways.length - VISIBLE_COUNT);
+  const visibleCards = activePathways.slice(startIndex, startIndex + VISIBLE_COUNT);
 
   const rangeStart = startIndex + 1;
   const rangeEnd = startIndex + visibleCards.length;
@@ -99,7 +101,7 @@ export default function FindYourPath() {
             <ChevronLeftIcon />
           </button>
           <span className="find-path__counter">
-            {rangeStart}–{rangeEnd} / {GOAL_PATHWAYS.length}
+            {rangeStart}–{rangeEnd} / {activePathways.length}
           </span>
           <button
             type="button"

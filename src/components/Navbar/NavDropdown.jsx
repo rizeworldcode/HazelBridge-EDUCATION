@@ -1,4 +1,5 @@
 import { useRouter } from '../../context/useRouter';
+import { filterActiveItems } from '../../data/pausedPages';
 import { SparklesIcon } from '../Icons/Icons';
 import './NavDropdown.css';
 
@@ -9,6 +10,7 @@ import './NavDropdown.css';
 export default function NavDropdown({ featuredHeader, items, onSelect }) {
   const { page, navigate } = useRouter();
   const isRich = Boolean(featuredHeader);
+  const visibleItems = filterActiveItems(items);
 
   const handleItemClick = (event, subItem) => {
     event.preventDefault();
@@ -33,9 +35,9 @@ export default function NavDropdown({ featuredHeader, items, onSelect }) {
       )}
 
       <div className="nav-dropdown__list">
-        {items.map((subItem) => {
+        {visibleItems.map((subItem) => {
           const isUniqueTarget =
-            items.filter((entry) => entry.page === subItem.page).length === 1;
+            visibleItems.filter((entry) => entry.page === subItem.page).length === 1;
           const isCurrent = Boolean(
             isUniqueTarget && subItem.page && subItem.page === page,
           );

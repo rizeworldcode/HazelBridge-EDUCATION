@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor';
 import { HERO_ENROLLMENTS, HERO_RECOGNITIONS } from '../../data/heroData';
+import { isUniversityPaused } from '../../data/pausedPages';
 import './Hero.css';
 
 /**
@@ -17,9 +18,15 @@ export default function Hero() {
     return () => clearInterval(timer);
   }, []);
 
+  const activeRecognitions = HERO_RECOGNITIONS.filter(
+    (name) => !isUniversityPaused(name),
+  );
+  const recognitionsList =
+    activeRecognitions.length > 0 ? activeRecognitions : ['Dunster'];
+
   const currentEnrollment = HERO_ENROLLMENTS[tickerIndex];
   const currentPartner =
-    HERO_RECOGNITIONS[(tickerIndex + 2) % HERO_RECOGNITIONS.length];
+    recognitionsList[(tickerIndex + 2) % recognitionsList.length];
 
   return (
     <section id="top" className="hero">
@@ -38,7 +45,7 @@ export default function Hero() {
           <div className="hero__left">
             <div className="hero__recognition">
               <span>Recognized at</span>
-              <span className="hero__recognition-pill">{HERO_RECOGNITIONS[0]}</span>
+              <span className="hero__recognition-pill">{recognitionsList[0]}</span>
             </div>
 
             <h1 className="hero__title">

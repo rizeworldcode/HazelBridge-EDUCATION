@@ -2,6 +2,7 @@ import { ArrowRightIcon } from '../../components/Icons/Icons';
 import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor';
 import UniversityLogoImg from '../../components/UniversityLogoImg/UniversityLogoImg';
 import { useRouter } from '../../context/useRouter';
+import { isUniversityPaused } from '../../data/pausedPages';
 import { getUniversityLogo } from '../../data/universityLogos';
 import { COUNTRY_PARTNERS } from '../../data/universityNetworkData';
 import './UniversityNetwork.css';
@@ -11,6 +12,11 @@ import './UniversityNetwork.css';
  */
 export default function UniversityNetwork() {
   const { navigate } = useRouter();
+  const visibleCountries = COUNTRY_PARTNERS.map((item) => ({
+    ...item,
+    universities: item.universities.filter((uni) => !isUniversityPaused(uni)),
+  })).filter((item) => item.universities.length > 0);
+
   return (
     <section id="universities" className="uni-network">
       <CoralRibbonDecor variant="top-right" />
@@ -27,7 +33,7 @@ export default function UniversityNetwork() {
         </div>
 
         <div className="uni-network__grid">
-          {COUNTRY_PARTNERS.map((item) => (
+          {visibleCountries.map((item) => (
             <article key={item.id} className="uni-network__card">
               <div className="uni-network__card-top">
                 <span className="uni-network__code">{item.code}</span>

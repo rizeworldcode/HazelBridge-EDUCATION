@@ -2,6 +2,7 @@ import { MapPinIcon, RibbonAwardIcon, ShieldIcon } from '../../components/Icons/
 import { useRouter } from '../../context/useRouter';
 import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor';
 import UniversityLogoImg from '../../components/UniversityLogoImg/UniversityLogoImg';
+import { filterActiveItems } from '../../data/pausedPages';
 import { getUniversityLogo } from '../../data/universityLogos';
 import './HonoraryInstitutions.css';
 
@@ -73,7 +74,7 @@ export default function HonoraryInstitutions({
         </div>
 
         <div className="hon-inst__grid">
-          {data.cards.map((item) => (
+          {filterActiveItems(data.cards).map((item) => (
             <article key={item.id} className="hon-inst__card">
               <div className="hon-inst__logo-wrap">
                 <InstitutionLogoBadge item={item} />
