@@ -24,6 +24,32 @@
   margin-bottom: 1.5rem;
 }
 
+.featured-ai__sublabel {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-ink);
+  margin-bottom: 0.65rem;
+}
+
+.featured-ai__card-eyebrow {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: 0.35rem;
+}
+
+.featured-ai__pillars-heading {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.85rem;
+}
+
 .featured-ai__highlights {
   display: grid;
   grid-template-columns: 1fr;

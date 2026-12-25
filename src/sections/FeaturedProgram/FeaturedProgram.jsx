@@ -22,29 +22,52 @@ const TRACK_ICONS = {
   bolt: BoltIcon,
 };
 
+const DEFAULT_FEATURED_DATA = {
+  eyebrow: 'FEATURED AI PROGRAM',
+  title: 'Practical AI mastery for professionals who need real outcomes',
+  subtitle:
+    'A focused program for ambitious learners ready to move beyond prompts into agents, automations, and career-relevant applied projects.',
+  highlightsHeading: '',
+  highlights: AI_PROGRAM_HIGHLIGHTS,
+  ctaLabel: 'View Full Program',
+  ctaPage: 'agentic-ai',
+  ctaHref: '/programs/agentic-ai',
+  cardEyebrow: '',
+  trackPill: '4 Month Track',
+  cardTitle: 'Agentic AI & Automation Mastery',
+  cardDescription:
+    'Build AI agents, automate knowledge work, and design business workflows that feel credible in real executive settings.',
+  tracks: AI_CARD_TRACKS,
+  pillarsHeading: '',
+  pillars: AI_PROGRAM_PILLARS,
+};
+
 /**
- * Eduvera-inspired 3-column showcase (`00:24–00:25`): left editorial copy & split CTA,
+ * 3-column featured AI program showcase: left editorial copy & split CTA,
  * center portrait visual over a warm arch backdrop, and right stacked cream/white cards.
+ * Accepts optional `data` so other pages keep their default content unchanged.
  */
-export default function FeaturedProgram() {
+export default function FeaturedProgram({ data = DEFAULT_FEATURED_DATA }) {
   const { navigate } = useRouter();
+  const content = { ...DEFAULT_FEATURED_DATA, ...data };
 
   return (
     <section id="featured-ai" className="featured-ai">
       <CoralRibbonDecor variant="bottom-left" />
       <div className="container featured-ai__grid">
         <div className="featured-ai__content">
-          <span className="eyebrow">FEATURED AI PROGRAM</span>
+          <span className="eyebrow">{content.eyebrow}</span>
           <h2 className="section-heading featured-ai__title">
-            Practical AI mastery for professionals who need real outcomes
+            {content.title}
           </h2>
-          <p className="featured-ai__subtitle">
-            A focused program for ambitious learners ready to move beyond prompts into agents,
-            automations, and career-relevant applied projects.
-          </p>
+          <p className="featured-ai__subtitle">{content.subtitle}</p>
+
+          {content.highlightsHeading && (
+            <p className="featured-ai__sublabel">{content.highlightsHeading}</p>
+          )}
 
           <div className="featured-ai__highlights">
-            {AI_PROGRAM_HIGHLIGHTS.map((item) => (
+            {content.highlights.map((item) => (
               <div key={item} className="featured-ai__highlight-pill">
                 <span className="featured-ai__check-icon">
                   <CheckCircleSmallIcon />
@@ -55,14 +78,14 @@ export default function FeaturedProgram() {
           </div>
 
           <a
-            href="/programs/agentic-ai"
+            href={content.ctaHref}
             className="featured-ai__cta"
             onClick={(event) => {
               event.preventDefault();
-              navigate('agentic-ai');
+              navigate(content.ctaPage);
             }}
           >
-            <span>View Full Program</span>
+            <span>{content.ctaLabel}</span>
             <span className="featured-ai__cta-arrow" aria-hidden="true">
               <ArrowRightIcon />
             </span>
@@ -74,7 +97,7 @@ export default function FeaturedProgram() {
           <div className="featured-ai__photo-frame">
             <img
               src={aiShowcasePhoto}
-              alt="Agentic AI and Automation Mastery executive learning"
+              alt={content.cardTitle}
               className="featured-ai__photo"
             />
           </div>
@@ -86,19 +109,17 @@ export default function FeaturedProgram() {
               <div className="featured-ai__bot-badge">
                 <BotIcon />
               </div>
-              <span className="featured-ai__track-pill">4 Month Track</span>
+              <span className="featured-ai__track-pill">{content.trackPill}</span>
             </div>
 
-            <h3 className="featured-ai__card-title">
-              Agentic AI &amp; Automation Mastery
-            </h3>
-            <p className="featured-ai__card-desc">
-              Build AI agents, automate knowledge work, and design business workflows that feel
-              credible in real executive settings.
-            </p>
+            {content.cardEyebrow && (
+              <span className="featured-ai__card-eyebrow">{content.cardEyebrow}</span>
+            )}
+            <h3 className="featured-ai__card-title">{content.cardTitle}</h3>
+            <p className="featured-ai__card-desc">{content.cardDescription}</p>
 
             <div className="featured-ai__tracks">
-              {AI_CARD_TRACKS.map((track) => {
+              {content.tracks.map((track) => {
                 const IconComponent = TRACK_ICONS[track.icon] || BoltIcon;
                 return (
                   <div key={track.id} className="featured-ai__track-item">
@@ -113,8 +134,11 @@ export default function FeaturedProgram() {
           </article>
 
           <article className="featured-ai__card featured-ai__card--white">
+            {content.pillarsHeading && (
+              <p className="featured-ai__pillars-heading">{content.pillarsHeading}</p>
+            )}
             <div className="featured-ai__pillars">
-              {AI_PROGRAM_PILLARS.map((pillar) => (
+              {content.pillars.map((pillar) => (
                 <div key={pillar.label} className="featured-ai__pillar-row">
                   <span className="featured-ai__pillar-label">{pillar.label}</span>
                   <p className="featured-ai__pillar-text">{pillar.text}</p>

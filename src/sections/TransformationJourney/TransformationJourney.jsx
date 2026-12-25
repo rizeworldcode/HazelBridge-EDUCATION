@@ -4,9 +4,8 @@ import { TRANSFORMATION_PATHS } from '../../data/journeyData';
 import './TransformationJourney.css';
 
 /**
- * Eduvera-inspired Warm Cream editorial band (`00:10–00:16`): vertical architectural
- * hairline grid, huge statement headline flanked by tilted floating sticker pills
- * derived directly from pathway labels, and crisp 4-column tiered transformation cards.
+ * Warm Cream editorial band with vertical architectural hairline grid,
+ * floating pathway badges, 4-column tiered transformation cards, and closing statement.
  */
 export default function TransformationJourney() {
   return (
@@ -28,13 +27,14 @@ export default function TransformationJourney() {
           </div>
 
           <div className="journey__header">
-            <span className="eyebrow journey__eyebrow">THE TRANSFORMATION JOURNEY</span>
+            <span className="eyebrow journey__eyebrow">YOUR NEXT CAREER CHAPTER</span>
             <h2 className="section-heading journey__title">
-              From Professional Achievement To Global Academic Recognition
+              Turn Your Experience Into New Learning Opportunities
             </h2>
             <p className="journey__subtitle">
-              HazelBridge Education helps experienced professionals progress beyond career success into academic
-              distinction, thought leadership, and international recognition.
+              Your professional journey can open doors to further education and new skills.
+              AcdyOn helps experienced professionals explore academic pathways, doctoral study
+              options and professional recognition through its partner institutions.
             </p>
           </div>
         </div>
@@ -48,7 +48,7 @@ export default function TransformationJourney() {
               }`}
             >
               <div className="journey__tier journey__tier--start">
-                <span className="journey__label journey__label--start">STARTING POINT</span>
+                <span className="journey__label journey__label--start">YOUR PROFESSIONAL ROLE</span>
                 <h3 className="journey__card-title">{item.startTitle}</h3>
                 <p className="journey__card-sub">{item.startSub}</p>
               </div>
@@ -58,7 +58,7 @@ export default function TransformationJourney() {
               </div>
 
               <div className="journey__tier journey__tier--pathway">
-                <span className="journey__label journey__label--pathway">PATHWAY</span>
+                <span className="journey__label journey__label--pathway">LEARNING OPTION</span>
                 <h3 className="journey__card-title">{item.pathwayTitle}</h3>
                 <p className="journey__card-sub">{item.pathwaySub}</p>
               </div>
@@ -68,13 +68,18 @@ export default function TransformationJourney() {
               </div>
 
               <div className="journey__tier journey__tier--outcome">
-                <span className="journey__label journey__label--outcome">OUTCOME</span>
+                <span className="journey__label journey__label--outcome">POTENTIAL BENEFIT</span>
                 <h3 className="journey__card-title">{item.outcomeTitle}</h3>
                 <p className="journey__card-sub">{item.outcomeSub}</p>
               </div>
             </article>
           ))}
         </div>
+
+        <p className="journey__bottom-text">
+          Your experience has value. Explore the right academic and professional learning options
+          to take your next step with confidence.
+        </p>
       </div>
     </section>
   );

@@ -24,8 +24,7 @@ const PATH_ICONS = {
 const VISIBLE_COUNT = 3;
 
 /**
- * Goal-matching carousel displaying 3 cards at a time out of 4 pathways
- * with previous/next pagination controls.
+ * Goal-matching pathway cards with optional carousel controls when more than 3 items exist.
  */
 export default function FindYourPath() {
   const { navigate } = useRouter();
@@ -42,13 +41,14 @@ export default function FindYourPath() {
       <CoralRibbonDecor variant="bottom-left" />
       <div className="container">
         <div className="find-path__header">
-          <span className="eyebrow">FIND YOUR PATH</span>
+          <span className="eyebrow">EXPLORE YOUR OPTIONS</span>
           <h2 className="section-heading find-path__title">
-            Choose The Path That Matches Your Goals
+            Choose a Learning Route That Supports Your Future
           </h2>
           <p className="find-path__subtitle">
-            Every professional journey is different. Select the pathway that aligns with where you
-            are and where you are going.
+            Whether you want to learn new technology, grow in business leadership or continue your
+            academic studies, AcdyOn helps you explore suitable programmes through its partner
+            institutions.
           </p>
         </div>
 
@@ -68,7 +68,7 @@ export default function FindYourPath() {
                 <p className="find-path__card-desc">{card.description}</p>
 
                 <div className="find-path__leads">
-                  <span className="find-path__leads-label">Where this leads</span>
+                  <span className="find-path__leads-label">What you can work towards</span>
                   <p className="find-path__leads-value">{card.leadsTo}</p>
                 </div>
 
@@ -90,29 +90,31 @@ export default function FindYourPath() {
           })}
         </div>
 
-        <div className="find-path__controls">
-          <button
-            type="button"
-            className="find-path__nav-btn"
-            onClick={() => setStartIndex((prev) => Math.max(0, prev - 1))}
-            disabled={startIndex === 0}
-            aria-label="Previous pathways"
-          >
-            <ChevronLeftIcon />
-          </button>
-          <span className="find-path__counter">
-            {rangeStart}–{rangeEnd} / {activePathways.length}
-          </span>
-          <button
-            type="button"
-            className="find-path__nav-btn"
-            onClick={() => setStartIndex((prev) => Math.min(maxStart, prev + 1))}
-            disabled={startIndex >= maxStart}
-            aria-label="Next pathways"
-          >
-            <ChevronRightIcon />
-          </button>
-        </div>
+        {activePathways.length > VISIBLE_COUNT && (
+          <div className="find-path__controls">
+            <button
+              type="button"
+              className="find-path__nav-btn"
+              onClick={() => setStartIndex((prev) => Math.max(0, prev - 1))}
+              disabled={startIndex === 0}
+              aria-label="Previous pathways"
+            >
+              <ChevronLeftIcon />
+            </button>
+            <span className="find-path__counter">
+              {rangeStart}–{rangeEnd} / {activePathways.length}
+            </span>
+            <button
+              type="button"
+              className="find-path__nav-btn"
+              onClick={() => setStartIndex((prev) => Math.min(maxStart, prev + 1))}
+              disabled={startIndex >= maxStart}
+              aria-label="Next pathways"
+            >
+              <ChevronRightIcon />
+            </button>
+          </div>
+        )}
       </div>
     </section>
   );

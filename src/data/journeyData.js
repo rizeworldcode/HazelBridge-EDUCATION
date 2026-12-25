@@ -1,38 +1,46 @@
 export const TRANSFORMATION_PATHS = [
   {
-    id: 'corporate-leader',
-    startTitle: 'Corporate Leader',
-    startSub: 'C-suite · Senior Executive',
-    pathwayTitle: 'Doctor of Business Administration',
-    pathwaySub: 'Applied research · Executive doctorate',
-    outcomeTitle: 'Industry Authority',
-    outcomeSub: 'Board credibility · Academic standing',
+    id: 'business-owner',
+    startTitle: 'Business Owner',
+    startSub: 'Founder · Business Leader',
+    pathwayTitle: 'Doctor of Business Administration (DBA)',
+    pathwaySub:
+      'Explore doctoral programs for working professionals that connect business experience with advanced academic study.',
+    outcomeTitle: 'Stronger Business Knowledge',
+    outcomeSub:
+      'Develop a deeper understanding of business strategy, leadership and research.',
   },
   {
-    id: 'founder',
-    startTitle: 'Founder',
+    id: 'company-founder',
+    startTitle: 'Company Founder',
     startSub: 'Entrepreneur · Innovator',
-    pathwayTitle: 'Honorary Doctorate',
-    pathwaySub: 'Institutional recognition · Formal distinction',
-    outcomeTitle: 'Recognised Thought Leader',
-    outcomeSub: 'Public credibility · Keynote speaker',
+    pathwayTitle: 'Honorary Recognition Pathway',
+    pathwaySub:
+      'Understand honorary doctorate recognition, institutional requirements and nomination processes.',
+    outcomeTitle: 'Recognition of Contribution',
+    outcomeSub:
+      'Explore how eligible institutions consider professional and social contributions.',
   },
   {
-    id: 'senior-professional',
-    startTitle: 'Senior Professional',
-    startSub: 'Specialist · Domain Expert',
-    pathwayTitle: 'Doctor of Philosophy',
-    pathwaySub: 'Original research · Scholarly contribution',
-    outcomeTitle: 'Research Contributor',
-    outcomeSub: 'Published scholar · Academic identity',
+    id: 'experienced-manager',
+    startTitle: 'Experienced Manager',
+    startSub: 'Senior Executive · Specialist',
+    pathwayTitle: 'PhD Study Options',
+    pathwaySub:
+      'Explore research-based academic programmes that match your educational background and professional interests.',
+    outcomeTitle: 'Advanced Research Knowledge',
+    outcomeSub:
+      'Build academic knowledge and develop your ability to contribute to your field.',
   },
   {
-    id: 'consultant',
-    startTitle: 'Consultant',
-    startSub: 'Adviser · Independent Expert',
-    pathwayTitle: 'Academic Recognition',
-    pathwaySub: 'Doctoral or honorary · Verified distinction',
-    outcomeTitle: 'Global Credibility',
-    outcomeSub: 'Premium positioning · International standing',
+    id: 'independent-consultant',
+    startTitle: 'Independent Consultant',
+    startSub: 'Advisor · Industry Expert',
+    pathwayTitle: 'Executive Education & Certifications',
+    pathwaySub:
+      'Discover executive certification programs to improve your specialist knowledge, leadership and business skills.',
+    outcomeTitle: 'Greater Professional Confidence',
+    outcomeSub:
+      'Strengthen your expertise and explore new opportunities for professional development.',
   },
 ];

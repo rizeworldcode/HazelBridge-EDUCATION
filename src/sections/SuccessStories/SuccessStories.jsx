@@ -3,8 +3,8 @@ import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor
 import './SuccessStories.css';
 
 /**
- * Eduvera-inspired 3-column showcase (`00:20` / `00:27`) with subtle Coral accent
- * shape peeking behind the left card and warm cream role pills below each quote.
+ * 3-column learner reviews showcase with subtle coral accent shape
+ * and warm cream subtitle pills below each learner name.
  */
 export default function SuccessStories() {
   return (
@@ -12,13 +12,13 @@ export default function SuccessStories() {
       <CoralRibbonDecor variant="top-right" />
       <div className="container">
         <div className="stories__header">
-          <span className="eyebrow">SUCCESS STORIES</span>
+          <span className="eyebrow">LEARNER REVIEWS</span>
           <h2 className="section-heading stories__title">
-            Professional outcomes shaped by clarity, guidance, and trust
+            What Our Learners Say About Their Experience
           </h2>
           <p className="stories__subtitle">
-            A premium learning experience should feel personal, credible, and aligned with the
-            learner&apos;s long-term authority.
+            Every learning journey is different. Here are some experiences shared by professionals
+            about academic guidance, practical learning and personal support.
           </p>
         </div>
 

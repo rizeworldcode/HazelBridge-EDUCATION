@@ -15,6 +15,7 @@ export default function Faq({
   items = FAQ_ITEMS,
   alwaysOpen = false,
   surface = false,
+  footerNote = '',
 }) {
   const [openId, setOpenId] = useState(null);
 
@@ -65,6 +66,8 @@ export default function Faq({
             );
           })}
         </div>
+
+        {footerNote && <p className="faq__footer-note">{footerNote}</p>}
       </div>
     </section>
   );

@@ -1,39 +1,21 @@
-import { useEffect, useState } from 'react';
 import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor';
-import { HERO_ENROLLMENTS, HERO_RECOGNITIONS } from '../../data/heroData';
-import { isUniversityPaused } from '../../data/pausedPages';
+import { ArrowRightIcon } from '../../components/Icons/Icons';
+import { useRouter } from '../../context/useRouter';
 import './Hero.css';
 
 /**
- * Full-bleed 100vh campus Hero (`00:00–00:02`) backed by `/hero.avif` with
+ * Full-bleed 100vh campus Hero backed by `/hero.avif` with
  * transparent frosted navbar space above and bottom-anchored two-column content.
  */
 export default function Hero() {
-  const [tickerIndex, setTickerIndex] = useState(0);
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setTickerIndex((prev) => (prev + 1) % HERO_ENROLLMENTS.length);
-    }, 5000);
-    return () => clearInterval(timer);
-  }, []);
-
-  const activeRecognitions = HERO_RECOGNITIONS.filter(
-    (name) => !isUniversityPaused(name),
-  );
-  const recognitionsList =
-    activeRecognitions.length > 0 ? activeRecognitions : ['Dunster'];
-
-  const currentEnrollment = HERO_ENROLLMENTS[tickerIndex];
-  const currentPartner =
-    recognitionsList[(tickerIndex + 2) % recognitionsList.length];
+  const { navigate } = useRouter();
 
   return (
     <section id="top" className="hero">
       <div className="hero__backdrop">
         <img
           src="/hero.avif"
-          alt="HazelBridge Education university campus"
+          alt="AcdyOn university campus"
           className="hero__bg-img"
         />
         <div className="hero__scrim" aria-hidden="true" />
@@ -44,42 +26,49 @@ export default function Hero() {
         <div className="hero__bottom-grid">
           <div className="hero__left">
             <div className="hero__recognition">
-              <span>Recognized at</span>
-              <span className="hero__recognition-pill">{recognitionsList[0]}</span>
+              <span className="hero__recognition-pill">
+                Academic Pathways for Experienced Professionals
+              </span>
             </div>
 
             <h1 className="hero__title">
-              Your next
-              <br />
-              credential should
-              <br />
-              carry{' '}
-              <span className="hero__highlight">
-                real authority.
-              </span>
+              Doctoral Programs for{' '}
+              <span className="hero__highlight">Working Professionals</span>
             </h1>
           </div>
 
           <div className="hero__right">
-            <p className="hero__subtitle">
-              Executive doctoral pathways and academic recognition for leaders who need their
-              investment to signal trust — not just completion.
+            <p className="hero__supporting">
+              Take the next step in your academic journey with a programme that fits
+              your experience and future plans.
             </p>
 
-            <div className="hero__meta-strip">
-              <div className="hero__ticker" aria-live="polite">
-                <span className="hero__status-dot" aria-hidden="true" />
-                <span>
-                  <strong>{currentEnrollment.name}</strong> from {currentEnrollment.location} enrolled in{' '}
-                  <span className="hero__ticker-program">{currentEnrollment.program}</span>
-                </span>
-              </div>
+            <p className="hero__subtitle">
+              Explore online DBA and PhD options, executive doctorate programmes and
+              honorary recognition pathways. AcdyOn helps you understand the
+              available choices and eligibility requirements through its partner
+              institutions.
+            </p>
 
-              <div className="hero__partners">
-                <span className="hero__partners-label">PARTNERS</span>
-                <span className="hero__partner-name">{currentPartner}</span>
-              </div>
+            <div className="hero__cta-row">
+              <a
+                href="/contact#consultation-form"
+                className="hero__cta"
+                onClick={(event) => {
+                  event.preventDefault();
+                  navigate('contact', '#consultation-form');
+                }}
+              >
+                <span>Book Your Eligibility Review</span>
+                <span className="hero__cta-arrow" aria-hidden="true">
+                  <ArrowRightIcon />
+                </span>
+              </a>
             </div>
+
+            <p className="hero__trust-line">
+              Personalised Guidance | International Academic Options
+            </p>
           </div>
         </div>
       </div>

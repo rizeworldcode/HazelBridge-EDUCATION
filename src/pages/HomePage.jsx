@@ -13,11 +13,20 @@ import Faq from '../sections/Faq/Faq';
 import NextStepCta from '../sections/NextStepCta/NextStepCta';
 import Footer from '../components/Footer/Footer';
 import FloatingActions from '../components/FloatingActions/FloatingActions';
+import { useRouter } from '../context/useRouter';
+import {
+  HOME_FAQ,
+  HOME_FEATURED_AI,
+  HOME_NEXT_STEP,
+  HOME_PROCESS,
+} from '../data/homeSectionOverrides';
 
 /**
  * Main landing page composing modular layout components and sections.
  */
 export default function HomePage() {
+  const { navigate } = useRouter();
+
   return (
     <>
       <Navbar />
@@ -28,12 +37,33 @@ export default function HomePage() {
         <TransformationJourney />
         <FindYourPath />
         <Advantage />
-        <FeaturedProgram />
+        <FeaturedProgram data={HOME_FEATURED_AI} />
         <UniversityNetwork />
         <SuccessStories />
-        <Process />
-        <Faq />
-        <NextStepCta />
+        <Process
+          eyebrow={HOME_PROCESS.eyebrow}
+          title={HOME_PROCESS.title}
+          subtitle={HOME_PROCESS.subtitle}
+          steps={HOME_PROCESS.steps}
+          ctaLabel={HOME_PROCESS.ctaLabel}
+          ctaHref={HOME_PROCESS.ctaHref}
+          onCtaClick={() => navigate('home', '#programs')}
+        />
+        <Faq
+          eyebrow={HOME_FAQ.eyebrow}
+          title={HOME_FAQ.title}
+          items={HOME_FAQ.items}
+          footerNote={HOME_FAQ.footerNote}
+        />
+        <NextStepCta
+          eyebrow={HOME_NEXT_STEP.eyebrow}
+          title={HOME_NEXT_STEP.title}
+          subtitle={HOME_NEXT_STEP.subtitle}
+          primaryLabel={HOME_NEXT_STEP.primaryLabel}
+          primaryTarget={HOME_NEXT_STEP.primaryTarget}
+          secondaryLabel={HOME_NEXT_STEP.secondaryLabel}
+          secondaryTarget={HOME_NEXT_STEP.secondaryTarget}
+        />
       </main>
       <Footer />
       <FloatingActions />

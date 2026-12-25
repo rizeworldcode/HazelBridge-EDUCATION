@@ -98,3 +98,11 @@
   color: var(--color-muted);
   line-height: 1.65;
 }
+
+.faq__footer-note {
+  margin-top: 2.5rem;
+  text-align: center;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}

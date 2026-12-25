@@ -2,7 +2,6 @@ import { ArrowRightIcon } from '../../components/Icons/Icons';
 import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor';
 import UniversityLogoImg from '../../components/UniversityLogoImg/UniversityLogoImg';
 import { useRouter } from '../../context/useRouter';
-import { isUniversityPaused } from '../../data/pausedPages';
 import { getUniversityLogo } from '../../data/universityLogos';
 import { COUNTRY_PARTNERS } from '../../data/universityNetworkData';
 import './UniversityNetwork.css';
@@ -12,28 +11,25 @@ import './UniversityNetwork.css';
  */
 export default function UniversityNetwork() {
   const { navigate } = useRouter();
-  const visibleCountries = COUNTRY_PARTNERS.map((item) => ({
-    ...item,
-    universities: item.universities.filter((uni) => !isUniversityPaused(uni)),
-  })).filter((item) => item.universities.length > 0);
 
   return (
     <section id="universities" className="uni-network">
       <CoralRibbonDecor variant="top-right" />
       <div className="container">
         <div className="uni-network__header">
-          <span className="eyebrow">UNIVERSITY NETWORK</span>
+          <span className="eyebrow">OUR INTERNATIONAL ACADEMIC PARTNERS</span>
           <h2 className="section-heading uni-network__title">
-            Access A Global Academic Network
+            Explore Study Opportunities Across International Institutions
           </h2>
           <p className="uni-network__subtitle">
-            Partner institutions across multiple countries provide doctoral pathways tailored to
-            different professional and academic goals.
+            AcdyOn connects professionals with academic options offered by institutions in
+            different countries. Explore available DBA, PhD and honorary recognition pathways, and
+            understand the study requirements before choosing an option.
           </p>
         </div>
 
         <div className="uni-network__grid">
-          {visibleCountries.map((item) => (
+          {COUNTRY_PARTNERS.map((item) => (
             <article key={item.id} className="uni-network__card">
               <div className="uni-network__card-top">
                 <span className="uni-network__code">{item.code}</span>
@@ -78,7 +74,7 @@ export default function UniversityNetwork() {
               navigate('partner-universities');
             }}
           >
-            <span>Explore All University Partners</span>
+            <span>Explore Our Academic Institutions</span>
             <span className="uni-network__cta-arrow" aria-hidden="true">
               <ArrowRightIcon />
             </span>

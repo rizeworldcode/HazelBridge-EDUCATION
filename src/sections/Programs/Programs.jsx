@@ -31,9 +31,8 @@ const PROGRAM_ROUTES = {
 };
 
 /**
- * Eduvera-inspired Programs showcase (`00:07–00:09`): left-aligned editorial header,
- * sticky rounded campus photo framed over an expressive coral wave graphic, and an
- * interactive accordion list on the right preserving all pathway descriptions & routes.
+ * Programs showcase: left-aligned editorial header, sticky rounded campus photo
+ * framed over a coral wave graphic, and an interactive accordion list on the right.
  */
 export default function Programs() {
   const { navigate } = useRouter();
@@ -50,13 +49,14 @@ export default function Programs() {
     <section id="programs" className="programs">
       <div className="container">
         <div className="programs__header">
-          <span className="eyebrow">PROGRAMS</span>
+          <span className="eyebrow">LEARNING &amp; CAREER OPTIONS</span>
           <h2 className="section-heading programs__title">
-            Premium pathways for career authority, future skills, and recognition
+            Find the Right Learning Path for Your Next Career Move
           </h2>
           <p className="programs__subtitle">
-            HazelBridge Education brings together executive learning, AI capability, doctoral advancement, and
-            honorary recognition in a cohesive global platform.
+            Explore learning opportunities that help professionals build new skills, improve their
+            knowledge and move towards their future goals. From AI education to doctoral admission
+            guidance, AcdyOn helps you explore suitable options through its academic partners.
           </p>
         </div>
 
@@ -67,7 +67,7 @@ export default function Programs() {
             <div className="programs__photo-wrap">
               <img
                 src={campusPhoto}
-                alt="HazelBridge Education academic pathways and campus showcase"
+                alt="AcdyOn academic pathways and campus showcase"
                 className="programs__photo"
               />
             </div>
@@ -135,7 +135,7 @@ export default function Programs() {
                   navigate('all-dba');
                 }}
               >
-                <span>{PROGRAMS_LIST[0]?.cta || 'Explore pathway'}</span>
+                <span>View Doctoral Options</span>
                 <span className="programs__split-arrow" aria-hidden="true">
                   <ArrowRightIcon />
                 </span>

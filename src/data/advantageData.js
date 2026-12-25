@@ -1,53 +1,53 @@
 export const COMMITMENT_POINTS = [
-  'Eligibility reviewed before any recommendation',
-  'Institution matched to your specific goals',
-  'Recognition assessed for your professional context',
+  'Review your education and work experience',
+  'Understand your preferred academic goals',
+  'Explore suitable programmes and institutions',
 ];
 
 export const ADVANTAGE_CARDS = [
   {
-    id: 'global-institutions',
+    id: 'academic-partners',
     icon: 'globe',
-    title: 'Globally Recognised Institutions',
+    title: 'Academic Partners You Can Explore',
     description:
-      'Every partner institution is selected for international academic standing, accreditation signals, and recognition portability across professional and geographic contexts.',
+      'Learn about partner institutions and their available study options. Get guidance on institutional requirements, programme details and the recognition information you should check before applying.',
   },
   {
-    id: 'university-governed',
+    id: 'institution-decisions',
     icon: 'shield',
-    title: 'University-Governed Evaluation',
+    title: 'Admission Decisions Made by Institutions',
     description:
-      'Admission decisions, credential conferral, and academic standards are governed by the partner institution — not HazelBridge Education. Your credential is institutional, not platform-issued.',
+      'AcdyOn provides guidance, while partner institutions manage their own admission process, academic rules and final award decisions. This helps you understand who is responsible at every stage.',
   },
   {
-    id: 'pathway-mapping',
+    id: 'career-goals-guidance',
     icon: 'compass',
-    title: 'Personalised Pathway Mapping',
+    title: 'Guidance Based on Your Career Goals',
     description:
-      'Before any recommendation is made, your professional profile, academic background, and long-term goals are reviewed to identify the pathway with the highest probability of success.',
+      'Every professional has a different background. We help you compare online DBA and PhD programmes, executive education and other academic options based on your qualifications and interests.',
   },
   {
-    id: 'academic-advisors',
+    id: 'support-throughout',
     icon: 'users',
-    title: 'Dedicated Academic Advisors',
+    title: 'Support Throughout Your Journey',
     description:
-      'Work directly with experienced advisors who understand doctoral programmes, academic positioning, and the nuances of international recognition — at every stage.',
+      'Get assistance in understanding programme details, application requirements and the next steps. Our academic guidance helps make the process easier to follow.',
   },
 ];
 
 export const ADVANTAGE_BOTTOM_CARDS = [
   {
-    id: 'learner-community',
+    id: 'international-network',
     icon: 'cap',
-    title: 'International Learner Community',
+    title: 'Connect With an International Learning Network',
     description:
-      'A community of professionals from 18+ countries pursuing doctoral and recognition pathways together — peer relationships that extend beyond graduation.',
+      'Explore academic opportunities across different regions, including South Asia, the Middle East, Europe and other international markets. Learn about institutions and pathways that may suit your plans.',
   },
   {
-    id: 'executive-models',
+    id: 'busy-professionals',
     icon: 'bolt',
-    title: 'Executive-Friendly Learning Models',
+    title: 'Study Options for Busy Professionals',
     description:
-      'Every programme is structured around professionals who are continuing their careers. Flexible, part-time, and online delivery means no career interruption.',
+      "Continuing your education does not always mean leaving your current role. Explore flexible, part-time and online study options where available, subject to the partner institution's programme structure.",
   },
 ];

@@ -25,8 +25,8 @@ const ADVANTAGE_ICONS = {
 };
 
 /**
- * The HazelBridge Education Advantage section pairing the dark commitment card with
- * institutional trust pillars and learner community highlights.
+ * Why Choose AcdyOn section pairing the dark approach card with
+ * institutional trust pillars and international learning highlights.
  */
 export default function Advantage() {
   return (
@@ -34,26 +34,27 @@ export default function Advantage() {
       <CoralRibbonDecor variant="top-right" />
       <div className="container">
         <div className="advantage__header">
-          <span className="eyebrow">THE HAZELBRIDGE EDUCATION ADVANTAGE</span>
+          <span className="eyebrow">WHY CHOOSE ACDYON</span>
           <h2 className="section-heading advantage__title">
-            Built for Ambitious Professionals Who Cannot Afford to Get This Wrong
+            The Right Guidance Makes Every Academic Decision Easier
           </h2>
           <p className="advantage__subtitle">
-            A doctoral or recognition pathway is a multi-year investment. HazelBridge Education exists to ensure
-            every decision is well-informed, well-matched, and well-supported.
+            Choosing a doctoral programme or professional learning option is an important step.
+            AcdyOn helps you understand your choices, check your eligibility and explore suitable
+            academic opportunities through partner institutions.
           </p>
         </div>
 
         <div className="advantage__top-grid">
           <div className="advantage__commitment">
-            <span className="eyebrow advantage__commitment-eyebrow">OUR COMMITMENT</span>
+            <span className="eyebrow advantage__commitment-eyebrow">OUR APPROACH</span>
             <h3 className="advantage__commitment-title">
-              No programme is recommended before your profile is understood.
+              Your goals and experience come before programme suggestions.
             </h3>
             <p className="advantage__commitment-text">
-              The consultation process is the product. HazelBridge Education does not operate like an admission
-              agency pushing enrolments. Every recommendation is preceded by a detailed eligibility
-              and pathway review designed to ensure the right fit.
+              We first learn about your education, work experience and future plans. This helps us
+              guide you towards academic pathways that match your interests and professional
+              background.
             </p>
             <ul className="advantage__commitment-list">
               {COMMITMENT_POINTS.map((point) => (
@@ -102,7 +103,7 @@ export default function Advantage() {
       <div className="advantage__campus-strip" aria-hidden="true">
         <img src={campusStripImg} alt="" className="advantage__campus-img" />
         <div className="advantage__campus-scrim" />
-        <span className="advantage__campus-wordmark">HazelBridge Education</span>
+        <span className="advantage__campus-wordmark">AcdyOn</span>
       </div>
     </section>
   );

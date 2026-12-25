@@ -93,11 +93,26 @@
   padding-bottom: 0.35rem;
 }
 
+.hero__supporting {
+  max-width: 480px;
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #ffffff;
+}
+
 .hero__subtitle {
-  max-width: 460px;
-  font-size: 0.98rem;
+  max-width: 480px;
+  font-size: 0.96rem;
   line-height: 1.62;
   color: rgba(255, 244, 222, 0.92);
+}
+
+.hero__trust-line {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: rgba(255, 244, 222, 0.85);
 }
 
 .hero__cta-row {

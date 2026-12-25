@@ -1,5 +1,4 @@
 import { NETWORK_STATS, UNIVERSITY_PARTNERS } from '../../data/networkData';
-import { isUniversityPaused } from '../../data/pausedPages';
 import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor';
 import UniversityLogoImg from '../../components/UniversityLogoImg/UniversityLogoImg';
 import './AcademicNetwork.css';
@@ -33,18 +32,14 @@ function GeometricStarDivider() {
 }
 
 /**
- * Eduvera-inspired network statement (`00:03–00:06`): large Coral 4-petal emblem
- * beside the progressive scroll-reveal statement, 4 vertically stepped stat cards,
- * and a full-width oversized horizontal typography marquee.
+ * Network overview section featuring 4 stepped informational cards and a
+ * full-width horizontal partner university marquee.
  */
 export default function AcademicNetwork() {
-  const activePartners = UNIVERSITY_PARTNERS.filter(
-    (partner) => !isUniversityPaused(partner.name) && !isUniversityPaused(partner.id),
-  );
   const repeatedPartners =
-    activePartners.length === 1
-      ? Array(4).fill(activePartners[0])
-      : [...activePartners, ...activePartners];
+    UNIVERSITY_PARTNERS.length === 1
+      ? Array(4).fill(UNIVERSITY_PARTNERS[0])
+      : [...UNIVERSITY_PARTNERS, ...UNIVERSITY_PARTNERS];
 
   return (
     <section id="network" className="network">
@@ -55,13 +50,15 @@ export default function AcademicNetwork() {
           </div>
 
           <div className="network__header">
-            <span className="eyebrow">GLOBAL ACADEMIC NETWORK</span>
+            <span className="eyebrow">INTERNATIONAL ACADEMIC OPTIONS</span>
             <h2 className="section-heading network__title">
-              Academic partnerships and institutional signals that inform before enrollment
+              Explore Academic Institutions for Your Next Career Step
             </h2>
             <p className="network__subtitle">
-              University partnerships, geographic presence, learner community, and recognition
-              pathways visible from the first engagement.
+              Discover academic opportunities through institutions offering doctoral and
+              professional learning programmes. Compare available options, understand admission
+              requirements and find a pathway that suits your educational background and career
+              goals.
             </p>
           </div>
         </div>
@@ -71,7 +68,7 @@ export default function AcademicNetwork() {
           <div className="network__stats">
             {NETWORK_STATS.map((stat, idx) => (
               <div
-                key={stat.label}
+                key={stat.value}
                 className={`network__stat-card ${
                   idx % 2 === 1 ? 'network__stat-card--stepped' : ''
                 }`}

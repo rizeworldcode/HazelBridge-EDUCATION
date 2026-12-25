@@ -1,29 +1,29 @@
 export const SUCCESS_STORIES = [
   {
-    id: 'maya-raman',
-    initials: 'DMR',
+    id: 'chaya-raman',
+    initials: 'CR',
     avatarColor: '#0284c7',
-    name: 'Dr. Maya Raman',
-    role: 'Healthcare Director',
+    name: 'Dr. Chaya Raman',
+    role: 'A Helpful Academic Guidance Experience',
     quote:
-      'HazelBridge Education gave me a guided academic pathway that respected my executive schedule and strengthened my global profile.',
+      '“The guidance helped me understand the doctoral study options available to me. It was useful to have information based on my educational background, professional experience and future goals.”',
   },
   {
-    id: 'omar-al-khatib',
-    initials: 'OA',
+    id: 'asim-al-khabib',
+    initials: 'AA',
     avatarColor: '#0ea5e9',
-    name: 'Omar Al-Khatib',
-    role: 'Founder & Strategy Consultant',
+    name: 'Asim Al-Khabib',
+    role: 'Practical Learning with AI',
     quote:
-      'The AI and automation focus felt practical, premium, and directly relevant to how leaders need to work now.',
+      '“I wanted to understand how AI could be used in everyday business activities. Exploring AI tools and automation gave me a clearer idea of how these technologies can support business tasks.”',
   },
   {
-    id: 'elena-fischer',
+    id: 'elie-fischer',
     initials: 'EF',
     avatarColor: '#2563eb',
-    name: 'Elena Fischer',
-    role: 'Corporate Learning Lead',
+    name: 'Elie Fischer',
+    role: 'Support at Every Step',
     quote:
-      'The consultation process was clear, credible, and genuinely helpful for selecting the right program direction.',
+      '“The support made it easier to understand programme requirements and the available partner institutions. Having the enrolment steps explained clearly helped me make a more informed decision.”',
   },
 ];

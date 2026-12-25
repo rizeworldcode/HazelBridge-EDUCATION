@@ -1,3 +1,4 @@
+import { ArrowRightIcon } from '../../components/Icons/Icons';
 import { PROCESS_STEPS } from '../../data/processData';
 import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor';
 import './Process.css';
@@ -14,6 +15,9 @@ export default function Process({
   surface = true,
   connected = false,
   whiteCards = false,
+  ctaLabel = '',
+  ctaHref = '#programs',
+  onCtaClick = null,
 }) {
   return (
     <section
@@ -39,6 +43,26 @@ export default function Process({
             </article>
           ))}
         </div>
+
+        {ctaLabel && (
+          <div className="process__cta-wrap">
+            <a
+              href={ctaHref}
+              className="process__cta"
+              onClick={(event) => {
+                if (onCtaClick) {
+                  event.preventDefault();
+                  onCtaClick();
+                }
+              }}
+            >
+              <span>{ctaLabel}</span>
+              <span className="process__cta-arrow" aria-hidden="true">
+                <ArrowRightIcon />
+              </span>
+            </a>
+          </div>
+        )}
       </div>
     </section>
   );
