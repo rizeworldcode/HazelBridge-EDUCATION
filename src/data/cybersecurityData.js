@@ -711,3 +711,219 @@ export const CYBER_FAQ_ITEMS = [
       'Yes. Payments are covered by our Refund Policy, including a 48-hour cooling-off window before institutional submission begins.',
   },
 ];
+
+export const CYBER_MASTERY_HERO_DATA = {
+  eyebrow: 'DIGITAL SECURITY',
+  title: 'Understand Cybersecurity and the Role of AI',
+  subtitle:
+    'Learn about the principles used to protect digital information, networks and systems. Explore common security risks and understand how artificial intelligence can support parts of modern security work.',
+  primaryLabel: 'Enquire About Cybersecurity & AI Mastery',
+  secondaryLabel: 'Request Programme Details',
+};
+
+export const CYBER_MASTERY_OVERVIEW_DATA = {
+  eyebrow: 'ABOUT THE PROGRAMME',
+  title: 'Build Your Understanding of Cybersecurity & AI Mastery',
+  subtitle:
+    'Learn about the principles used to protect digital information, networks and systems. Explore common security risks and understand how artificial intelligence can support parts of modern security work. The programme topics and learning format should be reviewed in the official course outline before enrolment.',
+  highlights: [
+    { label: 'Subject focus', value: 'Cybersecurity & AI Mastery' },
+    { label: 'Learning topics', value: 'see the module list below' },
+    { label: 'Format and duration', value: 'confirm current details with HazelBridge' },
+    { label: 'Entry requirements', value: 'depend on the selected programme' },
+  ],
+};
+
+export const CYBER_MASTERY_TOPICS_DATA = {
+  eyebrow: 'WHAT YOU WILL EXPLORE',
+  title: 'Key Topics Covered in the Programme',
+  subtitle:
+    'The following subject areas provide an overview of what learners may explore. The final module list should match the approved syllabus.',
+  cards: [
+    {
+      id: 'cyber-foundations',
+      title: 'Cybersecurity Foundations',
+      description:
+        'Understand core security ideas, common terminology and the importance of protecting digital systems.',
+    },
+    {
+      id: 'network-info-security',
+      title: 'Network and Information Security',
+      description:
+        'Explore the principles used to protect networks, devices and information.',
+    },
+    {
+      id: 'ethical-hacking',
+      title: 'Ethical Hacking Concepts',
+      description:
+        'Learn the purpose of authorised security testing and responsible security practices.',
+    },
+    {
+      id: 'threat-vulnerability',
+      title: 'Threat and Vulnerability Awareness',
+      description:
+        'Understand how organisations identify possible weaknesses and assess security risks.',
+    },
+    {
+      id: 'data-protection',
+      title: 'Data Protection and Privacy',
+      description:
+        'Explore why personal and business information needs careful handling.',
+    },
+    {
+      id: 'risk-management',
+      title: 'Security Risk Management',
+      description:
+        'Learn how organisations assess, prioritise and respond to security risks.',
+    },
+    {
+      id: 'ai-in-cybersecurity',
+      title: 'AI in Cybersecurity',
+      description:
+        'Understand selected ways AI can support monitoring, pattern recognition and security analysis.',
+    },
+    {
+      id: 'emerging-threats',
+      title: 'Emerging Digital Threats',
+      description:
+        'Build awareness of changing risks and the need for ongoing security learning.',
+    },
+  ],
+};
+
+export const CYBER_MASTERY_OUTCOMES_DATA = {
+  eyebrow: 'WHAT YOU CAN DEVELOP',
+  title: 'Knowledge You Can Build Through Study',
+  subtitle:
+    "By exploring these topics, learners can develop a clearer understanding of the subject and how it is used in professional settings. Outcomes depend on the programme content and each learner's participation.",
+  cards: [
+    {
+      id: 'security-awareness',
+      title: 'Security Awareness',
+      description:
+        'Recognise common digital risks and understand basic protective practices.',
+    },
+    {
+      id: 'risk-understanding',
+      title: 'Risk Understanding',
+      description:
+        'Learn how threats and vulnerabilities are considered in security planning.',
+    },
+    {
+      id: 'ai-awareness',
+      title: 'AI Awareness',
+      description:
+        'Understand how AI is being applied in security-related work.',
+    },
+    {
+      id: 'responsible-practice',
+      title: 'Responsible Practice',
+      description:
+        'Recognise the importance of permission, privacy and ethical conduct.',
+    },
+  ],
+};
+
+export const CYBER_MASTERY_LEARNERS_DATA = {
+  eyebrow: 'WHO MAY FIND THIS USEFUL',
+  title: 'Is This Learning Area Relevant to You?',
+  subtitle:
+    'The programme may be useful for people who want to develop knowledge in this subject. Check the entry criteria and recommended background before applying.',
+  cards: [
+    {
+      id: 'it-tech-learners',
+      title: 'IT and Technology Learners',
+      description:
+        'For people interested in digital systems and information security.',
+    },
+    {
+      id: 'business-professionals',
+      title: 'Business Professionals',
+      description:
+        'For people who need to understand security risks in organisational settings.',
+    },
+    {
+      id: 'aspiring-security-learners',
+      title: 'Aspiring Security Learners',
+      description:
+        'For individuals exploring cybersecurity as a learning or career area.',
+    },
+    {
+      id: 'team-leaders',
+      title: 'Team Leaders',
+      description:
+        'For managers who want to improve their understanding of digital risk and awareness.',
+    },
+  ],
+};
+
+export const CYBER_MASTERY_PRACTICE_DATA = {
+  eyebrow: 'LEARNING IN PRACTICE',
+  title: 'Connect Concepts with Workplace Situations',
+  subtitle:
+    'Explore how the subject can relate to common professional tasks and organisational challenges.',
+  steps: [
+    {
+      step: '01',
+      title: 'Recognise a Risk',
+      description:
+        'Review a sample workplace situation and identify possible information-security concerns.',
+    },
+    {
+      step: '02',
+      title: 'Understand a Security Process',
+      description:
+        'Explore how organisations may assess and respond to a reported security issue.',
+    },
+    {
+      step: '03',
+      title: 'Consider AI Use',
+      description:
+        'Discuss where AI-assisted analysis may help and why human review remains important.',
+    },
+  ],
+};
+
+export const CYBER_MASTERY_FAQ_DATA = {
+  eyebrow: 'PROGRAMME INFORMATION',
+  title: 'Common Questions Before You Enquire',
+  subtitle:
+    'Review these general answers and contact HazelBridge for details about the current programme, fees, format and entry conditions.',
+  items: [
+    {
+      id: 'beginners',
+      question: 'Is this programme suitable for beginners?',
+      answer:
+        'The level and prerequisites depend on the current course design. Ask HazelBridge for the approved entry guidance.',
+    },
+    {
+      id: 'ethical-hacking',
+      question: 'Does ethical hacking mean testing any website?',
+      answer:
+        'No. Security testing must be authorised and follow the applicable law and rules. Never test systems without permission.',
+    },
+    {
+      id: 'ai-in-cyber',
+      question: 'How is AI used in cybersecurity?',
+      answer:
+        'AI may assist with analysing patterns, prioritising alerts and identifying unusual activity. Its use depends on the tools and security environment.',
+    },
+    {
+      id: 'certification',
+      question: 'Will I receive a professional certification?',
+      answer:
+        'Any certificate or award depends on the confirmed programme arrangement. Request written details before enrolling.',
+    },
+  ],
+};
+
+export const CYBER_MASTERY_CTA_DATA = {
+  eyebrow: 'READY TO LEARN MORE',
+  title: 'Get the Details You Need Before You Begin',
+  subtitle:
+    'Contact HazelBridge to ask about Cybersecurity & AI Mastery, review the programme outline and understand the next steps.',
+  primaryLabel: 'Enquire Now',
+  primaryTarget: { page: 'contact', hash: '#consultation-form', href: '/contact#consultation-form' },
+  secondaryLabel: 'Book a Consultation',
+  secondaryTarget: { page: 'contact', hash: '#consultation-form', href: '/contact#consultation-form' },
+};

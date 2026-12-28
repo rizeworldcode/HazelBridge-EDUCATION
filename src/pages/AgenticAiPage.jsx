@@ -1,48 +1,48 @@
 import Navbar from '../components/Navbar/Navbar';
-import AiHero from '../sections/AiHero/AiHero';
-import AiOpportunity from '../sections/AiOpportunity/AiOpportunity';
-import AiAudience from '../sections/AiAudience/AiAudience';
-import AiJourney from '../sections/AiJourney/AiJourney';
-import AiToolsStack from '../sections/AiToolsStack/AiToolsStack';
-import AiMentorship from '../sections/AiMentorship/AiMentorship';
-import AiCareerOutcomes from '../sections/AiCareerOutcomes/AiCareerOutcomes';
-import AiSalary from '../sections/AiSalary/AiSalary';
-import AiCredentials from '../sections/AiCredentials/AiCredentials';
-import AiCertificate from '../sections/AiCertificate/AiCertificate';
-import AiUpgradePaths from '../sections/AiUpgradePaths/AiUpgradePaths';
+import {
+  AiTechHero,
+  AiTechLearners,
+  AiTechOutcomes,
+  AiTechOverview,
+  AiTechPractice,
+  AiTechTopics,
+} from '../sections/AiTechCourses/AiTechCourses';
 import Faq from '../sections/Faq/Faq';
-import AiAdviserCta from '../sections/AiAdviserCta/AiAdviserCta';
-import AcademicGuidanceBanner from '../sections/AcademicGuidanceBanner/AcademicGuidanceBanner';
+import NextStepCta from '../sections/NextStepCta/NextStepCta';
 import Footer from '../components/Footer/Footer';
 import FloatingActions from '../components/FloatingActions/FloatingActions';
-import { AI_FAQ_ITEMS } from '../data/agenticAiData';
+import { AI_TECH_CTA_DATA, AI_TECH_FAQ_DATA } from '../data/agenticAiData';
 
 /**
- * Complete program page for Agentic AI & Automation Mastery.
+ * Programme page for Agentic AI & Automation Mastery (route: /programs/agentic-ai).
  */
 export default function AgenticAiPage() {
   return (
     <>
       <Navbar />
       <main>
-        <AiHero />
-        <AiOpportunity />
-        <AiAudience />
-        <AiJourney />
-        <AiToolsStack />
-        <AiMentorship />
-        <AiCareerOutcomes />
-        <AiSalary />
-        <AiCredentials />
-        <AiCertificate />
-        <AiUpgradePaths />
+        <AiTechHero />
+        <AiTechOverview />
+        <AiTechTopics />
+        <AiTechOutcomes />
+        <AiTechLearners />
+        <AiTechPractice />
         <Faq
-          eyebrow="COMMON QUESTIONS"
-          title="Frequently Asked Questions"
-          items={AI_FAQ_ITEMS}
+          eyebrow={AI_TECH_FAQ_DATA.eyebrow}
+          title={AI_TECH_FAQ_DATA.title}
+          subtitle={AI_TECH_FAQ_DATA.subtitle}
+          items={AI_TECH_FAQ_DATA.items}
+          surface={true}
         />
-        <AiAdviserCta />
-        <AcademicGuidanceBanner />
+        <NextStepCta
+          eyebrow={AI_TECH_CTA_DATA.eyebrow}
+          title={AI_TECH_CTA_DATA.title}
+          subtitle={AI_TECH_CTA_DATA.subtitle}
+          primaryLabel={AI_TECH_CTA_DATA.primaryLabel}
+          primaryTarget={AI_TECH_CTA_DATA.primaryTarget}
+          secondaryLabel={AI_TECH_CTA_DATA.secondaryLabel}
+          secondaryTarget={AI_TECH_CTA_DATA.secondaryTarget}
+        />
       </main>
       <Footer />
       <FloatingActions />

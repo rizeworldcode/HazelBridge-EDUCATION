@@ -1,46 +1,66 @@
-import FloatingActions from '../components/FloatingActions/FloatingActions';
-import Footer from '../components/Footer/Footer';
+import ibHeroImg from '../assets/edd-career.jpg';
 import Navbar from '../components/Navbar/Navbar';
-import PageHero from '../components/PageHero/PageHero';
+import {
+  AiTechHero,
+  AiTechLearners,
+  AiTechOutcomes,
+  AiTechOverview,
+  AiTechPractice,
+  AiTechTopics,
+} from '../sections/AiTechCourses/AiTechCourses';
 import Faq from '../sections/Faq/Faq';
+import NextStepCta from '../sections/NextStepCta/NextStepCta';
+import Footer from '../components/Footer/Footer';
+import FloatingActions from '../components/FloatingActions/FloatingActions';
 import {
-  InvestmentApartSection,
-  InvestmentOfferingsSplit,
-  InvestmentSupportContactSection,
-  InvestmentTestimonialsSection,
-  InvestmentToolsSection,
-} from '../sections/InvestmentBanking/InvestmentBanking';
-import {
-  INVESTMENT_BANKING_FAQ,
-  INVESTMENT_BANKING_HERO,
+  IB_PAGE_CTA_DATA,
+  IB_PAGE_FAQ_DATA,
+  IB_PAGE_HERO_DATA,
+  IB_PAGE_LEARNERS_DATA,
+  IB_PAGE_OUTCOMES_DATA,
+  IB_PAGE_OVERVIEW_DATA,
+  IB_PAGE_PRACTICE_DATA,
+  IB_PAGE_TOPICS_DATA,
 } from '../data/investmentBankingData';
 
 /**
- * Complete Investment Banking programme page combining Eduvera architectural layouts
- * with user-supplied offerings, course features, highlights, tools, testimonials, FAQ, and inquiry form.
+ * Programme page for Investment Banking (route: /programs/investment-banking).
  */
 export default function InvestmentBankingPage() {
   return (
     <div id="top">
       <Navbar />
       <main>
-        <PageHero
-          eyebrow={INVESTMENT_BANKING_HERO.eyebrow}
-          title={INVESTMENT_BANKING_HERO.title}
-          subtitle={INVESTMENT_BANKING_HERO.subtitle}
-          badge={INVESTMENT_BANKING_HERO.badge}
+        <AiTechHero
+          data={IB_PAGE_HERO_DATA}
+          overviewId="ib-overview"
+          imageSrc={ibHeroImg}
+          imageAlt="Investment banking, corporate finance and global markets discussion"
         />
-        <InvestmentOfferingsSplit />
-        <InvestmentApartSection />
-        <InvestmentToolsSection />
-        <InvestmentTestimonialsSection />
+        <AiTechOverview
+          data={IB_PAGE_OVERVIEW_DATA}
+          sectionId="ib-overview"
+        />
+        <AiTechTopics data={IB_PAGE_TOPICS_DATA} />
+        <AiTechOutcomes data={IB_PAGE_OUTCOMES_DATA} />
+        <AiTechLearners data={IB_PAGE_LEARNERS_DATA} />
+        <AiTechPractice data={IB_PAGE_PRACTICE_DATA} />
         <Faq
-          eyebrow="FAQ"
-          title="Got Questions? We’ve Got Answers"
-          subtitle="Have questions or need guidance? Reach out to us and our team will help you choose the right path and take the next step with confidence."
-          items={INVESTMENT_BANKING_FAQ}
+          eyebrow={IB_PAGE_FAQ_DATA.eyebrow}
+          title={IB_PAGE_FAQ_DATA.title}
+          subtitle={IB_PAGE_FAQ_DATA.subtitle}
+          items={IB_PAGE_FAQ_DATA.items}
+          surface={true}
         />
-        <InvestmentSupportContactSection />
+        <NextStepCta
+          eyebrow={IB_PAGE_CTA_DATA.eyebrow}
+          title={IB_PAGE_CTA_DATA.title}
+          subtitle={IB_PAGE_CTA_DATA.subtitle}
+          primaryLabel={IB_PAGE_CTA_DATA.primaryLabel}
+          primaryTarget={IB_PAGE_CTA_DATA.primaryTarget}
+          secondaryLabel={IB_PAGE_CTA_DATA.secondaryLabel}
+          secondaryTarget={IB_PAGE_CTA_DATA.secondaryTarget}
+        />
       </main>
       <Footer />
       <FloatingActions />

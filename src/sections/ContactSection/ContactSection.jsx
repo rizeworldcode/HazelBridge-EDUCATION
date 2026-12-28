@@ -37,6 +37,26 @@ const SOCIAL_ITEMS = [
   },
 ];
 
+const DEFAULT_LABELS = {
+  fullName: 'Full name',
+  fullNamePlaceholder: 'Full name',
+  email: 'Email address',
+  emailPlaceholder: 'Email address',
+  phone: 'Phone number',
+  phonePlaceholder: 'Phone number',
+  smsConsentTitle: '',
+  smsConsentText:
+    'I agree to receive SMS messages from HazelBridge Education regarding appointment reminders, customer support, service notifications, delivery notifications, and educational updates. Message frequency varies. Message and data rates may apply. Reply STOP to opt out and HELP for assistance.',
+  country: 'Country',
+  countryPlaceholder: 'Select country',
+  interest: 'Area of interest',
+  goals: 'Goals',
+  goalsPlaceholder: 'Tell us what you want to achieve.',
+  legalPrefix: 'By submitting this form, you agree to our',
+  termsLabel: 'Terms & Conditions',
+  submitLabel: 'Submit Consultation Request',
+};
+
 const createInitialForm = (defaultInterest) => ({
   fullName: '',
   email: '',
@@ -49,14 +69,29 @@ const createInitialForm = (defaultInterest) => ({
 
 /**
  * Contact section pairing the dark regional details card with an interactive
- * consultation request form.
+ * consultation request form. Supports optional overrides so shared pages stay untouched.
  */
 export default function ContactSection({
-  defaultInterest = FORM_INTEREST_AREAS[0],
+  defaultInterest,
+  detailsTitle = 'Contact Details',
+  phones = CONTACT_PHONES,
+  emailLabel = 'EMAIL',
+  email = CONTACT_EMAIL,
+  officesLabel = 'OFFICES',
+  offices = CONTACT_OFFICES,
+  socialLabel = 'FOLLOW HAZELBRIDGE EDUCATION',
+  socialSubtext = '',
+  formTitle = 'Consultation Request',
+  formSubtitle = "Tell us about your goals and we'll guide you forward.",
+  interestAreas = FORM_INTEREST_AREAS,
+  labels = {},
 }) {
   const { navigate } = useRouter();
+  const fieldLabels = { ...DEFAULT_LABELS, ...labels };
+  const initialInterest = defaultInterest || interestAreas[0];
+
   const [formState, setFormState] = useState(() =>
-    createInitialForm(defaultInterest),
+    createInitialForm(initialInterest),
   );
   const [submitted, setSubmitted] = useState(false);
 
@@ -72,7 +107,7 @@ export default function ContactSection({
   const handleSubmit = (event) => {
     event.preventDefault();
     setSubmitted(true);
-    setFormState(createInitialForm(defaultInterest));
+    setFormState(createInitialForm(initialInterest));
   };
 
   return (
@@ -80,9 +115,9 @@ export default function ContactSection({
       <CoralRibbonDecor variant="top-right" />
       <div className="container contact-section__grid">
         <aside className="contact-details">
-          <h2 className="contact-details__title">Contact Details</h2>
+          <h2 className="contact-details__title">{detailsTitle}</h2>
 
-          {CONTACT_PHONES.map((item) => (
+          {phones.map((item) => (
             <div key={item.id} className="contact-details__group">
               <div className="contact-details__label">
                 <span>{item.country}</span>
@@ -101,19 +136,19 @@ export default function ContactSection({
           ))}
 
           <div className="contact-details__group">
-            <div className="contact-details__label">EMAIL</div>
-            <a href={`mailto:${CONTACT_EMAIL}`} className="contact-details__pill">
+            <div className="contact-details__label">{emailLabel}</div>
+            <a href={`mailto:${email}`} className="contact-details__pill">
               <span className="contact-details__icon">
                 <MailIcon />
               </span>
-              <span>{CONTACT_EMAIL}</span>
+              <span>{email}</span>
             </a>
           </div>
 
           <div className="contact-details__group">
-            <div className="contact-details__label">OFFICES</div>
+            <div className="contact-details__label">{officesLabel}</div>
             <div className="contact-details__rows">
-              {CONTACT_OFFICES.map((office) => (
+              {offices.map((office) => (
                 <div key={office} className="contact-details__pill">
                   <span className="contact-details__icon">
                     <MapPinIcon />
@@ -125,7 +160,10 @@ export default function ContactSection({
           </div>
 
           <div className="contact-details__socials-wrap">
-            <div className="contact-details__label">FOLLOW HAZELBRIDGE EDUCATION</div>
+            <div className="contact-details__label">{socialLabel}</div>
+            {socialSubtext && (
+              <p className="contact-details__social-note">{socialSubtext}</p>
+            )}
             <div className="contact-details__socials">
               {SOCIAL_ITEMS.map(({ label, href, Icon }) => (
                 <a
@@ -149,10 +187,8 @@ export default function ContactSection({
               <CalendarIcon />
             </div>
             <div>
-              <h2 className="contact-form__title">Consultation Request</h2>
-              <p className="contact-form__subtitle">
-                Tell us about your goals and we&apos;ll guide you forward.
-              </p>
+              <h2 className="contact-form__title">{formTitle}</h2>
+              <p className="contact-form__subtitle">{formSubtitle}</p>
             </div>
           </div>
 
@@ -160,14 +196,14 @@ export default function ContactSection({
             <div className="contact-form__row-2">
               <div className="contact-form__field">
                 <label htmlFor="fullName" className="contact-form__label">
-                  Full name
+                  {fieldLabels.fullName}
                 </label>
                 <input
                   id="fullName"
                   name="fullName"
                   type="text"
                   required
-                  placeholder="Full name"
+                  placeholder={fieldLabels.fullNamePlaceholder}
                   value={formState.fullName}
                   onChange={handleChange}
                   className="contact-form__input"
@@ -176,14 +212,14 @@ export default function ContactSection({
 
               <div className="contact-form__field">
                 <label htmlFor="email" className="contact-form__label">
-                  Email address
+                  {fieldLabels.email}
                 </label>
                 <input
                   id="email"
                   name="email"
                   type="email"
                   required
-                  placeholder="Email address"
+                  placeholder={fieldLabels.emailPlaceholder}
                   value={formState.email}
                   onChange={handleChange}
                   className="contact-form__input"
@@ -193,13 +229,13 @@ export default function ContactSection({
 
             <div className="contact-form__field contact-form__half">
               <label htmlFor="phone" className="contact-form__label">
-                Phone number
+                {fieldLabels.phone}
               </label>
               <input
                 id="phone"
                 name="phone"
                 type="tel"
-                placeholder="Phone number"
+                placeholder={fieldLabels.phonePlaceholder}
                 value={formState.phone}
                 onChange={handleChange}
                 className="contact-form__input"
@@ -215,16 +251,19 @@ export default function ContactSection({
                 className="contact-form__checkbox"
               />
               <span>
-                I agree to receive SMS messages from HazelBridge Education regarding appointment reminders,
-                customer support, service notifications, delivery notifications, and educational
-                updates. Message frequency varies. Message and data rates may apply. Reply STOP to
-                opt out and HELP for assistance.
+                {fieldLabels.smsConsentTitle && (
+                  <strong className="contact-form__consent-title">
+                    {fieldLabels.smsConsentTitle}
+                    <br />
+                  </strong>
+                )}
+                {fieldLabels.smsConsentText}
               </span>
             </label>
 
             <div className="contact-form__field contact-form__half">
               <label htmlFor="country" className="contact-form__label">
-                Country
+                {fieldLabels.country}
               </label>
               <select
                 id="country"
@@ -233,7 +272,7 @@ export default function ContactSection({
                 onChange={handleChange}
                 className="contact-form__select"
               >
-                <option value="">Select country</option>
+                <option value="">{fieldLabels.countryPlaceholder}</option>
                 {FORM_COUNTRIES.map((country) => (
                   <option key={country} value={country}>
                     {country}
@@ -244,7 +283,7 @@ export default function ContactSection({
 
             <div className="contact-form__field">
               <label htmlFor="interest" className="contact-form__label">
-                Area of interest
+                {fieldLabels.interest}
               </label>
               <select
                 id="interest"
@@ -253,7 +292,7 @@ export default function ContactSection({
                 onChange={handleChange}
                 className="contact-form__select"
               >
-                {FORM_INTEREST_AREAS.map((area) => (
+                {interestAreas.map((area) => (
                   <option key={area} value={area}>
                     {area}
                   </option>
@@ -263,12 +302,12 @@ export default function ContactSection({
 
             <div className="contact-form__field">
               <label htmlFor="goals" className="contact-form__label">
-                Goals
+                {fieldLabels.goals}
               </label>
               <textarea
                 id="goals"
                 name="goals"
-                placeholder="Tell us what you want to achieve."
+                placeholder={fieldLabels.goalsPlaceholder}
                 value={formState.goals}
                 onChange={handleChange}
                 className="contact-form__textarea"
@@ -276,7 +315,7 @@ export default function ContactSection({
             </div>
 
             <p className="contact-form__legal">
-              By submitting this form, you agree to our{' '}
+              {fieldLabels.legalPrefix}{' '}
               <a
                 href="/privacy-policy"
                 onClick={(event) => {
@@ -294,7 +333,7 @@ export default function ContactSection({
                   navigate('terms-and-conditions');
                 }}
               >
-                Terms &amp; Conditions
+                {fieldLabels.termsLabel}
               </a>
               .
             </p>
@@ -307,7 +346,7 @@ export default function ContactSection({
             )}
 
             <button type="submit" className="contact-form__submit">
-              Submit Consultation Request
+              {fieldLabels.submitLabel}
             </button>
           </form>
         </div>

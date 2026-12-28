@@ -246,3 +246,219 @@ export const INVESTMENT_BANKING_SUPPORT = {
   phone: '+91 9205278866',
   formTitle: 'Contact Us',
 };
+
+export const IB_PAGE_HERO_DATA = {
+  eyebrow: 'FINANCE AND MARKETS',
+  title: 'Understand Finance, Valuation and Global Markets',
+  subtitle:
+    'Build a structured understanding of investment banking and the financial concepts used in corporate finance and capital markets. Explore how organisations assess value, raise capital and make financial decisions.',
+  primaryLabel: 'Enquire About Investment Banking',
+  secondaryLabel: 'Request Programme Details',
+};
+
+export const IB_PAGE_OVERVIEW_DATA = {
+  eyebrow: 'ABOUT THE PROGRAMME',
+  title: 'Build Your Understanding of Investment Banking',
+  subtitle:
+    'Build a structured understanding of investment banking and the financial concepts used in corporate finance and capital markets. Explore how organisations assess value, raise capital and make financial decisions. The programme topics and learning format should be reviewed in the official course outline before enrolment.',
+  highlights: [
+    { label: 'Subject focus', value: 'Investment Banking' },
+    { label: 'Learning topics', value: 'see the module list below' },
+    { label: 'Format and duration', value: 'confirm current details with HazelBridge' },
+    { label: 'Entry requirements', value: 'depend on the selected programme' },
+  ],
+};
+
+export const IB_PAGE_TOPICS_DATA = {
+  eyebrow: 'WHAT YOU WILL EXPLORE',
+  title: 'Key Topics Covered in the Programme',
+  subtitle:
+    'The following subject areas provide an overview of what learners may explore. The final module list should match the approved syllabus.',
+  cards: [
+    {
+      id: 'investment-banking-basics',
+      title: 'Investment Banking Basics',
+      description:
+        'Understand the role of investment banking and the services used by companies and investors.',
+    },
+    {
+      id: 'financial-statements',
+      title: 'Financial Statements',
+      description:
+        'Explore how to read key financial statements and understand business performance.',
+    },
+    {
+      id: 'financial-modelling',
+      title: 'Financial Modelling',
+      description:
+        'Learn how financial information can be organised into models for analysis and forecasting.',
+    },
+    {
+      id: 'company-valuation',
+      title: 'Company Valuation',
+      description:
+        'Study common approaches used to estimate the value of a business.',
+    },
+    {
+      id: 'mergers-acquisitions',
+      title: 'Mergers and Acquisitions',
+      description:
+        'Understand the main stages and considerations involved in business transactions.',
+    },
+    {
+      id: 'equity-research',
+      title: 'Equity Research',
+      description:
+        'Explore how analysts review companies, industries and investment information.',
+    },
+    {
+      id: 'capital-markets',
+      title: 'Capital Markets',
+      description:
+        'Learn about equity, debt and the ways organisations may raise funds.',
+    },
+    {
+      id: 'risk-financial-decisions',
+      title: 'Risk and Financial Decisions',
+      description:
+        'Understand financial risks and factors that influence business decisions.',
+    },
+  ],
+};
+
+export const IB_PAGE_OUTCOMES_DATA = {
+  eyebrow: 'WHAT YOU CAN DEVELOP',
+  title: 'Knowledge You Can Build Through Study',
+  subtitle:
+    "By exploring these topics, learners can develop a clearer understanding of the subject and how it is used in professional settings. Outcomes depend on the programme content and each learner's participation.",
+  cards: [
+    {
+      id: 'financial-understanding',
+      title: 'Financial Understanding',
+      description:
+        'Build familiarity with important finance terms, concepts and market activity.',
+    },
+    {
+      id: 'analytical-thinking',
+      title: 'Analytical Thinking',
+      description:
+        'Learn to review financial information and interpret business performance.',
+    },
+    {
+      id: 'valuation-knowledge',
+      title: 'Valuation Knowledge',
+      description:
+        'Understand the purpose and basic approaches of company valuation.',
+    },
+    {
+      id: 'market-awareness',
+      title: 'Market Awareness',
+      description:
+        'Develop a broader view of capital markets and corporate transactions.',
+    },
+  ],
+};
+
+export const IB_PAGE_LEARNERS_DATA = {
+  eyebrow: 'WHO MAY FIND THIS USEFUL',
+  title: 'Is This Learning Area Relevant to You?',
+  subtitle:
+    'The programme may be useful for people who want to develop knowledge in this subject. Check the entry criteria and recommended background before applying.',
+  cards: [
+    {
+      id: 'graduates-early-career',
+      title: 'Graduates and Early-Career Learners',
+      description:
+        'For learners who want an introduction to finance and investment banking concepts.',
+    },
+    {
+      id: 'finance-professionals',
+      title: 'Finance Professionals',
+      description:
+        'For people looking to strengthen their understanding of analysis, valuation or markets.',
+    },
+    {
+      id: 'business-owners-managers',
+      title: 'Business Owners and Managers',
+      description:
+        'For decision-makers interested in corporate finance and business value.',
+    },
+    {
+      id: 'career-changers',
+      title: 'Career Changers',
+      description:
+        'For individuals exploring finance as a possible area of professional development.',
+    },
+  ],
+};
+
+export const IB_PAGE_PRACTICE_DATA = {
+  eyebrow: 'LEARNING IN PRACTICE',
+  title: 'Connect Concepts with Workplace Situations',
+  subtitle:
+    'Explore how the subject can relate to common professional tasks and organisational challenges.',
+  steps: [
+    {
+      step: '01',
+      title: 'Review a Company',
+      description:
+        "Explore how financial statements can help explain a company's performance.",
+    },
+    {
+      step: '02',
+      title: 'Build a Forecast',
+      description:
+        'Understand how assumptions can be used to prepare a financial forecast.',
+    },
+    {
+      step: '03',
+      title: 'Compare Valuation Methods',
+      description:
+        'Review why different valuation methods may produce different estimates.',
+    },
+  ],
+};
+
+export const IB_PAGE_FAQ_DATA = {
+  eyebrow: 'PROGRAMME INFORMATION',
+  title: 'Common Questions Before You Enquire',
+  subtitle:
+    'Review these general answers and contact HazelBridge for details about the current programme, fees, format and entry conditions.',
+  items: [
+    {
+      id: 'finance-background',
+      question: 'Do I need a finance background?',
+      answer:
+        'Recommended prior knowledge depends on the programme level. Ask HazelBridge for the current entry guidance.',
+    },
+    {
+      id: 'financial-modelling-faq',
+      question: 'Will I learn financial modelling?',
+      answer:
+        'Financial modelling is included as a subject area in the programme brief. Confirm the exact tools and practical exercises in the current syllabus.',
+    },
+    {
+      id: 'job-guarantee',
+      question: 'Does the programme guarantee a job in investment banking?',
+      answer:
+        'No. Completing a course does not guarantee employment. Hiring depends on experience, skills and employer requirements.',
+    },
+    {
+      id: 'duration-fees',
+      question: 'How do I get the duration and fees?',
+      answer:
+        'Contact HazelBridge for the latest programme details and confirm all costs before enrolment.',
+    },
+  ],
+};
+
+export const IB_PAGE_CTA_DATA = {
+  eyebrow: 'READY TO LEARN MORE',
+  title: 'Get the Details You Need Before You Begin',
+  subtitle:
+    'Contact HazelBridge to ask about Investment Banking, review the programme outline and understand the next steps.',
+  primaryLabel: 'Enquire Now',
+  primaryTarget: { page: 'contact', hash: '#consultation-form', href: '/contact#consultation-form' },
+  secondaryLabel: 'Book a Consultation',
+  secondaryTarget: { page: 'contact', hash: '#consultation-form', href: '/contact#consultation-form' },
+};

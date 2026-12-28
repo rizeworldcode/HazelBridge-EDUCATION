@@ -573,3 +573,219 @@ export const AI_FAQ_ITEMS = [
       'Yes. Payments are covered by our Refund Policy, including a 48-hour cooling-off window before institutional submission begins.',
   },
 ];
+
+export const AI_TECH_HERO_DATA = {
+  eyebrow: 'INTELLIGENT WORKFLOWS',
+  title: 'Move from Individual AI Tools to Connected Workflows',
+  subtitle:
+    'Explore how AI agents and automation can help organise multi-step tasks. Learn the basic ideas behind agentic systems, large language models, tool connections and business workflows, while considering responsible use and human oversight.',
+  primaryLabel: 'Enquire About Agentic AI & Automation Mastery',
+  secondaryLabel: 'Request Programme Details',
+};
+
+export const AI_TECH_OVERVIEW_DATA = {
+  eyebrow: 'ABOUT THE PROGRAMME',
+  title: 'Build Your Understanding of Agentic AI & Automation Mastery',
+  subtitle:
+    'Explore how AI agents and automation can help organise multi-step tasks. Learn the basic ideas behind agentic systems, large language models, tool connections and business workflows, while considering responsible use and human oversight. The programme topics and learning format should be reviewed in the official course outline before enrolment.',
+  highlights: [
+    { label: 'Subject focus', value: 'Agentic AI & Automation Mastery' },
+    { label: 'Learning topics', value: 'see the module list below' },
+    { label: 'Format and duration', value: 'confirm current details with HazelBridge' },
+    { label: 'Entry requirements', value: 'depend on the selected programme' },
+  ],
+};
+
+export const AI_TECH_TOPICS_DATA = {
+  eyebrow: 'WHAT YOU WILL EXPLORE',
+  title: 'Key Topics Covered in the Programme',
+  subtitle:
+    'The following subject areas provide an overview of what learners may explore. The final module list should match the approved syllabus.',
+  cards: [
+    {
+      id: 'agentic-ai-foundations',
+      title: 'Agentic AI Foundations',
+      description:
+        'Understand what an AI agent is and how agent-based systems differ from simple prompt-and-response tools.',
+    },
+    {
+      id: 'large-language-models',
+      title: 'Large Language Models',
+      description:
+        'Explore the role of language models in understanding instructions and generating responses.',
+    },
+    {
+      id: 'ai-agent-workflows',
+      title: 'AI Agent Workflows',
+      description:
+        'Learn how agents may plan tasks, use tools and complete defined steps.',
+    },
+    {
+      id: 'no-code-low-code',
+      title: 'No-Code and Low-Code Automation',
+      description:
+        'Understand how automation platforms can connect common business applications.',
+    },
+    {
+      id: 'multi-agent-systems',
+      title: 'Multi-Agent Systems',
+      description:
+        'Explore how multiple agents may work on different parts of a larger task.',
+    },
+    {
+      id: 'business-process-automation',
+      title: 'Business Process Automation',
+      description:
+        'Identify repetitive processes that may be suitable for automation.',
+    },
+    {
+      id: 'tools-integrations',
+      title: 'Tools and Integrations',
+      description:
+        'Understand how systems connect with data sources and external applications.',
+    },
+    {
+      id: 'responsible-ai-use',
+      title: 'Responsible AI Use',
+      description:
+        'Consider privacy, reliability, human review, permissions and safe implementation.',
+    },
+  ],
+};
+
+export const AI_TECH_OUTCOMES_DATA = {
+  eyebrow: 'WHAT YOU CAN DEVELOP',
+  title: 'Knowledge You Can Build Through Study',
+  subtitle:
+    "By exploring these topics, learners can develop a clearer understanding of the subject and how it is used in professional settings. Outcomes depend on the programme content and each learner's participation.",
+  cards: [
+    {
+      id: 'workflow-thinking',
+      title: 'Workflow Thinking',
+      description:
+        'Break a larger task into clear steps and identify where automation may help.',
+    },
+    {
+      id: 'agent-awareness',
+      title: 'Agent Awareness',
+      description:
+        'Understand the basic components of agent-based systems.',
+    },
+    {
+      id: 'tool-integration-knowledge',
+      title: 'Tool Integration Knowledge',
+      description:
+        'Explore how applications and services can work together.',
+    },
+    {
+      id: 'responsible-implementation',
+      title: 'Responsible Implementation',
+      description:
+        'Recognise the need for oversight, testing and appropriate access controls.',
+    },
+  ],
+};
+
+export const AI_TECH_LEARNERS_DATA = {
+  eyebrow: 'WHO MAY FIND THIS USEFUL',
+  title: 'Is This Learning Area Relevant to You?',
+  subtitle:
+    'The programme may be useful for people who want to develop knowledge in this subject. Check the entry criteria and recommended background before applying.',
+  cards: [
+    {
+      id: 'business-owners-managers',
+      title: 'Business Owners and Managers',
+      description:
+        'For people interested in improving repeatable business processes.',
+    },
+    {
+      id: 'operations-professionals',
+      title: 'Operations Professionals',
+      description:
+        'For people who work with workflows, coordination and routine tasks.',
+    },
+    {
+      id: 'technology-learners',
+      title: 'Technology Learners',
+      description:
+        'For individuals interested in AI agents and automation tools.',
+    },
+    {
+      id: 'consultants-project-teams',
+      title: 'Consultants and Project Teams',
+      description:
+        'For professionals exploring automation use cases for organisations.',
+    },
+  ],
+};
+
+export const AI_TECH_PRACTICE_DATA = {
+  eyebrow: 'LEARNING IN PRACTICE',
+  title: 'Connect Concepts with Workplace Situations',
+  subtitle:
+    'Explore how the subject can relate to common professional tasks and organisational challenges.',
+  steps: [
+    {
+      step: '01',
+      title: 'Map a Repetitive Task',
+      description:
+        'Describe a process and identify steps that may be automated.',
+    },
+    {
+      step: '02',
+      title: 'Design a Workflow',
+      description:
+        'Plan how an AI tool and connected applications could support a defined task.',
+    },
+    {
+      step: '03',
+      title: 'Review an Agent Output',
+      description:
+        'Consider how a person should check accuracy, permissions and the final result.',
+    },
+  ],
+};
+
+export const AI_TECH_FAQ_DATA = {
+  eyebrow: 'PROGRAMME INFORMATION',
+  title: 'Common Questions Before You Enquire',
+  subtitle:
+    'Review these general answers and contact HazelBridge for details about the current programme, fees, format and entry conditions.',
+  items: [
+    {
+      id: 'what-is-agentic-ai',
+      question: 'What is Agentic AI?',
+      answer:
+        'Agentic AI refers to systems designed to work towards goals through steps such as planning, using tools and responding to results. The level of autonomy varies.',
+    },
+    {
+      id: 'programming-knowledge',
+      question: 'Do I need programming knowledge?',
+      answer:
+        'Some tools are designed for visual or low-code workflows, while advanced development may require programming. Check the course prerequisites.',
+    },
+    {
+      id: 'specific-platforms',
+      question: 'Will the programme teach specific platforms?',
+      answer:
+        'The tools covered should be confirmed in the current syllabus, as platforms and features can change.',
+    },
+    {
+      id: 'automation-human-work',
+      question: 'Can automation replace all human work?',
+      answer:
+        'No. Automation is best considered for suitable tasks with clear limits, testing and human oversight.',
+    },
+  ],
+};
+
+export const AI_TECH_CTA_DATA = {
+  eyebrow: 'READY TO LEARN MORE',
+  title: 'Get the Details You Need Before You Begin',
+  subtitle:
+    'Contact HazelBridge to ask about Agentic AI & Automation Mastery, review the programme outline and understand the next steps.',
+  primaryLabel: 'Enquire Now',
+  primaryTarget: { page: 'contact', hash: '#consultation-form', href: '/contact#consultation-form' },
+  secondaryLabel: 'Book a Consultation',
+  secondaryTarget: { page: 'contact', hash: '#consultation-form', href: '/contact#consultation-form' },
+};
