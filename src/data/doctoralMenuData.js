@@ -19,24 +19,6 @@ export const DOCTORAL_MEGA_MENU = {
           page: 'dunster-dba',
         },
         {
-          title: 'LSMT DBA',
-          description: 'London-based research-driven DBA programme.',
-          href: '/doctoral/lsmt-dba',
-          page: 'lsmt-dba',
-        },
-        {
-          title: 'EIMT DBA',
-          description: 'Swiss innovation-focused DBA for executives.',
-          href: '/doctoral/eimt-dba',
-          page: 'eimt-dba',
-        },
-        {
-          title: 'Birchwood DBA',
-          description: 'Accelerated 2-year US executive DBA.',
-          href: '/doctoral/birchwood-dba',
-          page: 'birchwood-dba',
-        },
-        {
           title: 'Florida Coastal University DBA',
           description: '100% online DBA with four specialisations.',
           href: '/doctoral/florida-coastal-dba',

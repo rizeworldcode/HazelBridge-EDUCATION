@@ -48,7 +48,7 @@ export default function AllDbaPage() {
           data={ALL_DBA_DATA.directory}
           sectionId="dba-universities"
           surface={false}
-          includePaused={true}
+          columns={2}
         />
         <DoctoralPathComparison
           data={ALL_DBA_DATA.comparison}

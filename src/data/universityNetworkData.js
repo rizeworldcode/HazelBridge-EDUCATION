@@ -29,14 +29,4 @@ export const COUNTRY_PARTNERS = [
     description:
       "Learn about available academic pathways and recognition processes. Check the relevant institution's eligibility conditions, status and award requirements.",
   },
-  {
-    id: 'be',
-    code: 'BE',
-    country: 'Belgium',
-    category: 'BUSINESS ADMINISTRATION STUDIES',
-    universities: ['Birchwood University'],
-    credentials: ['DBA'],
-    description:
-      "Explore business-related doctoral study options and review the institution's academic information, admission process and qualification details.",
-  },
 ];

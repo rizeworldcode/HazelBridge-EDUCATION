@@ -7,7 +7,6 @@ import AiBusinessLeadersPage from './pages/AiBusinessLeadersPage';
 import AllDbaPage from './pages/AllDbaPage';
 import AllPhdPage from './pages/AllPhdPage';
 import AllUpgradPage from './pages/AllUpgradPage';
-import BirchwoodDbaPage from './pages/BirchwoodDbaPage';
 import ContactPage from './pages/ContactPage';
 import CookiePolicyPage from './pages/CookiePolicyPage';
 import CorporateTrainingPage from './pages/CorporateTrainingPage';
@@ -18,7 +17,6 @@ import DunsterHonoraryPage from './pages/DunsterHonoraryPage';
 import DunsterPhdPage from './pages/DunsterPhdPage';
 import EddPage from './pages/EddPage';
 import EdgewoodDbaPage from './pages/EdgewoodDbaPage';
-import EimtDbaPage from './pages/EimtDbaPage';
 import EsgciDbaPage from './pages/EsgciDbaPage';
 import FloridaCoastalDbaPage from './pages/FloridaCoastalDbaPage';
 import GguGenAiDbaPage from './pages/GguGenAiDbaPage';
@@ -31,7 +29,6 @@ import KennedyDbaPage from './pages/KennedyDbaPage';
 import KennedyHonoraryPage from './pages/KennedyHonoraryPage';
 import KennedyPhdPage from './pages/KennedyPhdPage';
 import LsbsHonoraryPage from './pages/LsbsHonoraryPage';
-import LsmtDbaPage from './pages/LsmtDbaPage';
 import PartnerUniversitiesPage from './pages/PartnerUniversitiesPage';
 import PostDoctoratePage from './pages/PostDoctoratePage';
 import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
@@ -54,9 +51,6 @@ const PAGE_COMPONENTS = {
   'investment-banking': InvestmentBankingPage,
   'kennedy-dba': KennedyDbaPage,
   'dunster-dba': DunsterDbaPage,
-  'lsmt-dba': LsmtDbaPage,
-  'eimt-dba': EimtDbaPage,
-  'birchwood-dba': BirchwoodDbaPage,
   'florida-coastal-dba': FloridaCoastalDbaPage,
   'sabal-dba': SabalDbaPage,
   dcs: DcsPage,

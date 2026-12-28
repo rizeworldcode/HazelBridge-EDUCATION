@@ -39,11 +39,4 @@ export const UNIVERSITY_PARTNERS = [
     accent: '#92400e',
     badge: 'LSBS',
   },
-  {
-    id: 'birchwood',
-    name: 'Birchwood University',
-    location: 'Belgium',
-    accent: '#0f172a',
-    badge: 'BU',
-  },
 ];

@@ -9,10 +9,7 @@
  * (or set `PAUSED_PAGES = []`) and update `PROJECT_FLOW.md`.
  */
 export const PAUSED_PAGES = [
-  // Core Doctoral (LSMT, EIMT, Birchwood, Florida Coastal University, Sabal University)
-  'lsmt-dba',
-  'eimt-dba',
-  'birchwood-dba',
+  // Core Doctoral (Florida Coastal University, Sabal University)
   'florida-coastal-dba',
   'dcs',
   'edd',
@@ -34,9 +31,6 @@ export const PAUSED_PAGES = [
 const PAUSED_PAGE_SET = new Set(PAUSED_PAGES);
 
 const INSTITUTION_PAGES = [
-  { pattern: /\b(lsmt|london school of management)\b/i, pages: ['lsmt-dba'] },
-  { pattern: /\b(eimt|european institute of management)\b/i, pages: ['eimt-dba'] },
-  { pattern: /\bbirchwood\b/i, pages: ['birchwood-dba'] },
   {
     pattern: /\bflorida coastal\b/i,
     pages: ['florida-coastal-dba', 'dcs', 'edd'],

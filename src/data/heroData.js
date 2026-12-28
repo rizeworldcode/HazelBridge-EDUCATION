@@ -1,4 +1,4 @@
-export const HERO_RECOGNITIONS = ['LSMT', 'Dunster', 'EIMT', 'Birchwood'];
+export const HERO_RECOGNITIONS = ['Kennedy', 'Dunster', 'LSBS'];
 
 export const HERO_ENROLLMENTS = [
   { name: 'Priya S.', location: 'Singapore', program: 'PhD' },

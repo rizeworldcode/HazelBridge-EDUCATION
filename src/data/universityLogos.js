@@ -17,27 +17,6 @@ export const UNIVERSITY_LOGOS = {
     alt: 'Dunster Business School logo',
     darkBg: false,
   },
-  lsmt: {
-    id: 'lsmt',
-    name: 'London School of Management and Technology',
-    src: '/logo/LSMT-Logo.webp',
-    alt: 'London School of Management and Technology logo',
-    darkBg: false,
-  },
-  eimt: {
-    id: 'eimt',
-    name: 'European Institute of Management and Technology',
-    src: '/logo/images.jpeg',
-    alt: 'European Institute of Management and Technology logo',
-    darkBg: false,
-  },
-  birchwood: {
-    id: 'birchwood',
-    name: 'Birchwood University',
-    src: '/logo/Birchwood-University-520-x-330.jpg',
-    alt: 'Birchwood University logo',
-    darkBg: false,
-  },
   lsbs: {
     id: 'lsbs',
     name: 'London School of Business and Science',
@@ -121,25 +100,6 @@ const ALIAS_TO_KEY = {
   'dunster-phd': 'dunster',
   'hon-dunster': 'dunster',
   dbs: 'dunster',
-
-  // LSMT
-  lsmt: 'lsmt',
-  'lsmt-dba': 'lsmt',
-  'london school of management and technology': 'lsmt',
-  'london school of management & technology': 'lsmt',
-
-  // EIMT
-  eimt: 'eimt',
-  'eimt-dba': 'eimt',
-  'european institute of management and technology': 'eimt',
-  'european institute of management & technology': 'eimt',
-
-  // Birchwood University
-  birchwood: 'birchwood',
-  'birchwood university': 'birchwood',
-  'birchwood-university': 'birchwood',
-  'birchwood-dba': 'birchwood',
-  bu: 'birchwood',
 
   // LSBS
   lsbs: 'lsbs',
