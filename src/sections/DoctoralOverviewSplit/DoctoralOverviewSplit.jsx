@@ -44,7 +44,15 @@ export default function DoctoralOverviewSplit({
           )}
         </div>
 
-        {data.snapshotCard ? (
+        {data.image ? (
+          <div className="doc-overview__photo-wrap">
+            <img
+              src={data.image}
+              alt={data.imageAlt || data.title}
+              className="doc-overview__photo"
+            />
+          </div>
+        ) : data.snapshotCard ? (
           <div className="doc-overview__snapshot">
             <div className="doc-overview__snapshot-head">
               {data.snapshotCard.title}

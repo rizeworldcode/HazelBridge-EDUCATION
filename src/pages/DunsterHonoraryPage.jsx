@@ -1,5 +1,8 @@
 import Navbar from '../components/Navbar/Navbar';
-import DoctoralHero from '../sections/DoctoralHero/DoctoralHero';
+import {
+  DunsterAwardOverview,
+  DunsterHonoraryHero,
+} from '../sections/DunsterHonoraryHero/DunsterHonoraryHero';
 import AiOpportunity from '../sections/AiOpportunity/AiOpportunity';
 import DoctoralInstitution from '../sections/DoctoralInstitution/DoctoralInstitution';
 import DoctoralAdvantages from '../sections/DoctoralAdvantages/DoctoralAdvantages';
@@ -21,7 +24,8 @@ export default function DunsterHonoraryPage() {
     <>
       <Navbar />
       <main>
-        <DoctoralHero data={DUNSTER_HONORARY_DATA} />
+        <DunsterHonoraryHero data={DUNSTER_HONORARY_DATA} />
+        <DunsterAwardOverview data={DUNSTER_HONORARY_DATA.awardOverview} />
         <AiOpportunity
           eyebrow={DUNSTER_HONORARY_DATA.swissAdvantage.eyebrow}
           title={DUNSTER_HONORARY_DATA.swissAdvantage.title}
@@ -29,21 +33,28 @@ export default function DunsterHonoraryPage() {
           cards={DUNSTER_HONORARY_DATA.swissAdvantage.cards}
           surface={true}
         />
-        <DoctoralInstitution data={DUNSTER_HONORARY_DATA.institution} />
+        <DoctoralInstitution
+          data={DUNSTER_HONORARY_DATA.institution}
+          layout="split-cards"
+          surface={false}
+        />
         <DoctoralAdvantages
           data={DUNSTER_HONORARY_DATA.eligibility}
           columns={3}
           surface={true}
+          headerAlign="center"
         />
         <DoctoralStepGrid
           data={DUNSTER_HONORARY_DATA.process}
+          columns={3}
+          wide={true}
           surface={false}
         />
         <DoctoralAdvantages
           data={DUNSTER_HONORARY_DATA.awardPackage}
           columns={3}
           surface={true}
-          cardLayout="horizontal-dark-gold"
+          iconTheme="dark-gold"
         />
         <DoctoralSpecialisations
           data={DUNSTER_HONORARY_DATA.recognitionFields}
@@ -57,22 +68,26 @@ export default function DunsterHonoraryPage() {
         />
         <DoctoralCredentials
           data={DUNSTER_HONORARY_DATA.credentials}
+          layout="split"
           surface={false}
         />
         <Faq
-          eyebrow="Common Questions"
-          title="Frequently Asked Questions"
-          subtitle="Everything you need to know about the Dunster Business School honorary doctorate pathway."
+          eyebrow={DUNSTER_HONORARY_DATA.faqsMeta.eyebrow}
+          title={DUNSTER_HONORARY_DATA.faqsMeta.title}
+          subtitle={DUNSTER_HONORARY_DATA.faqsMeta.subtitle}
           items={DUNSTER_HONORARY_DATA.faqs}
           surface={true}
         />
         <AiAdviserCta
-          eyebrow="Dunster Business School · Switzerland"
-          title="Begin Your Swiss Recognition Journey"
-          subtitle="Submit your credentials for a confidential eligibility assessment. No obligation. No commitment."
-          primaryLabel="Apply For Assessment"
-          secondaryLabel="Book Consultation"
-          secondaryTarget={{ page: 'contact', hash: '#consultation-form' }}
+          eyebrow={DUNSTER_HONORARY_DATA.closingCta.eyebrow}
+          title={DUNSTER_HONORARY_DATA.closingCta.title}
+          subtitle={DUNSTER_HONORARY_DATA.closingCta.subtitle}
+          bgImage={DUNSTER_HONORARY_DATA.closingCta.bgImage}
+          showActions={true}
+          primaryLabel={DUNSTER_HONORARY_DATA.closingCta.primaryLabel}
+          primaryTarget={DUNSTER_HONORARY_DATA.closingCta.primaryTarget}
+          secondaryLabel={DUNSTER_HONORARY_DATA.closingCta.secondaryLabel}
+          secondaryTarget={DUNSTER_HONORARY_DATA.closingCta.secondaryTarget}
           theme="gold"
         />
       </main>

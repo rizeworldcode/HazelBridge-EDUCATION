@@ -85,6 +85,18 @@
   border: 1px solid rgba(6, 33, 71, 0.12);
 }
 
+.doc-know__checks--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.doc-know__checks-heading {
+  max-width: 980px;
+  margin: 0 auto 0.85rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
 .doc-know--white .doc-know__checks {
   background-color: #fff4de;
   background-image: linear-gradient(to right, rgba(6, 33, 71, 0.06) 1px, transparent 1px);

@@ -1,25 +1,28 @@
 export const ALL_PHD_DATA = {
   hero: {
-    eyebrow: 'Research Doctorate',
-    title: 'Doctor of Philosophy',
+    eyebrow: 'DOCTORAL RESEARCH PROGRAMME',
+    title: 'Doctor of Philosophy (PhD) Programme',
     subtitle:
-      'Advance knowledge, contribute original research, and earn the highest academic qualification recognized worldwide. Designed for researchers, educators, and future academics.',
-    primaryLabel: 'Book Consultation',
-    secondaryLabel: 'View All Pathways',
+      'Take your academic interests further through independent research and original ideas. A PhD gives you the opportunity to study a subject in depth, develop new knowledge, and contribute to your field. HazelBridge helps aspiring researchers explore doctoral study options that match their academic interests and future plans.',
+    primaryLabel: 'Book a Consultation',
+    secondaryLabel: 'Explore PhD Universities',
+    badge: 'International Study Options',
   },
   directory: {
-    introEyebrow: 'Global partnerships',
-    introTitle: 'Available PhD Universities',
+    introEyebrow: 'OUR UNIVERSITY OPTIONS',
+    introTitle: 'Explore Universities Offering PhD Programmes',
     introSubtitle:
-      'Study with internationally accredited universities recognized across 150+ countries. Research excellence and scholarly support.',
-    title: 'Choose Your University',
+      'Finding a suitable university is an important part of your doctoral journey. HazelBridge helps you review international study options, compare programme structures, and understand the details of each institution before making a decision.',
+    introNote:
+      'Programme length, study arrangements, fees, and academic requirements may vary between universities. Please check the official university information before applying.',
+    title: 'Compare Available PhD Study Options',
     subtitle:
-      'Premium doctoral programmes from globally recognized institutions. Each pathway offers distinct academic excellence and international positioning.',
+      'Explore doctoral pathways from different institutions and learn about their research approach, study format, and programme details.',
     cards: [
       {
         id: 'kennedy-phd',
         name: 'Kennedy University',
-        country: 'USA',
+        country: 'United States',
         brandShort: 'KENNEDY',
         brandSub: 'Kennedy University · USA / France',
         brandColor: '#166534',
@@ -27,19 +30,20 @@ export const ALL_PHD_DATA = {
         brandTint: 'rgba(22, 101, 52, 0.06)',
         crestType: 'ribbon',
         description:
-          'Kennedy University offers a rigorous Doctor of Philosophy programme for researchers seeking original scholarly contribution. Our PhD is designed for individuals with deep expertise who wish to advance knowledge in their field through systematic research.',
+          'Kennedy University provides a doctoral study pathway for individuals interested in developing original research. The programme focuses on detailed subject knowledge, academic investigation, and meaningful contributions to a chosen field.',
         specs: [
-          { label: 'DURATION', value: '36-72 months' },
+          { label: 'DURATION', value: '36–72 Months' },
           { label: 'LEARNING FORMAT', value: 'Online, Part-Time' },
-          { label: 'RECOGNITION', value: '3+ Bodies' },
+          { label: 'RECOGNITION', value: 'Review Official Credentials' },
         ],
-        tags: ['Global Network', 'Research Focused'],
+        tags: ['International Study', 'Research-Based Learning'],
+        ctaLabel: 'View Programme',
         targetPage: 'kennedy-phd',
       },
       {
         id: 'dunster-phd',
         name: 'Dunster Business School',
-        country: 'UK',
+        country: 'United Kingdom',
         brandShort: 'DUNSTER',
         brandSub: 'Dunster Business School',
         brandColor: '#b91c1c',
@@ -47,682 +51,987 @@ export const ALL_PHD_DATA = {
         brandTint: 'rgba(185, 28, 28, 0.06)',
         crestType: 'shield',
         description:
-          "Dunster's PhD programme is designed for research scholars committed to original contribution and academic excellence. Our research environment fosters innovation with supervision from leading academics in your field.",
+          'Dunster Business School offers a research-focused doctoral pathway for candidates who want to explore important questions within their subject. Its programme centres on academic development, original investigation, and guidance throughout the research process.',
         specs: [
-          { label: 'DURATION', value: '36-60 months' },
+          { label: 'DURATION', value: '36–60 Months' },
           { label: 'LEARNING FORMAT', value: 'Full-Time, Part-Time' },
-          { label: 'RECOGNITION', value: '2+ Bodies' },
+          { label: 'RECOGNITION', value: 'Review Official Credentials' },
         ],
-        tags: ['Global Network', 'Research Focused'],
+        tags: ['Academic Development', 'Original Research'],
+        ctaLabel: 'View Programme',
         targetPage: 'dunster-phd',
       },
     ],
   },
   knowledgePillar: {
-    eyebrow: 'Academic excellence',
-    title: 'The Qualification That Creates Knowledge',
+    eyebrow: 'THE PURPOSE OF DOCTORAL RESEARCH',
+    title: 'How a PhD Takes Your Knowledge Further',
     subtitle:
-      'Unlike taught qualifications, a PhD requires you to develop new knowledge, theories, or frameworks that contribute to your field.',
+      'A PhD is different from a traditional taught degree. It asks you to investigate a subject, examine existing ideas, and develop findings that add something new to your area of study. This process helps build advanced research ability and a deeper understanding of your chosen field.',
     tiers: [
       {
         id: 'masters',
         title: "Master's Degree",
-        description: 'Advanced Knowledge & Professional Skills',
+        description: 'Advanced Subject Knowledge and Professional Skills',
       },
       {
-        id: 'phd-research',
-        title: 'PhD Research',
-        description: 'Creation of New Knowledge & Academic Contribution',
+        id: 'doctoral-research',
+        title: 'Doctoral Research',
+        description: 'Independent Investigation and New Findings',
         highlighted: true,
       },
       {
-        id: 'global-recognition',
-        title: 'Global Recognition',
-        description: 'International Research Community & Scholarly Impact',
+        id: 'academic-contribution',
+        title: 'Academic Contribution',
+        description: 'Sharing Knowledge and Supporting Future Research',
       },
     ],
+    highlightsHeading: 'Areas Where Doctoral Study Can Help You Grow',
     highlights: [
-      'Academic Credibility & Authority',
-      'Research Leadership Opportunities',
-      'Teaching Eligibility at Universities',
-      'Publishing in Peer-Reviewed Journals',
-      'Intellectual & Scholarly Authority',
-      'International Academic Recognition',
+      'Academic and Research Development',
+      'University Teaching Opportunities',
+      'Scholarly Writing and Publications',
+      'Research Project Leadership',
+      'Subject Knowledge and Expertise',
+      'International Academic Engagement',
     ],
   },
   whoPursues: {
-    eyebrow: 'Academic profiles',
-    title: 'Who Pursues a PhD?',
+    eyebrow: 'WHO CAN APPLY FOR DOCTORAL STUDY?',
+    title: 'Is a PhD the Right Path for Your Goals?',
     subtitle:
-      'Researchers from diverse backgrounds united by passion for knowledge creation and scholarly contribution.',
+      'Doctoral study attracts people from many professional and academic backgrounds. It can suit individuals who enjoy asking questions, exploring ideas, and building knowledge through detailed research. HazelBridge can help you understand the available pathways based on your experience and interests.',
     cards: [
       {
-        id: 'university-faculty',
-        title: 'University Faculty',
-        description: 'Strengthen credentials and advance academic careers',
+        id: 'university-teachers',
+        title: 'University Teachers',
+        description:
+          'Develop your academic profile and explore advanced research within your teaching subject.',
       },
       {
-        id: 'researchers',
-        title: 'Researchers',
-        description: 'Build expertise in specialized research areas',
+        id: 'research-professionals',
+        title: 'Research Professionals',
+        description:
+          'Build deeper knowledge and investigate new questions in your specialist area.',
       },
       {
-        id: 'corporate-pros',
-        title: 'Corporate Professionals',
-        description: 'Apply industry expertise to original research',
+        id: 'industry-specialists',
+        title: 'Industry Specialists',
+        description:
+          'Bring practical experience into academic work and study challenges from your industry.',
       },
       {
-        id: 'policy-experts',
-        title: 'Policy Experts',
-        description: 'Ground policy work in rigorous research evidence',
+        id: 'policy-professionals',
+        title: 'Policy Professionals',
+        description:
+          'Use research and evidence to better understand public issues and policy decisions.',
       },
       {
-        id: 'healthcare-pros',
-        title: 'Healthcare Professionals',
-        description: 'Advance medical or health systems research',
+        id: 'healthcare-specialists',
+        title: 'Healthcare Specialists',
+        description:
+          'Explore research connected to healthcare services, medical systems, and patient needs.',
       },
       {
-        id: 'business-leaders',
-        title: 'Business Leaders',
-        description: 'Contribute research to management scholarship',
+        id: 'business-professionals',
+        title: 'Business Professionals',
+        description:
+          'Study business practices and contribute new ideas to management and organisational research.',
       },
       {
-        id: 'gov-officers',
-        title: 'Government Officers',
-        description: 'Elevate policy expertise with doctoral research',
+        id: 'government-employees',
+        title: 'Government Employees',
+        description:
+          'Develop specialist knowledge in administration, public services, and policy research.',
       },
       {
-        id: 'independent-scholars',
-        title: 'Independent Scholars',
-        description: 'Pursue intellectual passion and discovery',
+        id: 'independent-researchers',
+        title: 'Independent Researchers',
+        description:
+          'Follow your interest in learning and explore a subject through structured academic investigation.',
       },
     ],
   },
   achievements: {
-    eyebrow: 'Career outcomes',
-    title: 'What You Can Achieve',
+    eyebrow: 'CAREER DIRECTIONS',
+    title: 'Where Can Your PhD Take You?',
     subtitle:
-      'A PhD opens pathways to academic leadership, research influence, and intellectual contribution.',
+      'Completing a PhD can support different academic, research, policy, and professional directions. Your next step will depend on your subject, experience, research record, and the requirements of the role you wish to pursue.',
     cards: [
       {
         id: 'university-professor',
         title: 'University Professor',
         description:
-          'Lead research teams, supervise doctoral students, publish groundbreaking research, and shape academic disciplines.',
+          'Teach advanced subjects, guide student research, and contribute to academic work within a university.',
       },
       {
         id: 'research-director',
         title: 'Research Director',
         description:
-          'Direct research initiatives at universities, think tanks, or corporate research labs.',
+          'Manage research projects and guide teams working in universities, specialist centres, or organisations.',
       },
       {
-        id: 'published-scholar',
-        title: 'Published Scholar',
+        id: 'academic-author',
+        title: 'Academic Author',
         description:
-          'Publish in peer-reviewed journals, academic conferences, and contribute to global knowledge.',
+          'Prepare research papers, write scholarly material, and share your findings with academic readers.',
       },
       {
-        id: 'think-tank-fellow',
-        title: 'Think Tank Fellow',
+        id: 'policy-researcher',
+        title: 'Policy Researcher',
         description:
-          'Conduct policy research for leading institutions influencing global decision-making.',
+          'Study public issues and prepare evidence-based findings for policy teams and research organisations.',
       },
       {
-        id: 'policy-advisor',
-        title: 'Policy Expert & Advisor',
+        id: 'higher-education-leader',
+        title: 'Higher Education Leader',
         description:
-          'Shape government policy through research expertise and evidence-based recommendations.',
+          'Explore senior academic responsibilities in teaching, research management, and institutional development.',
       },
       {
-        id: 'academic-leadership',
-        title: 'Academic Leadership',
+        id: 'research-grant-specialist',
+        title: 'Research Grant Specialist',
         description:
-          'Progress to Dean, Provost, or University President positions with doctoral credentials.',
+          'Contribute to research projects, funding proposals, and academic partnerships.',
       },
       {
-        id: 'inst-recognition',
-        title: 'Institutional Recognition',
+        id: 'conference-speaker',
+        title: 'Conference Speaker',
         description:
-          'Access international postdoctoral fellowships, research grants, and academic networks.',
+          'Present your work at academic events and take part in discussions within your research community.',
       },
       {
-        id: 'thought-leadership',
-        title: 'Thought Leadership',
+        id: 'research-consultant',
+        title: 'Research Consultant',
         description:
-          'Speak at global conferences, publish books, and influence your field of research.',
+          'Apply specialist knowledge to help organisations understand complex questions and make informed decisions.',
       },
       {
-        id: 'consulting-advisory',
-        title: 'Consulting & Advisory',
+        id: 'corporate-research-lead',
+        title: 'Corporate Research Lead',
         description:
-          'Leverage research expertise for high-value consulting to governments and organizations.',
+          'Support research and innovation projects within companies, technology teams, and specialist departments.',
       },
       {
-        id: 'corporate-research',
-        title: 'Corporate Research',
+        id: 'independent-academic',
+        title: 'Independent Academic',
         description:
-          'Lead innovation and research divisions in technology and global organizations.',
+          'Continue exploring your subject through independent projects, publications, and scholarly collaboration.',
       },
     ],
   },
   disciplines: {
-    eyebrow: 'Research areas',
-    title: 'Research Disciplines & Specialisations',
+    eyebrow: 'FIND YOUR RESEARCH SUBJECT',
+    title: 'Explore Subjects for Your Doctoral Research',
     subtitle:
-      'Choose a research area aligned with your intellectual interests and professional goals.',
-    themesLabel: 'Research Themes',
-    industriesLabel: 'Outcomes',
+      'Choosing a research subject is one of the most important parts of a PhD. Your topic should reflect your interests, academic background, and the questions you want to explore. HazelBridge can help you understand different study options as you consider your research direction.',
+    themesLabel: 'Possible Research Topics',
+    industriesLabel: 'Related Career Directions',
     cards: [
       {
         id: 'business-mgmt',
-        title: 'Business & Management',
-        description: 'Strategic research in organizational behavior and management',
-        themes: ['Organizational strategy', 'Leadership dynamics', 'Corporate governance'],
-        industries: ['Professor of Management', 'Research Director'],
+        title: 'Business and Management',
+        description:
+          'Study how organisations make decisions, develop strategies, and respond to changing business conditions.',
+        themes: [
+          'Business strategy and planning',
+          'Leadership and workplace behaviour',
+          'Corporate governance',
+        ],
+        industries: ['Management Academic', 'Research Manager'],
       },
       {
         id: 'education-learning',
-        title: 'Education & Learning',
-        description: 'Original research in educational theory and pedagogy',
-        themes: ['Learning sciences', 'Digital pedagogy', 'Educational equity'],
-        industries: ['Professor of Education', 'Curriculum Researcher'],
+        title: 'Education and Learning',
+        description:
+          'Explore teaching methods, learning environments, and the factors that influence education systems.',
+        themes: [
+          'Learning methods and student development',
+          'Online and digital education',
+          'Equal access to education',
+        ],
+        industries: ['Education Lecturer', 'Curriculum Researcher'],
       },
       {
         id: 'info-tech',
         title: 'Information Technology',
-        description: 'Advanced research in technology systems and innovation',
-        themes: ['Distributed systems', 'Cybersecurity frameworks', 'Technology adoption'],
-        industries: ['CTO', 'Research Scientist'],
+        description:
+          'Investigate technology systems, digital infrastructure, and new approaches to solving technical problems.',
+        themes: [
+          'Distributed computing',
+          'Cybersecurity and data protection',
+          'Technology adoption',
+        ],
+        industries: ['Technology Researcher', 'IT Research Lead'],
       },
       {
         id: 'ai-ml',
-        title: 'Artificial Intelligence & Machine Learning',
-        description: 'Research in AI algorithms, ethics, and applications',
-        themes: ['Responsible AI', 'Algorithmic fairness', 'AI governance'],
-        industries: ['AI Research Lead', 'Chief AI Officer'],
+        title: 'Artificial Intelligence and Machine Learning',
+        description:
+          'Study how intelligent systems are developed, applied, and managed across different fields.',
+        themes: [
+          'Responsible AI development',
+          'Fairness in automated systems',
+          'AI policy and governance',
+        ],
+        industries: ['AI Researcher', 'Machine Learning Specialist'],
       },
       {
         id: 'data-science',
-        title: 'Data Science & Analytics',
-        description: 'Advanced research in data analysis and visualization',
-        themes: ['Data ethics', 'Predictive analytics', 'Data governance'],
-        industries: ['Chief Data Officer', 'Research Scientist'],
+        title: 'Data Science and Analytics',
+        description:
+          'Explore ways to collect, understand, and use data to answer complex questions.',
+        themes: [
+          'Ethical use of data',
+          'Predictive analysis',
+          'Data management systems',
+        ],
+        industries: ['Data Researcher', 'Analytics Specialist'],
       },
       {
-        id: 'leadership-studies',
-        title: 'Leadership Studies',
-        description: 'Research in leadership theory and organizational effectiveness',
-        themes: ['Servant leadership', 'Cross-cultural leadership', 'Distributed leadership'],
-        industries: ['Leadership Professor', 'Executive Coach Trainer'],
+        id: 'leadership-organisational',
+        title: 'Leadership and Organisational Studies',
+        description:
+          'Examine how leadership approaches influence teams, workplace culture, and organisational results.',
+        themes: [
+          'People-centred leadership',
+          'Leadership across cultures',
+          'Remote team management',
+        ],
+        industries: ['Leadership Researcher', 'Organisational Consultant'],
       },
       {
         id: 'public-admin',
-        title: 'Public Administration & Policy',
-        description: 'Original research in governance and public policy',
-        themes: ['Policy analysis', 'Government reform', 'Public sector management'],
-        industries: ['Policy Advisor', 'Government Research Director'],
+        title: 'Public Administration and Policy',
+        description:
+          'Research how public institutions work, how policies are developed, and how public services can improve.',
+        themes: [
+          'Public policy evaluation',
+          'Government administration',
+          'Public sector development',
+        ],
+        industries: ['Policy Researcher', 'Public Administration Specialist'],
       },
       {
         id: 'healthcare-mgmt',
         title: 'Healthcare Management',
-        description: 'Research in health systems, policy and organizational management',
-        themes: ['Healthcare innovation', 'Patient outcomes', 'Health policy'],
-        industries: ['Healthcare Administrator', 'Health Policy Researcher'],
+        description:
+          'Study healthcare organisations, service delivery, and the management of health systems.',
+        themes: [
+          'Healthcare service improvement',
+          'Patient care outcomes',
+          'Health policy development',
+        ],
+        industries: ['Healthcare Researcher', 'Health Services Manager'],
       },
       {
         id: 'psychology-behavioral',
-        title: 'Psychology & Behavioral Science',
-        description: 'Rigorous research in human behavior and mental processes',
-        themes: ['Cognitive psychology', 'Social behavior', 'Organizational psychology'],
-        industries: ['Psychology Professor', 'Clinical Research Director'],
+        title: 'Psychology and Behavioural Studies',
+        description:
+          'Understand human thinking, behaviour, and the influences that shape individual and group experiences.',
+        themes: [
+          'Cognitive processes',
+          'Social behaviour',
+          'Psychology in organisations',
+        ],
+        industries: ['Psychology Researcher', 'Behavioural Specialist'],
       },
       {
         id: 'finance-economics',
-        title: 'Finance & Economics',
-        description: 'Advanced research in financial systems and economic theory',
-        themes: ['Behavioral finance', 'Economic policy', 'Financial innovation'],
-        industries: ['Finance Professor', 'Central Bank Researcher'],
+        title: 'Finance and Economics',
+        description:
+          'Explore financial decisions, economic systems, and the factors that influence markets and organisations.',
+        themes: [
+          'Behavioural finance',
+          'Economic policy',
+          'Financial innovation',
+        ],
+        industries: ['Economic Researcher', 'Finance Academic'],
       },
       {
         id: 'marketing-consumer',
-        title: 'Marketing & Consumer Behavior',
-        description: 'Research in consumer psychology and market dynamics',
-        themes: ['Digital marketing', 'Consumer behavior', 'Brand strategy'],
-        industries: ['Marketing Professor', 'Market Research Director'],
+        title: 'Marketing and Consumer Studies',
+        description:
+          'Investigate customer choices, market trends, and the ways brands connect with their audiences.',
+        themes: [
+          'Online marketing behaviour',
+          'Consumer decision-making',
+          'Brand positioning',
+        ],
+        industries: ['Marketing Researcher', 'Consumer Insights Specialist'],
       },
       {
         id: 'hr-talent',
-        title: 'Human Resources & Talent',
-        description: 'Research in organizational development and talent management',
-        themes: ['Talent acquisition', 'Organizational culture', 'Remote work dynamics'],
-        industries: ['HR Professor', 'Organizational Development Director'],
+        title: 'Human Resources and Talent Development',
+        description:
+          'Study how organisations attract people, support employee growth, and build effective workplaces.',
+        themes: [
+          'Recruitment and talent planning',
+          'Workplace culture',
+          'Flexible working practices',
+        ],
+        industries: ['HR Researcher', 'Organisational Development Specialist'],
       },
       {
         id: 'intl-business-global',
-        title: 'International Business & Global Studies',
-        description: 'Research in cross-border business and global economics',
-        themes: ['Global supply chains', 'International trade', 'Cross-cultural management'],
-        industries: ['International Business Professor', 'UN Economist'],
+        title: 'International Business and Global Studies',
+        description:
+          'Explore how organisations work across borders and respond to international business conditions.',
+        themes: [
+          'International supply networks',
+          'Cross-border trade',
+          'Managing multicultural teams',
+        ],
+        industries: ['International Business Researcher', 'Global Policy Specialist'],
       },
       {
         id: 'sustainability-env',
-        title: 'Sustainability & Environmental Studies',
-        description: 'Research in sustainable development and environmental management',
-        themes: ['Circular economy', 'Climate adaptation', 'ESG frameworks'],
-        industries: ['Sustainability Professor', 'Environmental Policy Director'],
+        title: 'Sustainability and Environmental Studies',
+        description:
+          'Investigate responsible development, environmental challenges, and the impact of business activities.',
+        themes: [
+          'Circular business models',
+          'Climate change adaptation',
+          'Environmental reporting',
+        ],
+        industries: ['Sustainability Researcher', 'Environmental Policy Specialist'],
       },
       {
         id: 'digital-transformation-phd',
-        title: 'Digital Transformation & Innovation',
-        description: 'Research in technology adoption and organizational change',
-        themes: ['Digital business models', 'Innovation ecosystems', 'Technology governance'],
-        industries: ['Digital Innovation Professor', 'CTO'],
-      },
-    ],
-  },
-  researchProcess: {
-    eyebrow: 'Academic journey',
-    title: 'The PhD Research Process',
-    subtitle: 'A structured pathway from research interest to doctoral graduation.',
-    steps: [
-      { num: '1', title: 'Research Interest Identification', description: 'Explore your scholarly passion' },
-      { num: '2', title: 'Supervisor Matching', description: 'Find the right research mentor' },
-      { num: '3', title: 'Research Proposal', description: 'Develop your research question' },
-      { num: '4', title: 'Literature Review', description: 'Survey existing scholarship' },
-      { num: '5', title: 'Research Methodology', description: 'Design your study approach' },
-      { num: '6', title: 'Data Collection', description: 'Conduct primary research' },
-      { num: '7', title: 'Analysis & Findings', description: 'Interpret your results' },
-      { num: '8', title: 'Dissertation Writing', description: 'Compose your thesis' },
-      { num: '9', title: 'Viva Defence', description: 'Defend before examiners' },
-      { num: '10', title: 'Doctoral Award', description: 'Graduation & recognition' },
-    ],
-  },
-  researchImpact: {
-    eyebrow: 'Scholarly contribution',
-    title: 'Research Impact & Publication Opportunities',
-    subtitle:
-      'Your PhD research contributes to global knowledge through publications and scholarly impact.',
-    cards: [
-      {
-        id: 'peer-reviewed',
-        icon: 'book',
-        title: 'Peer-Reviewed Journals',
-        description: 'Publish in top-tier academic journals',
-      },
-      {
-        id: 'academic-conferences',
-        icon: 'users',
-        title: 'Academic Conferences',
-        description: 'Present at international research conferences',
-      },
-      {
-        id: 'industry-whitepapers',
-        icon: 'bolt',
-        title: 'Industry Whitepapers',
-        description: 'Translate research into practice',
-      },
-      {
-        id: 'policy-contributions',
-        icon: 'target',
-        title: 'Policy Contributions',
-        description: 'Influence policy through evidence',
-      },
-      {
-        id: 'institutional-impact',
-        icon: 'chart',
-        title: 'Institutional Impact',
-        description: 'Shape your university and field',
-      },
-      {
-        id: 'global-communities',
-        icon: 'globe',
-        title: 'Global Research Communities',
-        description: 'Join international scholarly networks',
+        title: 'Digital Transformation and Innovation',
+        description:
+          'Study how new technologies change organisations, services, and the way businesses operate.',
+        themes: [
+          'Digital business strategies',
+          'Innovation and technology adoption',
+          'Technology management',
+        ],
+        industries: ['Digital Researcher', 'Innovation Specialist'],
       },
     ],
   },
   accreditations: {
-    title: 'Global Academic Recognition',
+    eyebrow: 'CHECKING ACADEMIC CREDENTIALS',
+    title: 'Learn About University Accreditation and Quality',
     subtitle:
-      'Our programmes are accredited by leading international bodies, ensuring quality, rigor, and global recognition.',
-    recognizedTitle: 'Recognized By',
+      'When selecting a PhD programme, it is important to understand the university’s academic standing and official credentials. Different quality organisations review institutions using different standards. HazelBridge encourages applicants to check the relevant details directly with each university and accreditation body.',
+    recognizedTitle: 'Examples of International Quality Organisations',
     recognizedBy: [
       { id: 'phd-aacsb', code: 'AACSB', label: 'AACSB' },
       { id: 'phd-equis', code: 'EQUIS', label: 'EQUIS' },
     ],
-    meaningTitle: 'What These Mean',
+    meaningTitle: 'Examples of International Quality Organisations',
     meanings: [
       {
         id: 'phd-meaning-aacsb',
         monogram: 'A',
-        name: 'Association to Advance Collegiate Schools of Business',
-        scope: 'Global Recognition',
+        name: 'AACSB',
+        scope: 'Association to Advance Collegiate Schools of Business',
         description:
-          'Premier business school accreditation body. Less than 5% of global business schools hold AACSB accreditation. Sets standards for business education excellence.',
+          'AACSB is known for its work in business education quality and the development of academic standards for business schools.',
         href: 'https://www.aacsb.edu/',
+        buttonLabel: 'Visit Official Website',
       },
       {
         id: 'phd-meaning-equis',
         monogram: 'E',
-        name: 'European Quality Improvement System',
-        scope: 'Global Recognition',
+        name: 'EQUIS',
+        scope: 'EFMD Quality Improvement System',
         description:
-          'European business school accreditation. Only 1% of European business schools hold EQUIS accreditation. Emphasis on internationalization and innovation.',
+          'EQUIS assesses business schools through areas such as academic quality, international engagement, and links with professional practice.',
         href: 'https://www.efmd.org/equis',
+        buttonLabel: 'Visit Official Website',
       },
     ],
-    whyTitle: 'Why This Matters',
+    whyTitle: 'What to Review Before Applying',
     whyStats: [
-      { value: '98%', label: 'Global recognition across universities' },
-      { value: 'Top 5%', label: 'Only elite institutions hold these accreditations' },
-      { value: '30+', label: 'Countries recognize these credentials' },
+      {
+        value: '01',
+        label: 'University Status',
+        description:
+          "Check the institution's legal standing and authority to award the qualification.",
+      },
+      {
+        value: '02',
+        label: 'Quality Assessment',
+        description:
+          'Review the organisation responsible for any accreditation or quality review.',
+      },
+      {
+        value: '03',
+        label: 'Recognition in Your Country',
+        description:
+          'Confirm whether the qualification meets the rules where you plan to use it.',
+      },
     ],
-  },
-  sampleCertificate: {
-    preview: {
-      heading: 'Your Certificate',
-      cardLabel: 'Sample Certificate',
-      bannerText: 'Certificate Preview',
-      caption: 'This is what your Doctor of Philosophy certificate will look like',
-    },
   },
   certificateShowcase: {
-    eyebrow: 'Credentials',
-    title: 'PhD Certificate Showcase',
+    eyebrow: 'YOUR DOCTORAL QUALIFICATION',
+    title: 'Understand the Documents Awarded After a PhD',
     subtitle:
-      'Official PhD certificates issued by our partner universities upon successful completion of your doctoral research.',
-    certificates: [
+      "After completing the required research and assessments, graduates receive academic documents according to their university's regulations. The exact documents and certificate design may differ between institutions.",
+    certificate: {
+      university: 'Sample Doctoral Degree Certificate',
+      degree: 'Doctor of Philosophy',
+      certificateImage: '/certificates/all-phd-cert-2.webp',
+      certificateAlt: 'Sample Doctoral Degree Certificate',
+      caption: 'An illustrative example of a Doctor of Philosophy certificate.',
+    },
+    itemsTitle: 'Common Academic Documents',
+    items: [
       {
-        university: 'Kennedy University',
-        degree: 'Post Doctor of Divinity in Philosophy',
-        certificateImage: '/certificates/all-phd-cert-1.png',
-        certificateAlt: 'Kennedy University Post Doctor of Divinity in Philosophy sample certificate',
-        caption: 'Kennedy University — Post Doctor of Divinity in Philosophy (Education)',
+        title: 'PhD Degree Certificate',
+        description:
+          'The university-issued document confirming that the doctoral qualification has been awarded.',
       },
       {
-        university: 'Kennedy University',
-        degree: 'Doctor of Philosophy',
-        certificateImage: '/certificates/all-phd-cert-2.webp',
-        certificateAlt: 'Kennedy University Doctor of Philosophy sample certificate',
-        caption: 'Kennedy University — Doctor of Philosophy (Strategic Business Administration)',
+        title: 'Academic Transcript',
+        description:
+          'A record of the academic work and results recorded by the institution.',
+      },
+      {
+        title: 'Research or Thesis Record',
+        description:
+          'Details relating to the submitted doctoral research, where provided by the university.',
+      },
+      {
+        title: 'Graduation Confirmation',
+        description:
+          'Official confirmation of the completion and award process, where issued.',
+      },
+    ],
+  },
+  researchProcess: {
+    eyebrow: 'YOUR RESEARCH JOURNEY',
+    title: 'The Main Stages of Completing a PhD',
+    subtitle:
+      'A PhD involves several connected stages, from choosing a subject to presenting your final research. The process may vary by university and discipline, but each stage helps you develop and complete your academic work.',
+    steps: [
+      {
+        num: '01',
+        tone: 'gold',
+        title: 'Choose a Research Interest',
+        description:
+          'Identify a subject or question you would like to explore in depth.',
+      },
+      {
+        num: '02',
+        tone: 'blue',
+        title: 'Find a Suitable Supervisor',
+        description:
+          'Explore academic guidance that matches your subject and research interests.',
+      },
+      {
+        num: '03',
+        tone: 'cyan',
+        title: 'Prepare Your Proposal',
+        description:
+          'Set out your research question, purpose, and proposed direction.',
+      },
+      {
+        num: '04',
+        tone: 'gold',
+        title: 'Review Existing Studies',
+        description:
+          'Read relevant academic work to understand what is already known about your topic.',
+      },
+      {
+        num: '05',
+        tone: 'blue',
+        title: 'Select Your Method',
+        description:
+          'Decide how you will collect and examine information for your research.',
+      },
+      {
+        num: '06',
+        tone: 'cyan',
+        title: 'Gather Research Material',
+        description:
+          'Collect suitable data, evidence, or other information for your study.',
+      },
+      {
+        num: '07',
+        tone: 'gold',
+        title: 'Examine Your Findings',
+        description:
+          'Review the results and identify what they show about your research question.',
+      },
+      {
+        num: '08',
+        tone: 'blue',
+        title: 'Write Your Dissertation',
+        description:
+          'Present your research process, findings, and conclusions in a structured document.',
+      },
+      {
+        num: '09',
+        tone: 'cyan',
+        title: 'Attend the Final Defence',
+        description:
+          'Explain your work and respond to questions from the appointed examiners, where required.',
+      },
+      {
+        num: '10',
+        tone: 'gold',
+        title: 'Complete Your Doctoral Award',
+        description:
+          "Meet the university's final requirements and complete the degree award process.",
+      },
+    ],
+  },
+  researchImpact: {
+    eyebrow: 'SHARING YOUR RESEARCH',
+    title: 'Take Your Research Beyond the Dissertation',
+    subtitle:
+      'Doctoral research can offer insights that are useful to other researchers, organisations, and communities. Depending on your findings and university guidelines, you may have opportunities to share your work through academic and professional channels.',
+    cards: [
+      {
+        id: 'academic-journals',
+        icon: 'book',
+        title: 'Academic Journals',
+        description:
+          'Prepare research papers for consideration by relevant scholarly publications.',
+      },
+      {
+        id: 'research-conferences',
+        icon: 'users',
+        title: 'Research Conferences',
+        description:
+          'Present your findings and exchange ideas with people working in your subject area.',
+      },
+      {
+        id: 'industry-reports',
+        icon: 'bolt',
+        title: 'Industry Reports',
+        description:
+          'Explain how research findings may help address practical challenges in different industries.',
+      },
+      {
+        id: 'policy-research',
+        icon: 'target',
+        title: 'Policy Research',
+        description:
+          'Share evidence and analysis that may support discussions around public policy.',
+      },
+      {
+        id: 'university-projects',
+        icon: 'chart',
+        title: 'University Projects',
+        description:
+          'Contribute to academic discussions and research activities within your institution.',
+      },
+      {
+        id: 'research-networks',
+        icon: 'globe',
+        title: 'Research Networks',
+        description:
+          'Connect with scholars and research groups working on related academic questions.',
+      },
+    ],
+  },
+  institutionalQuality: {
+    eyebrow: 'INSTITUTIONAL QUALITY',
+    title: 'Review the Quality Credentials of Your University',
+    subtitle:
+      "University recognition and accreditation are important details to review before enrolling. HazelBridge encourages prospective students to check the official status of their chosen institution, the organisation behind each quality credential, and the qualification's acceptance in their intended country.",
+    recognizedTitle: 'Organisations to Know',
+    recognizedBy: [
+      { id: 'qual-aacsb', code: 'AACSB', label: 'AACSB' },
+      { id: 'qual-equis', code: 'EQUIS', label: 'EQUIS' },
+    ],
+    meaningTitle: 'Organisations to Know',
+    meanings: [
+      {
+        id: 'qual-meaning-aacsb',
+        monogram: 'A',
+        name: 'AACSB',
+        scope: 'Association to Advance Collegiate Schools of Business',
+        description:
+          'An organisation that develops quality standards and supports improvement in business education.',
+        href: 'https://www.aacsb.edu/',
+        buttonLabel: 'Learn About AACSB',
+      },
+      {
+        id: 'qual-meaning-equis',
+        monogram: 'E',
+        name: 'EQUIS',
+        scope: 'EFMD Quality Improvement System',
+        description:
+          'A quality assessment framework for business schools that considers areas including international activity and academic standards.',
+        href: 'https://www.efmd.org/equis',
+        buttonLabel: 'Learn About EQUIS',
+      },
+    ],
+    whyTitle: 'Why Checking Credentials Is Important',
+    whyStats: [
+      {
+        value: '01',
+        label: 'Institutional Standing',
+        description:
+          "Understand the university's official status and degree-awarding authority.",
+      },
+      {
+        value: '02',
+        label: 'Quality Standards',
+        description:
+          'Learn which organisation has reviewed the institution and what the review covers.',
+      },
+      {
+        value: '03',
+        label: 'Qualification Acceptance',
+        description:
+          'Check the rules that apply to your intended academic or professional destination.',
       },
     ],
   },
   careerPathways: {
-    eyebrow: 'Career progression',
-    title: 'Academic Career Pathways',
+    eyebrow: 'PLAN YOUR ACADEMIC FUTURE',
+    title: 'Explore Different Routes in Academic Careers',
     subtitle:
-      'Multiple pathways for PhD graduates to advance their scholarly careers.',
+      'A PhD can support long-term development in teaching, research, and academic leadership. Your progression will depend on your research experience, publications, professional record, and the requirements of each institution.',
     cards: [
       {
-        id: 'traditional-academic',
-        title: 'Traditional Academic Path',
-        subtitle: 'Progressive faculty advancement across higher education',
+        id: 'teaching-academic-path',
+        title: 'University Teaching and Academic Path',
+        subtitle:
+          'Build an academic career through research, university teaching, publications, and student supervision.',
         points: [
-          'Postdoctoral Fellow',
+          'Postdoctoral Researcher',
           'Assistant Professor',
           'Associate Professor',
-          'Full Professor',
-          'Emeritus Faculty',
+          'Professor',
+          'Senior Academic or Emeritus Professor',
         ],
       },
       {
-        id: 'research-leadership-path',
-        title: 'Research Leadership Path',
-        subtitle: 'High-impact research direction across policy and global institutions',
+        id: 'research-institutional-leadership',
+        title: 'Research and Institutional Leadership',
+        subtitle:
+          'Develop research experience and take on wider responsibilities in academic institutions, research centres, and specialist organisations.',
         highlighted: true,
         points: [
+          'Research Associate',
+          'Research Manager',
           'Research Director',
-          'Think Tank Fellow',
-          'Policy Advisor',
-          'Institutional Leader',
-          'Distinguished Scholar',
+          'Academic or Policy Leader',
+          'Senior Research Specialist',
         ],
       },
     ],
   },
   successProfiles: {
-    eyebrow: 'Scholar journeys',
-    title: 'Doctoral Success Profiles',
-    subtitle: 'Real academic transformations through doctoral research.',
+    eyebrow: 'POSSIBLE CAREER DEVELOPMENT',
+    title: 'See How Research Can Support Professional Growth',
+    subtitle:
+      'A doctoral qualification can connect previous experience with new areas of research and professional development. These examples show how different backgrounds may lead to further academic or research interests.',
     cards: [
       {
-        id: 'ra-full-prof',
-        title: 'Research Associate → Full Professor',
-        subtitle: 'Progress from postdoctoral research to tenured academic leadership',
+        id: 'researcher-academic',
+        title: 'Researcher to University Academic',
+        subtitle:
+          'A research professional may use doctoral study to develop a stronger academic profile and explore university-based opportunities.',
         points: [
-          'Published 25+ peer-reviewed papers',
-          'Research group leadership',
-          'Doctoral supervision',
-          'Endowed professorship',
+          'Prepare original research',
+          'Contribute to academic publications',
+          'Explore research supervision',
         ],
       },
       {
-        id: 'mc-published-scholar',
-        title: 'Management Consultant → Published Scholar',
-        subtitle: 'Transform consulting experience into rigorous academic research contribution',
+        id: 'consultant-specialist',
+        title: 'Business Consultant to Research Specialist',
+        subtitle:
+          'A consultant can use industry experience to investigate business questions and develop a deeper understanding of management practices.',
         points: [
-          'Authored 2 books',
-          'Keynote speaker at major conferences',
-          'Research methodology expert',
-          'PhD supervisor',
+          'Study business challenges',
+          'Share findings through publications',
+          'Develop specialist knowledge',
         ],
       },
       {
-        id: 'cp-policy-director',
-        title: 'Corporate Professional → Policy Research Director',
-        subtitle: 'Leverage industry expertise for policy influence through doctoral research',
+        id: 'corporate-policy',
+        title: 'Corporate Professional to Policy Researcher',
+        subtitle:
+          'Professional experience can provide a useful starting point for research into industry, public policy, and organisational development.',
         points: [
-          'Think tank affiliation',
-          'Government advisory roles',
-          'Policy publications',
-          'International recognition',
+          'Examine policy-related topics',
+          'Prepare research reports',
+          'Explore advisory opportunities',
         ],
       },
       {
-        id: 'educator-dean',
-        title: 'Educator → Academic Dean',
-        subtitle: 'Advance from teaching professional to institutional academic leadership',
+        id: 'teacher-academic-leader',
+        title: 'Teacher to Academic Leader',
+        subtitle:
+          'An educator may use doctoral research to explore teaching methods, learning systems, and academic development.',
         points: [
-          'Doctoral degree holder',
-          'Dean of Faculty',
-          'Research institute leadership',
-          'University governance',
+          'Investigate education practices',
+          'Develop academic resources',
+          'Explore institutional responsibilities',
         ],
       },
       {
-        id: 'leader-innovation-dir',
-        title: 'Industry Leader → Research Innovation Director',
-        subtitle: 'Establish corporate research center and lead technological innovation',
+        id: 'tech-innovation-researcher',
+        title: 'Technology Specialist to Innovation Researcher',
+        subtitle:
+          'A technology professional can investigate new systems, digital solutions, and the effect of innovation on organisations.',
         points: [
-          '20+ patents filed',
-          'Research lab director',
-          'Academic collaborations',
-          'Industry thought leader',
+          'Research emerging technologies',
+          'Explore industry collaboration',
+          'Share technical findings',
         ],
       },
       {
-        id: 'officer-un-expert',
-        title: 'Government Officer → UN Expert & Advisor',
-        subtitle: 'Achieve international recognition and influence through doctoral research expertise',
+        id: 'gov-public-researcher',
+        title: 'Government Professional to Public Research Specialist',
+        subtitle:
+          'Experience in public services can support research into administration, governance, and the development of public policies.',
         points: [
-          'UN advisor positions',
-          'International publications',
-          'Global conference speaking',
-          'Policy influence',
+          'Study public sector challenges',
+          'Prepare evidence-based findings',
+          'Explore research partnerships',
         ],
       },
     ],
   },
   eligibilityCriteria: {
-    eyebrow: 'Entry criteria',
-    title: 'Eligibility Requirements',
-    subtitle: 'What we look for in PhD candidates.',
+    eyebrow: 'CHECK YOUR ELIGIBILITY',
+    title: 'What Do You Need to Apply for a PhD?',
+    subtitle:
+      'PhD admission usually involves reviewing your academic background, research interests, and ability to undertake independent study. HazelBridge can help you understand the entry conditions listed by different universities before you begin your application.',
     cards: [
       {
-        id: 'core-reqs',
-        title: 'Core Requirements',
-        subtitle: 'Foundational qualifications for PhD admission',
+        id: 'general-entry-reqs',
+        title: 'General Entry Requirements',
+        subtitle: 'Foundational academic and research background criteria',
         points: [
-          "Master's degree or equivalent professional qualification",
-          'Strong academic background and research interest',
-          'Evidence of research capability and scholarly aptitude',
-          'English language proficiency for academic writing',
-          'Clear research interest or thesis topic area',
-          'Commitment to original scholarly contribution',
+          "A master's degree or an equivalent qualification accepted by the university.",
+          'A suitable academic background in a relevant subject.',
+          'An interest in research and academic investigation.',
+          'English language ability for reading and academic writing.',
+          'A clear area of interest for doctoral research.',
+          'The willingness to complete independent academic work.',
         ],
       },
       {
-        id: 'academic-readiness',
-        title: 'Academic Readiness',
-        subtitle: 'We assess your ability to conduct independent research at doctoral level:',
+        id: 'preparing-doctoral-research',
+        title: 'Preparing for Doctoral Research',
+        subtitle:
+          'Universities may review your readiness through different academic and research-related factors.',
         highlighted: true,
         points: [
-          'Research question development',
-          'Literature review capability',
-          'Methodological understanding',
-          'Academic writing proficiency',
-          'Self-directed learning',
+          'Ability to develop a research question.',
+          'Understanding of academic literature.',
+          'Basic knowledge of research methods.',
+          'Clear academic writing skills.',
+          'Ability to manage independent study.',
         ],
+      },
+    ],
+    footerNote:
+      'Specific admission conditions, documents, and assessments depend on the selected university and programme.',
+  },
+  applicationJourney: {
+    eyebrow: 'START YOUR APPLICATION',
+    title: 'How to Begin Your PhD Application',
+    subtitle:
+      "Starting a PhD application involves several stages, from discussing your research interests to receiving an admission decision. HazelBridge helps applicants understand the available options and prepare for the university's application process.",
+    subheading: 'Your Application Steps',
+    steps: [
+      {
+        num: '01',
+        tone: 'gold',
+        title: 'Initial Consultation',
+        description:
+          'Discuss your academic background, research interests, and plans for doctoral study.',
+      },
+      {
+        num: '02',
+        tone: 'blue',
+        title: 'Academic Profile Review',
+        description:
+          'Review your previous qualifications and relevant academic or professional experience.',
+      },
+      {
+        num: '03',
+        tone: 'cyan',
+        title: 'Research Interest Assessment',
+        description:
+          'Consider your preferred subject and the type of research you would like to undertake.',
+      },
+      {
+        num: '04',
+        tone: 'gold',
+        title: 'Supervisor Discussion',
+        description:
+          "Explore the university's supervision arrangements and possible subject guidance.",
+      },
+      {
+        num: '05',
+        tone: 'blue',
+        title: 'University Selection',
+        description:
+          'Compare suitable institutions and review their programme requirements.',
+      },
+      {
+        num: '06',
+        tone: 'cyan',
+        title: 'Application and Review',
+        description:
+          'Submit the required documents and complete any assessment requested by the university.',
+      },
+      {
+        num: '07',
+        tone: 'gold',
+        title: 'Admission and Registration',
+        description:
+          "Follow the university's offer and enrolment instructions to begin your doctoral studies.",
       },
     ],
   },
-  applicationJourney: {
-    eyebrow: 'Getting started',
-    title: 'Application Journey',
-    subtitle: 'Your pathway from enquiry to doctoral research.',
-    steps: [
-      { num: '1', title: 'Consultation', description: 'Discuss your research interests' },
-      { num: '2', title: 'Evaluation', description: 'Academic background review' },
-      { num: '3', title: 'Assessment', description: 'Research interest evaluation' },
-      { num: '4', title: 'Supervisor Match', description: 'Find your research mentor' },
-      { num: '5', title: 'University Select', description: 'Choose your institution' },
-      { num: '6', title: 'Admission', description: 'Formal offer and acceptance' },
-      { num: '7', title: 'Research Begins', description: 'Start your doctoral journey' },
-    ],
+  faqsMeta: {
+    eyebrow: 'HELP WITH YOUR QUESTIONS',
+    title: 'PhD Programme Questions and Answers',
+    subtitle:
+      'Learn more about doctoral research, university selection, admission conditions, and the academic journey. These answers can help you understand what to expect before applying.',
   },
   faqs: [
     {
       id: 'phd-faq-1',
-      question: 'What is the difference between a PhD and a DBA?',
+      question: 'How is a PhD different from a DBA?',
       answer:
-        'A PhD prioritizes original theoretical scholarship and advancing academic literature, making it ideal for university faculty, policy research, and scholarly publishing, whereas a DBA focuses on applying rigorous doctoral research to complex business and leadership problems.',
+        'A PhD mainly focuses on original academic research and the development of new knowledge. A DBA is generally connected to business practice and the study of real organisational challenges. A PhD may suit people interested in academic research, university teaching, or specialist investigation, while a DBA is often chosen by experienced business professionals.',
     },
     {
       id: 'phd-faq-2',
-      question: 'What exactly is the PhD dissertation?',
+      question: 'What does a PhD dissertation involve?',
       answer:
-        'The dissertation is an extended, original scholarly work—typically 70,000 to 90,000 words—presenting your literature synthesis, research methodology, empirical findings, and original theoretical contribution, defended before an academic examination panel.',
+        'A dissertation is a detailed research document based on an original study. It normally includes a review of existing academic work, a research question, a chosen method, an examination of findings, and a discussion of the results. The structure and expected length depend on the subject and university.',
     },
     {
       id: 'phd-faq-3',
-      question: 'How long does a PhD typically take?',
+      question: 'How many years does it take to complete a PhD?',
       answer:
-        'Most candidates complete their Doctor of Philosophy in 36 to 60 months (up to 72 months depending on research scope, institutional pace, and part-time commitments).',
+        'The duration depends on the country, university, subject, and study format. Many full-time programmes take around three to four years, while some programmes take longer. Part-time study usually requires additional time.',
     },
     {
       id: 'phd-faq-4',
-      question: 'Do I need to publish my research during my PhD?',
+      question: 'Do PhD students need to publish research papers?',
       answer:
-        'While requirements vary by university, candidates are strongly supported and encouraged to publish research articles in peer-reviewed journals and present papers at international conferences during their doctoral candidacy.',
+        'Publication rules differ between universities and subjects. Some institutions encourage students to publish during their studies, while others have specific publication requirements. You should check the programme regulations and discuss publication plans with your supervisor.',
     },
     {
       id: 'phd-faq-5',
-      question: 'What is a viva voce (PhD defense)?',
+      question: 'What happens during a PhD defence?',
       answer:
-        'The viva voce is your formal oral thesis defense before qualified internal and external examiners where you explain, justify, and discuss your research design, findings, and scholarly contribution.',
+        'A doctoral defence is an assessment in which you explain your research and respond to questions from academic examiners. They may ask about your research question, methods, findings, and contribution to the subject. The exact process depends on the university.',
     },
     {
       id: 'phd-faq-6',
-      question: 'Can I pursue a PhD while working full-time?',
+      question: 'Can I study for a PhD while working?',
       answer:
-        'Yes. Both Kennedy University and Dunster Business School offer flexible online and part-time PhD structures built so academics, policymakers, and senior professionals do not need to leave their careers.',
+        'Some universities provide part-time or flexible study arrangements that may suit working professionals. However, doctoral research requires regular reading, writing, and independent work. It is important to understand the time commitment before applying.',
     },
     {
       id: 'phd-faq-7',
-      question: 'What is a PhD supervisor and how important are they?',
+      question: 'What does a PhD supervisor do?',
       answer:
-        'Your supervisor is an experienced doctoral academic aligned with your research subject who guides your proposal, methodology, literature review, and thesis drafts through regular one-to-one sessions.',
+        'A supervisor provides academic guidance during your research. They may help you refine your research question, review your work, discuss methods, and provide feedback on your progress. The supervision structure varies between institutions.',
     },
     {
       id: 'phd-faq-8',
-      question: 'Can I choose any research topic I want?',
+      question: 'Can I select my own PhD research topic?',
       answer:
-        'Yes—within your chosen academic discipline, you propose an original research question aligned with your scholarly passion, provided a specialist supervisor matches your domain and the topic demonstrates clear doctoral merit.',
+        "You can usually suggest a topic based on your academic interests, but the university must approve it. Your proposed subject should be suitable for doctoral research and fit the institution's academic expertise and supervision arrangements.",
     },
     {
       id: 'phd-faq-9',
-      question: 'How is a PhD recognized internationally?',
+      question: 'Will a PhD be recognised internationally?',
       answer:
-        'Through institutional accreditations, quality ratings, and government registrations held by partner universities (such as QS 4-Star, EAHEA, QAHE, French Ministry registration, and US/Swiss frameworks), your earned PhD is verifiable globally.',
+        "Recognition depends on the university's legal status, degree-awarding authority, and the rules of the country where you want to use the qualification. Check the relevant official information before enrolling, especially if you plan to work or teach in another country.",
     },
     {
       id: 'phd-faq-10',
-      question: 'What are the career options after a PhD?',
+      question: 'What can I do after completing a PhD?',
       answer:
-        'Graduates pursue professorships and university leadership (Dean, Provost), direct research labs or think tanks, advise national governments and multilateral organizations, publish scholarly works, and lead R&D.',
+        'Possible directions include university teaching, academic research, policy work, specialist consulting, and corporate research. Your options will depend on your subject, experience, research output, and the requirements of each position.',
     },
     {
       id: 'phd-faq-11',
-      question: 'Do I get funding or scholarships for a PhD?',
+      question: 'Are scholarships available for PhD students?',
       answer:
-        'Partner institutions offer structured milestone payment schedules and selective merit-based fee support depending on candidate profile and programme track—our advisers discuss current options during consultation.',
+        'Some universities, research organisations, and government bodies offer scholarships or research funding. Availability and eligibility depend on the funding provider, subject, and applicant profile. Check the current funding information before applying.',
     },
     {
       id: 'phd-faq-12',
-      question: 'What research methodology will I learn?',
+      question: 'What research methods are used in a PhD?',
       answer:
-        'You build mastery in qualitative, quantitative, and mixed-methods research design, systematic literature synthesis, statistical or thematic data analysis, and research ethics.',
+        'Research methods depend on your subject and research question. They may include quantitative methods such as statistical analysis, qualitative methods such as interviews and case studies, or a combination of different approaches.',
     },
     {
       id: 'phd-faq-13',
-      question:
-        'Is a PhD certificate or credential more important than the research?',
+      question: 'Is the research more important than the PhD certificate?',
       answer:
-        'Both carry enduring value: the credential unlocks senior academic and leadership doors worldwide, while the research process itself builds authoritative expertise and original published work.',
+        'Both have a role. The certificate confirms that you have completed the qualification, while your research shows the work and knowledge you have contributed to your subject. Publications, research quality, and academic engagement may also support your professional profile.',
     },
     {
       id: 'phd-faq-14',
-      question: 'Can I teach at a university with a PhD?',
+      question: 'Can I teach at a university after completing a PhD?',
       answer:
-        'Yes. A Doctor of Philosophy is the standard academic qualification required for university teaching, thesis supervision, and faculty promotion globally.',
+        'A PhD is an important qualification for many university teaching and research positions. However, hiring requirements differ between institutions and countries. Teaching experience, publications, subject expertise, and other qualifications may also be considered.',
     },
     {
       id: 'phd-faq-15',
-      question: 'How do I know if PhD is right for me?',
+      question: 'How can I decide whether a PhD is suitable for me?',
       answer:
-        'If you are driven to explore fundamental questions deeply, build new theories or frameworks, and publish or teach at the highest scholarly level, a PhD is the ideal fit. Speak with our advisory team to compare PhD vs DBA.',
+        'Think about your interest in research, your preferred subject, and the amount of time you can give to doctoral study. A PhD may be suitable if you enjoy exploring questions in depth, working independently, and developing original academic ideas.',
     },
     {
       id: 'phd-faq-16',
-      question: 'What is the difference between PhD and academic postdocs?',
+      question:
+        'What is the difference between a PhD and a postdoctoral position?',
       answer:
-        'A PhD is an earned doctoral research degree granted upon dissertation completion, whereas a postdoctoral fellowship or postdoctorate is an advanced independent research phase undertaken after earning a doctorate.',
+        'A PhD is a doctoral degree that involves completing original research. A postdoctoral position is a research role or fellowship that some people undertake after earning their doctorate. It allows researchers to gain further experience and continue developing their academic work.',
     },
     {
       id: 'phd-faq-17',
       question: 'How competitive is PhD admission?',
       answer:
-        'Admission evaluates the quality of your academic background, strength of your preliminary research proposal, methodological readiness, and supervisor fit—our advisory team helps curate a strong nomination file.',
+        'Admission standards vary between universities and research subjects. Institutions may consider academic results, previous research, references, the proposed topic, and whether suitable supervision is available. A clear and well-prepared application can help the university assess your suitability.',
     },
     {
       id: 'phd-faq-18',
-      question: "What if I decide the PhD isn't for me mid-way?",
+      question: 'What happens if I cannot complete my PhD?',
       answer:
-        'Depending on the university and completed milestones, flexible pacing or institutional exit documentation options may be discussed with your academic adviser.',
+        "The available options depend on the university's academic regulations. Some institutions may offer alternative awards or exit arrangements if certain requirements have been completed. Check these policies before enrolling so you understand the possible outcomes.",
     },
     {
       id: 'phd-faq-19',
-      question: 'Can I do a PhD part-time while working?',
+      question: 'Can I complete a PhD on a part-time basis?',
       answer:
-        'Yes. Part-time online doctoral study lets you dedicate structured weekly hours to research milestones alongside ongoing academic, policy, or executive roles.',
+        'Some universities offer part-time doctoral study for people who need to balance research with work or other responsibilities. The programme may take longer, and you will still need to meet research milestones and assessment requirements.',
     },
     {
       id: 'phd-faq-20',
-      question: 'What is research impact and how does it matter?',
+      question: 'Why is research impact important?',
       answer:
-        'Research impact measures the demonstrable contribution your dissertation makes to academic theory, public policy, organizational innovation, and society—elevating citations, grants, and global standing.',
+        'Research impact describes how your work contributes to academic knowledge or influences professional practice, policy, or society. It may be seen through publications, citations, conference presentations, or the use of research findings by other people and organisations.',
     },
   ],
+  consultationCta: {
+    eyebrow: 'YOUR NEXT RESEARCH STEP',
+    title: 'Start Planning Your Doctoral Research Journey',
+    subtitle:
+      'Have questions about PhD study, university selection, or admission requirements? Speak with HazelBridge to explore available doctoral pathways and understand the next steps for your academic plans.',
+    primaryLabel: 'Book a Consultation',
+    primaryTarget: { page: 'contact', hash: '#consultation-form' },
+    secondaryLabel: 'Explore PhD Universities',
+  },
+  exploreMoreCta: {
+    eyebrow: 'CONTINUE YOUR ACADEMIC JOURNEY',
+    title: 'Discover a Study Path That Matches Your Ambitions',
+    subtitle:
+      'Every academic journey starts with a clear direction. HazelBridge helps you explore international education options and understand which pathway may suit your background, interests, and future plans.',
+    primaryLabel: 'Book a Consultation',
+    secondaryLabel: 'Explore All Programmes',
+  },
 };

@@ -54,6 +54,10 @@ export default function DoctoralPathComparison({
             </article>
           ))}
         </div>
+
+        {data.footerNote && (
+          <p className="doc-path__footer-note">{data.footerNote}</p>
+        )}
       </div>
     </section>
   );

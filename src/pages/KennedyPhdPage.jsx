@@ -15,23 +15,40 @@ import Faq from '../sections/Faq/Faq';
 import AiAdviserCta from '../sections/AiAdviserCta/AiAdviserCta';
 import Footer from '../components/Footer/Footer';
 import FloatingActions from '../components/FloatingActions/FloatingActions';
+import { useRouter } from '../context/useRouter';
 import { KENNEDY_PHD_DATA } from '../data/kennedyPhdData';
 
 /**
  * Kennedy University Doctor of Philosophy (PhD) programme page.
  */
 export default function KennedyPhdPage() {
+  const { navigate } = useRouter();
+
+  const scrollToJourney = () => {
+    const el = document.getElementById('kennedy-phd-journey');
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <>
       <Navbar />
       <main>
-        <DoctoralHero data={KENNEDY_PHD_DATA} />
+        <DoctoralHero
+          data={KENNEDY_PHD_DATA}
+          showActions={true}
+          onPrimaryClick={() => navigate('contact', '#consultation-form')}
+          onSecondaryClick={scrollToJourney}
+        />
         <UpgradCertificate data={KENNEDY_PHD_DATA.credentials} surface={false} />
         <DoctoralInstitution data={KENNEDY_PHD_DATA.institution} />
         <DoctoralAdvantages data={KENNEDY_PHD_DATA.advantages} />
         <DoctoralAccreditation data={KENNEDY_PHD_DATA.accreditation} />
         <DoctoralSpecialisations data={KENNEDY_PHD_DATA.specialisations} />
-        <DoctoralJourney data={KENNEDY_PHD_DATA.journey} />
+        <div id="kennedy-phd-journey">
+          <DoctoralJourney data={KENNEDY_PHD_DATA.journey} />
+        </div>
         <DoctoralExperience data={KENNEDY_PHD_DATA.experience} />
         <AiAudience
           eyebrow={KENNEDY_PHD_DATA.profiles.eyebrow}
@@ -46,19 +63,21 @@ export default function KennedyPhdPage() {
         <DoctoralAlumni data={KENNEDY_PHD_DATA.alumni} />
         <DoctoralCredentials data={KENNEDY_PHD_DATA.credentials} />
         <Faq
-          eyebrow="COMMON QUESTIONS"
-          title="Frequently Asked Questions"
-          subtitle="Everything you need to know before applying"
+          eyebrow={KENNEDY_PHD_DATA.faqsMeta.eyebrow}
+          title={KENNEDY_PHD_DATA.faqsMeta.title}
+          subtitle={KENNEDY_PHD_DATA.faqsMeta.subtitle}
           items={KENNEDY_PHD_DATA.faqs}
           alwaysOpen
         />
         <AiAdviserCta
-          eyebrow="EXPERT GUIDANCE"
-          title="Speak with an Academic Adviser"
-          subtitle="Our advisers are doctoral graduates themselves. Get honest, personalised guidance on programme fit, research direction, and your path to the PhD."
-          primaryLabel="Book a Free Consultation"
-          secondaryLabel="Explore All PhD Programmes"
-          secondaryTarget={{ page: 'all-phd' }}
+          eyebrow={KENNEDY_PHD_DATA.closingCta.eyebrow}
+          title={KENNEDY_PHD_DATA.closingCta.title}
+          subtitle={KENNEDY_PHD_DATA.closingCta.subtitle}
+          showActions={true}
+          primaryLabel={KENNEDY_PHD_DATA.closingCta.primaryLabel}
+          primaryTarget={KENNEDY_PHD_DATA.closingCta.primaryTarget}
+          secondaryLabel={KENNEDY_PHD_DATA.closingCta.secondaryLabel}
+          secondaryTarget={KENNEDY_PHD_DATA.closingCta.secondaryTarget}
         />
       </main>
       <Footer />

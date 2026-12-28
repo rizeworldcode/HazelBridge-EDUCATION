@@ -17,6 +17,7 @@ export default function DoctoralAccreditationsSummary({ data, surface = false })
       <CoralRibbonDecor variant="top-right" />
       <div className="container doc-accred-sum__inner">
         <div className="doc-accred-sum__head">
+          {data.eyebrow && <span className="eyebrow">{data.eyebrow}</span>}
           <h2 className="doc-accred-sum__title">{data.title}</h2>
           <p className="doc-accred-sum__subtitle">{data.subtitle}</p>
         </div>
@@ -64,7 +65,7 @@ export default function DoctoralAccreditationsSummary({ data, surface = false })
                     rel="noopener noreferrer"
                     className="doc-accred-sum__learn"
                   >
-                    <span>Learn More</span>
+                    <span>{item.buttonLabel || 'Learn More'}</span>
                     <ArrowRightIcon />
                   </a>
                 ) : (
@@ -73,7 +74,7 @@ export default function DoctoralAccreditationsSummary({ data, surface = false })
                     className="doc-accred-sum__learn"
                     onClick={() => navigate('contact', '#consultation-form')}
                   >
-                    <span>Learn More</span>
+                    <span>{item.buttonLabel || 'Learn More'}</span>
                     <ArrowRightIcon />
                   </button>
                 )}
@@ -89,6 +90,11 @@ export default function DoctoralAccreditationsSummary({ data, surface = false })
               <div key={stat.label}>
                 <div className="doc-accred-sum__stat-val">{stat.value}</div>
                 <div className="doc-accred-sum__stat-label">{stat.label}</div>
+                {stat.description && (
+                  <p className="doc-accred-sum__stat-desc">
+                    {stat.description}
+                  </p>
+                )}
               </div>
             ))}
           </div>

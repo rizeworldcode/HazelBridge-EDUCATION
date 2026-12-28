@@ -16,7 +16,7 @@ function TreeCrestIcon() {
   );
 }
 
-function DiplomaCard({ certificate }) {
+function DiplomaCard({ certificate, showCaption = true }) {
   if (certificate.certificateImage) {
     return (
       <div className="doc-creds__diploma-wrap">
@@ -32,7 +32,7 @@ function DiplomaCard({ certificate }) {
             loading="lazy"
           />
         </div>
-        <p className="doc-creds__caption">{certificate.caption}</p>
+        {showCaption && <p className="doc-creds__caption">{certificate.caption}</p>}
       </div>
     );
   }
@@ -89,8 +89,87 @@ function DiplomaCard({ certificate }) {
  * Doctoral Credentials section featuring an official sample degree certificate
  * preview (single, side-by-side showcase, or coming-soon card) and included items.
  */
-export default function DoctoralCredentials({ data, surface = true }) {
+export default function DoctoralCredentials({
+  data,
+  surface = true,
+  layout = 'default',
+}) {
   const { certificate, certificates, comingSoon } = data;
+
+  if (layout === 'split') {
+    return (
+      <section className={`doc-creds ${surface ? '' : 'doc-creds--white'}`}>
+        <CoralRibbonDecor variant="top-left" />
+        <div className="container doc-creds__split">
+          <div className="doc-creds__split-media">
+            {comingSoon ? (
+              <div className="doc-creds__coming">
+                <div className="doc-creds__coming-badge" aria-hidden="true">
+                  <RibbonAwardIcon />
+                </div>
+                <h3 className="doc-creds__coming-title">{comingSoon.title}</h3>
+                <p className="doc-creds__coming-desc">{comingSoon.description}</p>
+              </div>
+            ) : (
+              <DiplomaCard certificate={certificate} showCaption={false} />
+            )}
+          </div>
+          <div className="doc-creds__split-body">
+            <span className="eyebrow">{data.eyebrow}</span>
+            <h2 className="section-heading doc-creds__title">{data.title}</h2>
+            <p className="doc-creds__subtitle doc-creds__subtitle--left">
+              {data.subtitle}
+            </p>
+            {data.itemsTitle && (
+              <h3 className="doc-creds__items-heading">{data.itemsTitle}</h3>
+            )}
+            {data.items?.length > 0 && (
+              <div className="doc-creds__split-items">
+                {data.items.map((item) => {
+                  const isObj = typeof item === 'object' && item !== null;
+                  return (
+                    <article
+                      key={isObj ? item.title : item}
+                      className="doc-creds__split-item"
+                    >
+                      <h4 className="doc-creds__item-title">
+                        {isObj ? item.title : item}
+                      </h4>
+                      {isObj && item.description && (
+                        <p className="doc-creds__item-desc">{item.description}</p>
+                      )}
+                    </article>
+                  );
+                })}
+              </div>
+            )}
+            {comingSoon?.includes?.length > 0 && (
+              <div className="doc-creds__includes doc-creds__includes--split">
+                <div className="doc-creds__includes-title doc-creds__includes-title--left">
+                  {comingSoon.includesTitle || 'Certificate Details'}
+                </div>
+                <div className="doc-creds__includes-grid">
+                  {comingSoon.includes.map((entry) => (
+                    <div key={entry} className="doc-creds__includes-item">
+                      <span className="doc-creds__includes-icon">
+                        <CheckCircleSmallIcon />
+                      </span>
+                      <span>{entry}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+            {certificate?.caption && !comingSoon && (
+              <p className="doc-creds__caption doc-creds__caption--left">
+                {certificate.caption}
+              </p>
+            )}
+          </div>
+        </div>
+      </section>
+    );
+  }
 
   return (
     <section className={`doc-creds ${surface ? '' : 'doc-creds--white'}`}>
@@ -142,11 +221,25 @@ export default function DoctoralCredentials({ data, surface = true }) {
 
         {data.items?.length > 0 && (
           <div className="doc-creds__grid">
-            {data.items.map((item) => (
-              <div key={item} className="doc-creds__item">
-                {item}
-              </div>
-            ))}
+            {data.items.map((item) => {
+              const isObject = typeof item === 'object' && item !== null;
+              if (isObject) {
+                return (
+                  <article
+                    key={item.title}
+                    className="doc-creds__item doc-creds__item--detailed"
+                  >
+                    <h3 className="doc-creds__item-title">{item.title}</h3>
+                    <p className="doc-creds__item-desc">{item.description}</p>
+                  </article>
+                );
+              }
+              return (
+                <div key={item} className="doc-creds__item">
+                  {item}
+                </div>
+              );
+            })}
           </div>
         )}
       </div>

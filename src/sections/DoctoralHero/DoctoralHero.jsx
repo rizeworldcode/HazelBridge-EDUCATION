@@ -15,6 +15,10 @@ export default function DoctoralHero({
   activeSpecId,
   onSelectSpec,
   layout = 'banner',
+  showActions = false,
+  onPrimaryClick = null,
+  onSecondaryClick = null,
+  onThirdClick = null,
 }) {
   const [bannerError, setBannerError] = useState(false);
 
@@ -45,9 +49,13 @@ export default function DoctoralHero({
           <span>{data.universityName}</span>
         </div>
 
-        <span className="doc-hero__loc-icon" aria-hidden="true">
-          <MapPinIcon />
-        </span>
+        {data.locationBadge ? (
+          <span className="doc-hero__loc-pill">{data.locationBadge}</span>
+        ) : (
+          <span className="doc-hero__loc-icon" aria-hidden="true">
+            <MapPinIcon />
+          </span>
+        )}
 
         {data.programmeBadge && (
           <span className="doc-hero__prog-pill">
@@ -60,6 +68,38 @@ export default function DoctoralHero({
       <span className="eyebrow">{data.eyebrow}</span>
       <h1 className="section-heading doc-hero__title">{data.title}</h1>
       <p className="doc-hero__subtitle">{data.subtitle}</p>
+
+      {showActions && (data.primaryLabel || data.secondaryLabel || data.thirdLabel) && (
+        <div className="doc-hero__actions">
+          {data.primaryLabel && (
+            <button
+              type="button"
+              className="btn-primary doc-hero__btn-primary"
+              onClick={onPrimaryClick}
+            >
+              {data.primaryLabel}
+            </button>
+          )}
+          {data.secondaryLabel && (
+            <button
+              type="button"
+              className="doc-hero__btn-secondary"
+              onClick={onSecondaryClick}
+            >
+              {data.secondaryLabel}
+            </button>
+          )}
+          {data.thirdLabel && (
+            <button
+              type="button"
+              className="doc-hero__btn-secondary"
+              onClick={onThirdClick}
+            >
+              {data.thirdLabel}
+            </button>
+          )}
+        </div>
+      )}
 
       {specialisations?.length > 0 && (
         <div className="doc-hero__spec-wrap">
@@ -96,7 +136,11 @@ export default function DoctoralHero({
 
   if (layout === 'split') {
     return (
-      <section className="doc-hero doc-hero--split">
+      <section
+        className={`doc-hero doc-hero--split ${
+          data.theme === 'gold' ? 'doc-hero--gold' : ''
+        }`}
+      >
         <CoralRibbonDecor variant="top-right" />
         <div className="container doc-hero__split-grid">
           {contentBlock}

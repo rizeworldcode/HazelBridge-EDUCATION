@@ -15,17 +15,25 @@ import Faq from '../sections/Faq/Faq';
 import AiAdviserCta from '../sections/AiAdviserCta/AiAdviserCta';
 import Footer from '../components/Footer/Footer';
 import FloatingActions from '../components/FloatingActions/FloatingActions';
+import { useRouter } from '../context/useRouter';
 import { KENNEDY_DBA_DATA } from '../data/kennedyDbaData';
 
 /**
  * Complete Kennedy University Doctor of Business Administration (DBA) programme page.
  */
 export default function KennedyDbaPage() {
+  const { navigate } = useRouter();
+
   return (
     <>
       <Navbar />
       <main>
-        <DoctoralHero data={KENNEDY_DBA_DATA} />
+        <DoctoralHero
+          data={KENNEDY_DBA_DATA}
+          showActions={true}
+          onPrimaryClick={() => navigate('contact', '#consultation-form')}
+          onSecondaryClick={() => navigate('contact', '#consultation-form')}
+        />
         <UpgradCertificate data={KENNEDY_DBA_DATA.credentials} surface={false} />
         <DoctoralInstitution data={KENNEDY_DBA_DATA.institution} />
         <DoctoralAdvantages data={KENNEDY_DBA_DATA.advantages} />
@@ -46,19 +54,21 @@ export default function KennedyDbaPage() {
         <DoctoralAlumni data={KENNEDY_DBA_DATA.alumni} />
         <DoctoralCredentials data={KENNEDY_DBA_DATA.credentials} />
         <Faq
-          eyebrow="COMMON QUESTIONS"
-          title="Frequently Asked Questions"
-          subtitle="Everything you need to know before applying"
+          eyebrow={KENNEDY_DBA_DATA.faqsMeta.eyebrow}
+          title={KENNEDY_DBA_DATA.faqsMeta.title}
+          subtitle={KENNEDY_DBA_DATA.faqsMeta.subtitle}
           items={KENNEDY_DBA_DATA.faqs}
           alwaysOpen
         />
         <AiAdviserCta
-          eyebrow="EXPERT GUIDANCE"
-          title="Speak with an Academic Adviser"
-          subtitle="Our advisers are doctoral graduates themselves. Get honest, personalised guidance on programme fit, research direction, and your path to the DBA."
-          primaryLabel="Book a Free Consultation"
-          secondaryLabel="Explore All DBA Programmes"
-          secondaryTarget={{ page: 'all-dba' }}
+          eyebrow={KENNEDY_DBA_DATA.closingCta.eyebrow}
+          title={KENNEDY_DBA_DATA.closingCta.title}
+          subtitle={KENNEDY_DBA_DATA.closingCta.subtitle}
+          showActions={true}
+          primaryLabel={KENNEDY_DBA_DATA.closingCta.primaryLabel}
+          primaryTarget={KENNEDY_DBA_DATA.closingCta.primaryTarget}
+          secondaryLabel={KENNEDY_DBA_DATA.closingCta.secondaryLabel}
+          secondaryTarget={KENNEDY_DBA_DATA.closingCta.secondaryTarget}
         />
       </main>
       <Footer />

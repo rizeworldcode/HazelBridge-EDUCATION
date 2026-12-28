@@ -15,13 +15,16 @@ import Faq from '../sections/Faq/Faq';
 import AiAdviserCta from '../sections/AiAdviserCta/AiAdviserCta';
 import Footer from '../components/Footer/Footer';
 import FloatingActions from '../components/FloatingActions/FloatingActions';
+import { useRouter } from '../context/useRouter';
 import {
   DUNSTER_PHD_ADVANTAGES,
   DUNSTER_PHD_ALUMNI,
   DUNSTER_PHD_CANDIDATES,
+  DUNSTER_PHD_CLOSING_CTA,
   DUNSTER_PHD_COMPARISON,
   DUNSTER_PHD_CREDENTIALS,
   DUNSTER_PHD_FAQS,
+  DUNSTER_PHD_FAQS_META,
   DUNSTER_PHD_HERO,
   DUNSTER_PHD_JOURNEY,
   DUNSTER_PHD_OUTCOMES,
@@ -34,11 +37,19 @@ import {
  * Dunster Business School (Zug, Switzerland) Doctor of Philosophy (PhD) page.
  */
 export default function DunsterPhdPage() {
+  const { navigate } = useRouter();
+
   return (
     <>
       <Navbar />
       <main>
-        <DoctoralHero data={DUNSTER_PHD_HERO} />
+        <DoctoralHero
+          data={DUNSTER_PHD_HERO}
+          showActions={true}
+          onPrimaryClick={() => navigate('contact', '#consultation-form')}
+          onSecondaryClick={() => navigate('contact', '#consultation-form')}
+          onThirdClick={() => navigate('contact', '#consultation-form')}
+        />
         <UpgradCertificate data={DUNSTER_PHD_CREDENTIALS} surface={false} />
         <AiOpportunity
           eyebrow={DUNSTER_PHD_SWISS_ADVANTAGE.eyebrow}
@@ -68,18 +79,22 @@ export default function DunsterPhdPage() {
         <DoctoralAlumni data={DUNSTER_PHD_ALUMNI} />
         <DoctoralCredentials data={DUNSTER_PHD_CREDENTIALS} />
         <Faq
-          eyebrow="Common questions"
-          title="Frequently Asked Questions"
-          subtitle="Everything you need to know before beginning your Dunster PhD journey"
+          eyebrow={DUNSTER_PHD_FAQS_META.eyebrow}
+          title={DUNSTER_PHD_FAQS_META.title}
+          subtitle={DUNSTER_PHD_FAQS_META.subtitle}
           items={DUNSTER_PHD_FAQS}
         />
         <AiAdviserCta
-          eyebrow="Expert guidance"
-          title="Speak with an Academic Adviser"
-          subtitle="Discuss your research interests, career goals, and eligibility for the Dunster PhD — your path to Swiss doctoral standing starts with a conversation."
-          primaryLabel="Book a Free Consultation"
-          secondaryLabel="Explore All PhD Programmes"
-          secondaryTarget={{ page: 'all-phd' }}
+          eyebrow={DUNSTER_PHD_CLOSING_CTA.eyebrow}
+          title={DUNSTER_PHD_CLOSING_CTA.title}
+          subtitle={DUNSTER_PHD_CLOSING_CTA.subtitle}
+          showActions={true}
+          primaryLabel={DUNSTER_PHD_CLOSING_CTA.primaryLabel}
+          primaryTarget={DUNSTER_PHD_CLOSING_CTA.primaryTarget}
+          secondaryLabel={DUNSTER_PHD_CLOSING_CTA.secondaryLabel}
+          secondaryTarget={DUNSTER_PHD_CLOSING_CTA.secondaryTarget}
+          thirdLabel={DUNSTER_PHD_CLOSING_CTA.thirdLabel}
+          thirdTarget={DUNSTER_PHD_CLOSING_CTA.thirdTarget}
         />
       </main>
       <Footer />

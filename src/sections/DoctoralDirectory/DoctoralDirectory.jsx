@@ -2,7 +2,7 @@ import { useRouter } from '../../context/useRouter';
 import { RibbonAwardIcon, ShieldIcon } from '../../components/Icons/Icons';
 import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor';
 import UniversityLogoImg from '../../components/UniversityLogoImg/UniversityLogoImg';
-import { filterActiveItems } from '../../data/pausedPages';
+import { filterActiveItems, isPagePaused } from '../../data/pausedPages';
 import { getUniversityLogo } from '../../data/universityLogos';
 import './DoctoralDirectory.css';
 
@@ -56,9 +56,12 @@ export default function DoctoralDirectory({
   sectionId = 'dba-universities',
   surface = false,
   columns = 3,
+  includePaused = false,
 }) {
   const { navigate } = useRouter();
-  const visibleCards = filterActiveItems(data.cards);
+  const visibleCards = includePaused
+    ? data.cards
+    : filterActiveItems(data.cards);
 
   return (
     <section
@@ -74,6 +77,18 @@ export default function DoctoralDirectory({
               {data.introTitle}
             </h2>
             <p className="doc-dir__intro-sub">{data.introSubtitle}</p>
+            {data.introNote && (
+              <p className="doc-dir__intro-note">{data.introNote}</p>
+            )}
+            {data.introButtonLabel && (
+              <button
+                type="button"
+                className="btn-primary doc-dir__intro-btn"
+                onClick={() => navigate('partner-universities')}
+              >
+                {data.introButtonLabel}
+              </button>
+            )}
           </div>
         )}
 
@@ -122,7 +137,13 @@ export default function DoctoralDirectory({
               <button
                 type="button"
                 className="btn-primary doc-dir__btn"
-                onClick={() => navigate(card.targetPage)}
+                onClick={() => {
+                  if (isPagePaused(card.targetPage)) {
+                    navigate('contact', '#consultation-form');
+                  } else {
+                    navigate(card.targetPage);
+                  }
+                }}
               >
                 {card.ctaLabel || 'View Programme'}
               </button>

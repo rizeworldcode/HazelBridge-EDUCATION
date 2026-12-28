@@ -9,313 +9,318 @@ const GRADUATES_PHOTO =
 
 export const KENNEDY_HONORARY_DATA = {
   theme: 'gold',
-  metaPosition: 'above-banner',
   universityName: 'KENNEDY UNIVERSITY',
   universityShort: 'KU',
   universityAccent: '#166534',
   programmeBadge: 'Honorary Doctorate',
   eyebrow: 'KENNEDY UNIVERSITY · USA / FRANCE / MULTIPLE REGIONS',
-  title: 'Honorary Doctorate Recognition For Global Leaders',
+  title: 'Honorary Doctorate for Distinguished Professionals',
   subtitle:
-    'A prestigious honorary doctorate from Kennedy University — recognising exceptional professional achievement, leadership, and meaningful contribution across international contexts.',
+    'Recognising individuals who have made a lasting difference through professional success, leadership, and valuable contributions. Explore the honorary recognition pathway at Kennedy University with guidance from HazelBridge.',
   primaryLabel: 'Apply Now',
-  secondaryLabel: 'Download Brochure',
-  thirdLabel: 'Speak With Advisor',
+  secondaryLabel: 'Get Programme Details',
+  thirdLabel: 'Talk to an Advisor',
   bannerImage: GRADUATES_PHOTO,
-  bannerAlt: 'Graduates celebrating academic achievement against a city skyline',
+  bannerAlt: 'Academic celebration and distinguished professionals',
   meta: [
-    { label: 'AWARD', value: 'Honorary Doctorate' },
-    { label: 'COUNTRY', value: 'USA / France' },
-    { label: 'DELIVERY', value: 'Global / Remote' },
-    { label: 'TIMELINE', value: '3–6 Months' },
-    { label: 'ENTRY', value: 'By Nomination' },
+    { label: 'Award Type', value: 'Honorary Doctorate' },
+    { label: 'Institutional Regions', value: 'USA / France' },
+    { label: 'Study Format', value: 'Global / Remote' },
+    { label: 'Recognition Period', value: '3–6 Months' },
+    { label: 'Selection Method', value: 'Nomination Based' },
   ],
   institution: {
     theme: 'gold',
     eyebrow: 'ABOUT KENNEDY UNIVERSITY',
-    title: 'Global Academic Institution With International Reach',
-    campusImage: GRADUATES_PHOTO,
-    campusAlt: 'Graduates celebrating Kennedy University international reach',
-    factsTitle: 'Institutional Credentials',
+    title: 'An Institution With an International Outlook',
+    subtitle:
+      'Kennedy University provides an international academic environment through its educational activities and global connections. Its institutional background brings together different academic and professional communities. HazelBridge helps interested candidates understand the available information about the institution and its recognition opportunities.',
+    campusImage: galleryHeritage,
+    campusAlt: 'Kennedy University international academic building and campus',
+    factsTitle: 'Institutional Information',
     facts: [
       {
         id: 'qahe',
         icon: 'shield',
-        title: 'QAHE Accreditation',
+        title: 'Quality Assurance',
         description:
-          'International Association for Quality Assurance in Higher Education',
+          'The university reports an association with QAHE, an organisation focused on international education quality assurance.',
       },
       {
-        id: 'french-ministry',
+        id: 'french-reg',
         icon: 'check',
-        title: 'French Ministry Registration',
+        title: 'French Registration',
         description:
-          "Registered Centre d'enseignement à distance under French Education Code",
+          'Institutional registration information is available under the French distance education framework.',
       },
       {
-        id: 'un-desa',
+        id: 'intl-listing',
         icon: 'ribbon',
-        title: 'UN DESA Listing',
+        title: 'International Listing',
         description:
-          'Listed in UN Department of Economic and Social Affairs database',
+          'Kennedy University reports a listing in the United Nations Department of Economic and Social Affairs database.',
       },
       {
-        id: 'graduates',
+        id: 'intl-alumni',
         icon: 'users',
-        title: '5,000+ Graduates',
-        description: 'Distributed across 18+ countries worldwide',
+        title: 'International Alumni',
+        description:
+          'The institution reports a graduate community spanning more than 18 countries.',
       },
     ],
   },
   eligibility: {
-    eyebrow: 'ELIGIBILITY',
-    title: 'Who Qualifies for Kennedy University Honorary Recognition',
+    eyebrow: 'CANDIDATE REQUIREMENTS',
+    title: 'Who Can Be Considered for an Honorary Doctorate?',
     subtitle:
-      'Kennedy evaluates candidates holistically. These are the key indicators of eligibility.',
+      "This recognition is intended for individuals with an established professional background and meaningful achievements. Kennedy University considers different aspects of a candidate's career, contributions, and public record during the review process.",
     cards: [
       {
-        id: 'excellence-15',
+        id: 'long-term-success',
         icon: 'chart',
-        title: '15+ Years of Excellence',
+        title: 'Long-Term Professional Success',
         description:
-          'A career of sustained exceptional achievement at the highest professional levels.',
+          'A strong career history with significant achievements and years of dedicated work.',
       },
       {
-        id: 'intl-impact',
+        id: 'contribution-borders',
         icon: 'globe',
-        title: 'International Impact',
+        title: 'Contribution Beyond Borders',
         description:
-          'Contributions recognised or felt across borders, not limited to a single market or region.',
+          'Work that has created positive value for people, organisations, or communities internationally.',
       },
       {
-        id: 'documented-innovation',
+        id: 'new-ideas',
         icon: 'bolt',
-        title: 'Documented Innovation',
+        title: 'New Ideas and Achievements',
         description:
-          'A verifiable history of advancing a field, creating something new, or transforming a sector.',
+          'Evidence of original thinking, business development, research, or improvements within a professional field.',
       },
       {
-        id: 'philanthropic',
+        id: 'community-involvement',
         icon: 'users',
-        title: 'Social or Philanthropic Contribution',
+        title: 'Community Involvement',
         description:
-          'Meaningful commitment to community, society, or humanitarian causes.',
+          'Active participation in social development, charitable activities, or public welfare initiatives.',
       },
       {
-        id: 'public-presence',
+        id: 'professional-visibility',
         icon: 'book',
-        title: 'Public or Published Presence',
+        title: 'Professional Visibility',
         description:
-          'Speaking engagements, published work, media presence, or academic contribution.',
+          'Recognition through publications, industry events, interviews, or other professional platforms.',
       },
       {
-        id: 'verifiable-record',
+        id: 'supporting-evidence',
         icon: 'check',
-        title: 'Verifiable Track Record',
+        title: 'Supporting Evidence',
         description:
-          'A public, documentable record of achievement that can be independently assessed.',
+          "Documents and references that help establish the candidate's professional accomplishments.",
       },
     ],
   },
   process: {
-    eyebrow: 'STEP BY STEP',
-    title: 'The Kennedy University Recognition Process',
+    eyebrow: 'FROM APPLICATION TO RECOGNITION',
+    title: 'How the Honorary Doctorate Process Works',
     subtitle:
-      'A structured, confidential process guided by HazelBridge Education from initial assessment to formal award.',
+      'Every application follows a series of review stages, from the first profile submission to the final institutional decision. HazelBridge can assist candidates with understanding the process and preparing their supporting information.',
     steps: [
       {
         num: '01',
         tone: 'gold',
-        title: 'Confidential Eligibility Assessment',
+        title: 'Initial Profile Review',
         description:
-          "Submit your professional profile for a private assessment against Kennedy's nomination criteria.",
+          'Share your background, professional experience, and major accomplishments for an initial assessment.',
       },
       {
         num: '02',
         tone: 'blue',
-        title: 'Profile Curation',
+        title: 'Document Preparation',
         description:
-          'HazelBridge Education helps compile your professional milestones, press features, awards, and impact into a nomination dossier.',
+          'Organise your CV, professional highlights, awards, and other relevant supporting materials.',
       },
       {
         num: '03',
         tone: 'cyan',
-        title: 'Institutional Submission',
+        title: 'Nomination Submission',
         description:
-          'Your curated nomination is formally submitted to the Kennedy University academic board.',
+          'The completed nomination documents are forwarded to Kennedy University for consideration.',
       },
       {
         num: '04',
         tone: 'gold',
-        title: 'Board Review',
+        title: 'Institutional Evaluation',
         description:
-          'The academic board evaluates your nomination against institutional criteria for honorary conferment.',
+          'The relevant academic authorities examine the submitted profile and available evidence.',
       },
       {
         num: '05',
         tone: 'blue',
-        title: 'Approval & Award Terms',
+        title: 'Official Decision',
         description:
-          'Upon approval, you receive formal confirmation and the terms of your honorary distinction.',
+          'The candidate receives information about the outcome and any applicable award conditions.',
       },
       {
         num: '06',
         tone: 'cyan',
-        title: 'Award Issuance & Ceremony',
+        title: 'Formal Recognition',
         description:
-          'Formal conferral of the Honorary Doctorate with certificate, documentation, and ceremonial recognition.',
+          'Following approval, the honorary distinction is formally conferred with the relevant award documents.',
       },
     ],
   },
   awardPackage: {
-    eyebrow: 'AWARD PACKAGE',
-    title: 'What You Receive',
+    eyebrow: 'AWARD INFORMATION',
+    title: 'Documents and Recognition Included',
     subtitle:
-      'The Kennedy University honorary doctorate is delivered as a comprehensive recognition package.',
+      'An honorary distinction is accompanied by formal documentation that records the achievement being recognised. The following items describe the award materials associated with Kennedy University, subject to institutional approval and applicable award terms.',
     cards: [
       {
-        id: 'hon-cert',
+        id: 'hon-award-cert',
         icon: 'ribbon',
-        title: 'Honorary Doctorate Certificate',
+        title: 'Honorary Award Certificate',
         description:
-          'Formally issued, signed and sealed certificate from Kennedy University.',
+          'A formal certificate issued by Kennedy University following the successful award process.',
       },
       {
-        id: 'citation',
-        icon: 'book',
-        title: 'Recognition Citation',
+        id: 'achievement-statement',
+        icon: 'file',
+        title: 'Achievement Statement',
         description:
-          'Written citation documenting the specific achievements being honoured.',
+          'A written record describing the professional contributions for which the individual is being recognised.',
       },
       {
-        id: 'record-entry',
+        id: 'institutional-docs',
         icon: 'check',
-        title: 'Academic Record Entry',
+        title: 'Institutional Documentation',
         description:
-          "Permanent entry in Kennedy University's official institutional records.",
+          "Relevant details maintained within the university's official award records.",
       },
       {
-        id: 'ceremonial',
+        id: 'ceremony-invitation',
         icon: 'cap',
-        title: 'Ceremonial Recognition',
+        title: 'Ceremony Invitation',
         description:
-          'Invitation to a virtual or in-person recognition ceremony or convocation.',
+          'Information about available virtual or physical recognition events, where offered.',
       },
       {
-        id: 'digital-creds',
+        id: 'digital-materials',
         icon: 'globe',
-        title: 'Digital Credentials',
+        title: 'Digital Recognition Materials',
         description:
-          'Professional digital assets confirming the honorary award for online use.',
+          'Digital award-related materials suitable for professional profiles and personal records.',
       },
       {
-        id: 'verification-letter',
-        icon: 'book',
-        title: 'Verification Letter',
+        id: 'award-verification',
+        icon: 'shield',
+        title: 'Award Verification',
         description:
-          'Official verification documentation for professional and academic use.',
+          'Supporting documentation that can help confirm the issued distinction.',
       },
     ],
   },
   recognitionFields: {
-    eyebrow: 'FIELDS OF EXCELLENCE',
-    title: 'Areas of Honorary Recognition',
+    eyebrow: 'AREAS OF DISTINCTION',
+    title: 'Professional Fields Considered for Recognition',
     subtitle:
-      'Kennedy University awards honorary distinction across a wide spectrum of professional and public achievement.',
+      'Exceptional contributions can come from many different industries and professional backgrounds. Kennedy University considers nominations across a range of fields where individuals have demonstrated valuable work and leadership.',
     items: [
-      'Business Administration',
-      'Social Impact & Community',
-      'Academic Leadership',
-      'Technology & Innovation',
-      'Public Service',
-      'Entrepreneurship',
-      'International Relations',
-      'Humanitarian Contribution',
+      'Business and Management',
+      'Social Development',
+      'Education and Research',
+      'Technology and Innovation',
+      'Public Administration',
+      'Business Entrepreneurship',
+      'International Affairs',
+      'Humanitarian Activities',
     ],
   },
   partnerships: {
-    eyebrow: 'INSTITUTIONAL REACH',
-    title: 'Global Academic Partnerships',
+    eyebrow: 'INTERNATIONAL PRESENCE',
+    title: 'An Overview of International Institutional Connections',
     subtitle:
-      "Kennedy University's international network of academic partnerships strengthens the global portability of its honorary awards.",
+      "Kennedy University's institutional information includes different registrations, memberships, and international listings. These details represent separate forms of institutional presence and should be reviewed according to their individual scope. HazelBridge can help candidates understand the available information before proceeding.",
     cards: [
       {
-        id: 'americas',
+        id: 'north-america',
         icon: 'globe',
-        title: 'Americas',
+        title: 'North America',
         description:
-          'Florida State Registered · Wyoming Academic Listing · North American recognition framework',
+          'Reported institutional information includes Florida state registration and an academic listing in Wyoming, USA.',
       },
       {
-        id: 'europe',
+        id: 'european-connections',
         icon: 'globe',
-        title: 'Europe',
+        title: 'European Connections',
         description:
-          'French Ministry of Education Registration · ECLBS Membership · European academic recognition',
+          'The institution reports French distance education registration and membership connections within European academic networks.',
       },
       {
-        id: 'africa-beyond',
+        id: 'africa-intl-networks',
         icon: 'globe',
-        title: 'Africa & Beyond',
+        title: 'Africa and International Networks',
         description:
-          'Galmudug & Hirshabelle recognition · QAHE global accreditation · UN DESA listing',
+          'Reported connections include regional recognition information in Africa and international quality assurance affiliations.',
       },
     ],
   },
   gallery: {
-    eyebrow: 'RECOGNITION ENVIRONMENT',
-    title: 'Kennedy University Gallery',
+    eyebrow: 'INSTITUTIONAL HIGHLIGHTS',
+    title: 'A Closer Look at the Kennedy University Community',
+    subtitle:
+      "Explore different aspects of the university's international environment, professional community, and academic recognition activities.",
     cards: [
       {
-        id: 'ceremonies',
+        id: 'award-events',
         image: GRADUATES_PHOTO,
-        title: 'Recognition Ceremonies',
-        subtitle: 'Formal award events',
+        title: 'Award Events',
+        subtitle: 'Formal occasions celebrating professional accomplishments.',
       },
       {
-        id: 'community',
+        id: 'intl-community',
         image: galleryCommunity,
-        title: 'Global Community',
-        subtitle: '18+ countries',
+        title: 'International Community',
+        subtitle: 'A diverse network of people from different countries.',
       },
       {
-        id: 'recipients',
+        id: 'professional-achievers',
         image: galleryRecipients,
-        title: 'Distinguished Recipients',
-        subtitle: 'Leaders & innovators',
+        title: 'Professional Achievers',
+        subtitle: 'Individuals recognised for their work and contributions.',
       },
       {
-        id: 'heritage',
+        id: 'academic-background',
         image: galleryHeritage,
-        title: 'Academic Heritage',
-        subtitle: '25+ years of excellence',
+        title: 'Academic Background',
+        subtitle: "An overview of the institution's educational environment.",
       },
       {
-        id: 'network',
+        id: 'global-connections',
         image: galleryNetwork,
-        title: 'International Network',
-        subtitle: 'Partnerships worldwide',
+        title: 'Global Connections',
+        subtitle: 'International relationships and institutional associations.',
       },
       {
-        id: 'documentation',
+        id: 'official-documents',
         image: galleryDocs,
-        title: 'Award Documentation',
-        subtitle: 'Formal certification',
+        title: 'Official Documents',
+        subtitle: 'Examples of formal academic and recognition materials.',
       },
     ],
   },
   credentials: {
-    eyebrow: 'AWARD DOCUMENTATION',
-    title: 'Recognition Certificate Preview',
+    eyebrow: 'OFFICIAL AWARD DOCUMENT',
+    title: 'Understanding the Honorary Doctorate Certificate',
     subtitle:
-      'The formal Kennedy University Honorary Doctorate certificate — a permanent record of your distinction.',
+      "The certificate represents the formal distinction awarded to an approved candidate. It records the honorary recognition granted by Kennedy University and serves as supporting documentation of the individual's achievement.",
     certificate: {
       certNo: 'Certificate no : KUH20220143198',
       date: 'June 20, 2024',
       programName: 'Honorary Doctorate Recognition',
       university: 'Kennedy University',
       certificateImage: '/certificates/kennedy-honorary.png',
-      certificateAlt: 'Kennedy University Honorary Doctorate Recognition sample certificate',
+      certificateAlt:
+        'Kennedy University Honorary Doctorate Recognition sample certificate',
       location: 'of Baptist',
       recipient: 'Dr. Johnson Doe',
       degreeLabel: 'the Honorary Degree of',
@@ -326,59 +331,74 @@ export const KENNEDY_HONORARY_DATA = {
       leftSignatory: 'PRESIDENT OF THE UNIVERSITY',
       rightSignatory: 'CHIEF ACADEMIC OFFICER',
       sealText: 'KENNEDY UNIVERSITY GLOBAL',
-      caption: 'Official Kennedy University Honorary Doctorate Certificate',
+      caption: 'Kennedy University Honorary Doctorate – Certificate Preview',
     },
+  },
+  faqsMeta: {
+    eyebrow: 'HELPFUL INFORMATION',
+    title: 'Questions About the Honorary Doctorate',
+    subtitle:
+      'Find answers to common questions about eligibility, nomination, documentation, and the recognition process at Kennedy University.',
   },
   faqs: [
     {
-      id: 'hon-awards',
-      question: 'What honorary awards does Kennedy University confer?',
+      id: 'hon-distinction-type',
+      question: 'What type of honorary distinction does Kennedy University offer?',
       answer:
-        'Kennedy University confers Honorary Doctorates (Hon.D. / Honorary PhD) recognising extraordinary professional leadership, academic impact, social contribution, and innovation across fields such as Business Administration, Academic Leadership, Public Service, Technology, and Humanitarian work.',
+        'Kennedy University offers an Honorary Doctorate, also known as Doctor Honoris Causa. It is intended to recognise individuals for notable professional work, leadership, and contributions to society or their respective fields.',
     },
     {
-      id: 'hon-international',
+      id: 'hon-standing',
       question:
-        'Is the Kennedy University honorary doctorate internationally recognised?',
+        'What is the international standing of the honorary doctorate?',
       answer:
-        'Yes. Kennedy University holds QAHE accreditation, French Ministry registration as a distance learning institution, and UN DESA listing, supporting global recognition of its honorary distinctions.',
+        'The institution reports several international registrations, memberships, and quality assurance affiliations. These have different purposes and should not automatically be treated as equivalent to government recognition or degree accreditation. Candidates should review the relevant details before applying.',
     },
     {
       id: 'hon-dr-title',
-      question:
-        'Can I use "Dr." after receiving a Kennedy University honorary doctorate?',
+      question: 'Can an honorary doctorate holder use the Dr. title?',
       answer:
-        'Recipients may use the honorary title (such as Dr. with Hon. / Honorary Doctorate context) in ceremonial, biographical, speaking, and public settings in accordance with local customs and institutional guidelines.',
+        'The use of an honorary doctorate title depends on institutional guidelines and the rules applicable in the country where it is used. An honorary distinction should not be presented as an earned academic research doctorate or professional qualification.',
     },
     {
-      id: 'hon-timeline',
-      question: 'What is the typical timeline for the recognition process?',
+      id: 'hon-duration',
+      question: 'How long does the recognition process take?',
       answer:
-        'From confidential eligibility assessment and profile dossier curation through academic board evaluation and certificate issuance, the recognition process typically takes 3 to 6 months.',
+        "The estimated process may take around 3–6 months. The actual duration depends on the completeness of the submitted documents and the university's review schedule.",
     },
     {
-      id: 'hon-docs',
-      question: 'What documentation do I need to submit?',
+      id: 'hon-nomination-docs',
+      question: 'Which documents are needed for nomination?',
       answer:
-        'Candidates submit a comprehensive CV or professional biography, career milestone highlights, supporting evidence (awards, publications, press coverage, leadership track record), and valid government-issued identification.',
+        'Candidates may need to provide a professional CV, personal biography, achievement details, recommendation letters, publication information, and supporting evidence of their work.',
     },
     {
-      id: 'hon-campus',
-      question: 'Does Kennedy University have a physical campus?',
+      id: 'hon-campus-attendance',
+      question: 'Does Kennedy University require campus attendance?',
       answer:
-        'Kennedy University operates primarily as an international distance and global academic network registered in Florida (USA) and France, bringing candidates together virtually and via global ceremonies.',
+        'The honorary recognition process is described as globally accessible through remote arrangements. On-campus attendance is not generally required for the nomination process.',
     },
     {
-      id: 'hon-certificate',
-      question: 'Will I receive a physical certificate?',
+      id: 'hon-physical-cert',
+      question: 'Will candidates receive a physical certificate?',
       answer:
-        'Yes. Every honouree receives a formally printed, signed, and sealed Honorary Doctorate Certificate alongside a written Recognition Citation, Official Verification Letter, and digital credentials.',
+        'Physical certificate arrangements should be confirmed with the institution. Approved recipients can request information about the official certificate and accompanying award documentation.',
     },
     {
-      id: 'hon-ceremony',
-      question: 'Is there a ceremony?',
+      id: 'hon-ceremonies',
+      question: 'Are honorary doctorate ceremonies organised?',
       answer:
-        'Yes. Honourees are invited to participate in formal virtual or in-person convocation and recognition ceremonies celebrating their distinction.',
+        'Ceremonial recognition options may be available in virtual or in-person formats. The available arrangements and details are confirmed after the institutional decision.',
     },
   ],
+  closingCta: {
+    eyebrow: 'KENNEDY UNIVERSITY',
+    title: 'Take Your Next Step Towards Professional Recognition',
+    subtitle:
+      'Share your professional background and achievements with HazelBridge to explore the Kennedy University honorary doctorate nomination process. Start with an initial profile review, with no obligation to proceed.',
+    primaryLabel: 'Request an Assessment',
+    primaryTarget: { page: 'contact', hash: '#consultation-form' },
+    secondaryLabel: 'Book a Consultation',
+    secondaryTarget: { page: 'contact', hash: '#consultation-form' },
+  },
 };

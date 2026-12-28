@@ -50,6 +50,18 @@
   place-items: center;
 }
 
+.doc-hero__loc-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem 0.75rem;
+  border-radius: 6px;
+  background-color: rgba(255, 244, 222, 0.1);
+  border: 1px solid rgba(255, 244, 222, 0.24);
+  color: #fff4de;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
 .doc-hero__prog-pill {
   display: inline-flex;
   align-items: center;

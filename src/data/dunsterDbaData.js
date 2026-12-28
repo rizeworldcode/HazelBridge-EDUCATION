@@ -3,39 +3,39 @@ export const DUNSTER_HERO_DATA = {
   universityShort: 'DBS',
   universityAccent: '#b91c1c',
   programmeBadge: 'QS 4-Star',
-  eyebrow: 'Dunster Business School · Zug, Switzerland',
-  title: 'Swiss Executive Doctoral Education For Global Leaders',
+  eyebrow: 'DUNSTER BUSINESS SCHOOL · ZUG, SWITZERLAND',
+  title: 'Take Your Business Leadership to the Next Level',
   subtitle:
-    'A doctoral pathway designed for professionals seeking academic advancement, leadership credibility, applied research capability, and international recognition.',
+    'Build on your professional experience with a Doctor of Business Administration (DBA) from Dunster Business School. Develop advanced management knowledge, strengthen your research skills, and explore new approaches to business leadership.',
   primaryLabel: 'Apply Now',
   secondaryLabel: 'Download Brochure',
-  thirdLabel: 'Speak With Advisor',
+  thirdLabel: 'Speak With an Adviser',
   bannerImage:
     'https://images.unsplash.com/photo-1527668752968-14dc70a27c95?auto=format&fit=crop&w=1400&q=80',
   bannerAlt: 'Swiss architectural academic landscape in Zug',
   meta: [
-    { label: 'Country', value: 'Switzerland' },
-    { label: 'Location', value: 'Zug' },
-    { label: 'Delivery Mode', value: 'Online / Blended' },
-    { label: 'Duration', value: '18–36 Months' },
-    { label: 'Intake', value: 'Rolling' },
+    { label: 'COUNTRY', value: 'Switzerland' },
+    { label: 'LOCATION', value: 'Zug' },
+    { label: 'STUDY FORMAT', value: 'Online / Blended' },
+    { label: 'PROGRAMME DURATION', value: '18–36 Months' },
+    { label: 'ADMISSION', value: 'Rolling Admissions' },
   ],
 };
 
 export const DUNSTER_SWISS_ADVANTAGE = {
-  eyebrow: 'The Swiss advantage',
-  title: 'Why Switzerland Changes Everything',
+  eyebrow: 'The Swiss Advantage',
+  title: 'Discover What Makes Switzerland Special',
   subtitle:
-    "Switzerland consistently ranks among the world's top nations for education quality, innovation, and business excellence — for reasons that matter to your career.",
+    'Switzerland offers a strong environment for education, research, innovation, and international business. These qualities make it an interesting destination for professionals pursuing advanced business studies.',
   cards: [
     {
-      id: 'innovation-index',
+      id: 'new-ideas',
       accent: 'purple',
       icon: 'trend',
       stat: '#1',
-      label: 'Global Innovation Index',
+      label: 'A Strong Culture of New Ideas',
       description:
-        'Switzerland has led the Global Innovation Index for over a decade, producing world-class research and business frameworks adopted globally.',
+        'Switzerland is recognised for research, technology, and innovation. Its business environment encourages fresh thinking and practical solutions.',
     },
     {
       id: 'academic-tradition',
@@ -44,7 +44,7 @@ export const DUNSTER_SWISS_ADVANTAGE = {
       stat: '200+',
       label: 'Years of Academic Tradition',
       description:
-        'Swiss educational institutions are built on centuries of precision, rigour, and a deep commitment to producing outcomes that matter professionally.',
+        'Switzerland has a long history of education and academic development. Its learning culture values quality, practical knowledge, and high standards.',
     },
     {
       id: 'national-languages',
@@ -53,7 +53,7 @@ export const DUNSTER_SWISS_ADVANTAGE = {
       stat: '4',
       label: 'National Languages',
       description:
-        'A truly multilingual, multicultural academic environment that mirrors global business — uniquely suited for international executives.',
+        'Switzerland has four national languages, creating a diverse cultural environment. This reflects the international nature of modern business and professional life.',
     },
     {
       id: 'business-hub',
@@ -62,60 +62,84 @@ export const DUNSTER_SWISS_ADVANTAGE = {
       stat: 'Top 3',
       label: 'Business Education Hub',
       description:
-        "Home to IMD, St. Gallen, and a thriving private business school ecosystem, Switzerland's business education credentials are second to none.",
+        'Switzerland is home to respected business schools and a strong professional learning environment. It offers an international setting for exploring management and leadership.',
     },
   ],
   quote:
-    '“A Swiss doctoral credential signals precision, global thinking, and professional maturity — values that transcend industries and borders.”',
+    '"A Swiss doctoral education reflects a commitment to quality, international knowledge, and strong professional values across industries."',
 };
 
 export const DUNSTER_COMPARISON = {
-  eyebrow: 'The Swiss private model',
-  title: 'The Dunster Difference',
+  eyebrow: 'THE SWISS LEARNING ADVANTAGE',
+  title: 'The Dunster Experience',
   subtitle:
-    'Understanding why senior executives increasingly choose private Swiss business schools over traditional public institutions.',
-  publicTitle: 'Public University',
-  dunsterTitle: 'Dunster Business School',
+    'Explore a different way to pursue doctoral studies at Dunster Business School. Discover an approach that connects business knowledge, professional experience, research, and flexible learning.',
+  publicTitle: 'TRADITIONAL UNIVERSITY',
+  dunsterTitle: 'DUNSTER BUSINESS SCHOOL',
   rows: [
     {
-      aspect: 'Class Size',
-      publicVal: 'Large cohorts — limited individual attention',
-      dunsterVal: 'Small cohorts — direct supervisor relationship from day one',
+      aspect: 'Learning Groups',
+      publicAspect: 'LEARNING GROUPS',
+      publicVal:
+        'Larger groups can mean fewer opportunities for personal academic attention.',
+      dunsterAspect: 'PERSONAL ATTENTION',
+      dunsterVal:
+        'A focused study environment with academic support for individual learning needs.',
     },
     {
-      aspect: 'Industry Exposure',
-      publicVal: 'Primarily academic faculty — limited current industry practice',
-      dunsterVal: 'Faculty who combine teaching with active professional roles',
+      aspect: 'Business Connections',
+      publicAspect: 'BUSINESS CONNECTIONS',
+      publicVal:
+        'The learning experience may focus more on academic subjects than current business practices.',
+      dunsterAspect: 'PROFESSIONAL INSIGHT',
+      dunsterVal:
+        'Explore management and business topics through practical professional perspectives.',
     },
     {
-      aspect: 'Research Model',
-      publicVal: 'Theoretical focus — contribution to academic literature',
-      dunsterVal: 'Applied research — findings directly relevant to your organisation',
+      aspect: 'Research Focus',
+      publicAspect: 'RESEARCH FOCUS',
+      publicVal:
+        'Studies often explore academic concepts and contribute to wider research knowledge.',
+      dunsterAspect: 'APPLIED RESEARCH',
+      dunsterVal:
+        'Develop research around business challenges, organisational needs, and practical questions.',
     },
     {
-      aspect: 'Faculty Access',
-      publicVal: 'Structured timetables — limited direct access',
-      dunsterVal: 'Personal supervisor relationship — regular one-to-one engagement',
+      aspect: 'Academic Guidance',
+      publicAspect: 'ACADEMIC GUIDANCE',
+      publicVal:
+        'Access to teachers and research support may depend on scheduled academic sessions.',
+      dunsterAspect: 'RESEARCH SUPPORT',
+      dunsterVal:
+        'Receive academic guidance while planning and developing your doctoral research.',
     },
     {
-      aspect: 'Professional Relevance',
-      publicVal: 'Academic publishing emphasis over applied outcomes',
-      dunsterVal: 'Designed for executives — research informs real leadership decisions',
+      aspect: 'Career Application',
+      publicAspect: 'CAREER APPLICATION',
+      publicVal:
+        'Some research topics may have limited connection with everyday business decisions.',
+      dunsterAspect: 'BUSINESS APPLICATION',
+      dunsterVal:
+        'Connect your research interests with leadership, management, and workplace decisions.',
     },
     {
-      aspect: 'Flexibility',
-      publicVal: 'Residency and attendance requirements typical',
-      dunsterVal: 'Fully online — no career interruption required',
+      aspect: 'Flexible Learning',
+      publicAspect: 'FLEXIBLE LEARNING',
+      publicVal:
+        'Fixed classes and campus attendance can be difficult to manage alongside a full-time career.',
+      dunsterAspect: 'ONLINE STUDY OPTIONS',
+      dunsterVal:
+        'Explore online study arrangements that can help you manage learning alongside your professional life.',
     },
   ],
   autonomyNote:
-    'Dunster Business School operates under institutional autonomy and is not bound by the Swiss Higher Education Act (HEdA), enabling it to offer internationally accredited doctoral programmes independently.',
-  aboutEyebrow: 'About Dunster',
-  aboutTitle: 'A Swiss Institution Built for Executive Ambition',
+    'Dunster Business School connects doctoral learning with professional experience, helping executives explore business research and develop a wider understanding of management.',
+  aboutEyebrow: 'ABOUT DUNSTER',
+  aboutTitle: 'A Swiss Business School for Global Professionals',
   aboutParagraphs: [
-    "Dunster Business School is a private higher education institution incorporated in Switzerland (ID: CHE-206.619.191), headquartered in Zug — Switzerland's premier business canton and home to some of the world's most admired multinational companies.",
-    'The school focuses exclusively on business administration, leadership, and applied management research. This singular focus produces graduates with deep functional expertise rather than broad academic generalism — a distinction employers and boards recognise immediately.',
-    'Learners come from across the UAE, Saudi Arabia, Qatar, Mauritius, India, and beyond — building an international cohort that reflects the reality of global executive careers. Faculty combine academic credentials with active industry engagement, ensuring every research interaction is grounded in current professional practice.',
+    'Dunster Business School is a Swiss higher education institution based in Zug, Switzerland. The school focuses on business administration, leadership, and applied management research, supporting professionals who want to strengthen their knowledge and grow in their careers.',
+    'With an approach that connects academic learning with practical business perspectives, Dunster Business School encourages students to explore real organisational challenges, develop leadership skills, and understand modern management practices.',
+    'The school welcomes learners from different countries and professional backgrounds, creating an international learning environment where students can share ideas, gain new perspectives, and build a broader understanding of global business.',
   ],
   aboutStats: [
     { value: 'CHE-206', label: 'Swiss Registered' },
@@ -125,242 +149,340 @@ export const DUNSTER_COMPARISON = {
 };
 
 export const DUNSTER_ADVANTAGES = {
-  eyebrow: 'Programme advantages',
-  title: 'Why Professionals Choose Dunster',
-  subtitle: 'Six reasons senior leaders select a Swiss DBA over other doctoral pathways',
+  eyebrow: 'THE SWISS DBA ADVANTAGE',
+  title: 'Why Professionals Choose Dunster Business School',
+  subtitle:
+    'Take your business experience to the next level with a DBA from Dunster Business School in Switzerland. Develop advanced management knowledge, explore meaningful business research, and gain a wider understanding of international business while continuing your professional journey.',
   cards: [
     {
-      id: 'swiss-standards',
+      id: 'swiss-environment',
       icon: 'target',
-      title: 'Swiss Education Standards',
+      title: 'Swiss Academic Environment',
       description:
-        'Swiss private business schools are internationally benchmarked, applying quality standards that command global credibility.',
+        'Study in Zug, Switzerland, and experience an international academic environment shaped by Swiss education values and professional learning standards.',
     },
     {
-      id: 'applied-research',
+      id: 'practical-research',
       icon: 'bolt',
-      title: 'Applied Research Model',
+      title: 'Practical Business Research',
       description:
-        'Research is designed to solve real organisational challenges — generating IP and strategic insight your business can use.',
+        'Explore real organisational challenges through doctoral research. Connect academic knowledge with business ideas that can support better decisions and growth.',
     },
     {
-      id: 'executive-delivery',
+      id: 'flexible-learning',
       icon: 'users',
-      title: 'Executive-Friendly Delivery',
+      title: 'Flexible Learning Structure',
       description:
-        'Fully online, part-time structure ensures zero career interruption. Your leadership role continues uninterrupted.',
+        'The online and part-time study format is designed to help working professionals manage their education alongside their careers and personal commitments.',
     },
     {
-      id: 'global-network',
+      id: 'learning-community',
       icon: 'globe',
-      title: 'Global Professional Network',
+      title: 'International Learning Community',
       description:
-        'Cohorts drawn from 18+ countries across the Gulf, South Asia, Africa, and Europe create genuine global peer relationships.',
+        'Connect with professionals from different countries and industries. Exchange ideas, understand global business perspectives, and build valuable professional relationships.',
     },
     {
-      id: 'industry-faculty',
+      id: 'research-guidance',
       icon: 'book',
-      title: 'Industry-Focused Faculty',
+      title: 'Academic and Research Guidance',
       description:
-        'Supervisors and faculty bring both academic expertise and active executive experience — research stays close to practice.',
+        'Get guidance throughout your doctoral journey, from developing a research topic to organising your work and progressing with your DBA studies.',
     },
     {
-      id: 'intl-recognition',
+      id: 'global-perspective',
       icon: 'target',
-      title: 'International Recognition',
+      title: 'Professional and Global Perspective',
       description:
-        'QS 4-Star, EAHEA, QAHE, and ACBSP candidacy ensure your credential is verifiable across jurisdictions and sectors.',
+        'Explore business strategy, leadership, and management from an international perspective. Build knowledge that can support your professional development and future leadership goals.',
     },
   ],
 };
 
 export const DUNSTER_QUALITY = {
-  eyebrow: 'Accreditation & recognition',
-  title: 'Recognition & Academic Standing',
+  eyebrow: 'GLOBAL ACADEMIC RECOGNITION',
+  title: 'International Quality and Academic Connections',
   subtitle:
-    'A tiered framework of international quality assurance that validates your Dunster credential across industries and borders',
-  flagshipTitle: 'Flagship Recognition',
+    'Based in Zug, Switzerland, Dunster Business School maintains a range of international education connections, quality recognitions, and professional memberships. These associations reflect its engagement with the wider academic and business education community.',
+  flagshipTitle: 'QUALITY RECOGNITION',
   flagship: [
     {
       id: 'qs-4',
       name: 'QS 4-Star Rating',
       description:
-        'Awarded by Quacquarelli Symonds — one of the most prestigious global university rating systems, recognising teaching quality, employability, and internationalisation.',
+        'Quacquarelli Symonds (QS) evaluates higher education institutions across areas such as teaching, employability, and international outlook. Dunster lists a 4-Star rating under this system.',
     },
     {
       id: 'eahea',
-      name: 'EAHEA Accreditation',
+      name: 'EAHEA Recognition',
       description:
-        'European Association for Higher Education Advancement — full institutional accreditation and quality certification affirming Dunster meets the highest European academic standards.',
+        "The European Association for Higher Education Advancement (EAHEA) is associated with quality development in higher education. Its recognition is included among Dunster's listed academic credentials.",
     },
     {
       id: 'qahe',
-      name: 'QAHE Accreditation',
+      name: 'QAHE Recognition',
       description:
-        'Full accreditation from the International Association for Quality Assurance in Pre-Tertiary & Higher Education — globally recognised across universities, online institutions, and professional bodies.',
+        'The International Association for Quality Assurance in Pre-Tertiary & Higher Education (QAHE) works with educational institutions on quality assurance and academic improvement. Dunster lists this association as part of its international connections.',
     },
   ],
-  candidacyTitle: 'Candidacy & Membership',
+  candidacyTitle: 'BUSINESS EDUCATION NETWORKS',
   candidacy: [
     {
       id: 'acbsp',
-      name: 'ACBSP Candidate for Accreditation',
+      name: 'ACBSP Accreditation Candidacy',
       description:
-        'Recognised candidacy from the Accreditation Council for Business Schools and Programs — a globally respected body for business degree programmes at all levels, from associate to doctoral.',
+        'The Accreditation Council for Business Schools and Programs (ACBSP) promotes quality and continuous improvement in business education. Dunster Business School lists its candidacy with this organisation.',
     },
     {
       id: 'aacsb',
-      name: 'AACSB Business Education Alliance Member',
+      name: 'AACSB Alliance Membership',
       description:
-        "Association to Advance Collegiate Schools of Business — the gold standard in business school accreditation, reflecting Dunster's commitment to research, faculty quality, and student outcomes.",
+        "The Association to Advance Collegiate Schools of Business (AACSB) connects business schools and education leaders worldwide. Dunster's reported alliance membership links it with this international network.",
     },
   ],
-  frameworkEyebrow: 'What accreditation means for you',
-  frameworkTitle: 'Global Quality Framework',
+  otherTitle: 'OTHER INTERNATIONAL AFFILIATIONS',
+  otherAffiliations: [
+    {
+      id: 'aroqa',
+      name: 'AROQA',
+      description:
+        'The Arab Organisation for Quality Assurance in Education (AROQA) works to encourage educational quality and improvement across the Arab region. Listed through a reported QAHE affiliation.',
+    },
+    {
+      id: 'conies',
+      name: 'CONIES – Austria',
+      description:
+        'The Council on International Higher Education Supervision (CONIES) is listed as an institutional membership connected with Dunster Business School.',
+    },
+    {
+      id: 'ace-indonesia',
+      name: 'ACE Indonesia',
+      description:
+        "The Accreditation Council for Education (ACE) is included among the school's reported education-related connections through QAHE.",
+    },
+    {
+      id: 'tcodl-india',
+      name: 'TCODL – India',
+      description:
+        'The Tamilnadu Council for Open and Distance Learning (TCODL) is listed through a reported memorandum of understanding with QAHE.',
+    },
+    {
+      id: 'ieb',
+      name: 'International Education Board',
+      description:
+        'This connection is listed through QAHE and is associated with the Asia-Pacific Quality Network.',
+    },
+    {
+      id: 'ukaf',
+      name: 'UKAF – CB-035',
+      description:
+        'The UK Akkreditering Forum (UKAF) reference is listed in connection with accreditation for ISO certification bodies.',
+    },
+    {
+      id: 'ukcert',
+      name: 'UKcert',
+      description:
+        'UKcert is described as an independent certification body based in the United Kingdom, associated with standards assessment and compliance.',
+    },
+    {
+      id: 'dun-bradstreet',
+      name: 'Dun & Bradstreet',
+      description:
+        'Dun & Bradstreet (D&B) provides business information, company data, and business identity services used by organisations worldwide.',
+    },
+  ],
+  frameworkEyebrow: 'UNDERSTANDING ACADEMIC RECOGNITION',
+  frameworkTitle: 'How International Quality Recognition Matters',
   frameworkSubtitle:
-    'Each accreditation body serves a distinct purpose in validating your academic and professional investment',
+    "Different organisations review education providers in different ways. Their ratings, quality reviews, and memberships can offer useful information about an institution's academic approach. Understanding these differences can help you make a more informed choice about your DBA at Dunster Business School in Switzerland.",
   frameworkCards: [
     {
       id: 'fw-eahea',
       badge: 'EAHEA',
-      title: 'European Academic Standards',
+      title: 'EAHEA – European Education Quality',
       description:
-        'Validates your curriculum meets European higher education benchmarks — recognised by employers and institutions across Europe and beyond.',
+        "The European Association for Higher Education Advancement (EAHEA) focuses on the development of higher education quality. Its recognition may provide information about an institution's approach to academic standards and improvement.",
     },
     {
       id: 'fw-qahe',
       badge: 'QAHE',
-      title: 'Global Quality Assurance',
+      title: 'QAHE – International Quality Review',
       description:
-        'Ensures your institution undergoes rigorous external review on governance, academic rigour, faculty standards, and student outcomes.',
+        'The International Association for Quality Assurance in Pre-Tertiary & Higher Education (QAHE) works with education providers on quality assurance. Its review framework may consider areas such as academic processes, institutional management, and student support.',
     },
     {
       id: 'fw-acbsp',
       badge: 'ACBSP',
-      title: 'Business Education Excellence',
+      title: 'ACBSP – Business Education Standards',
       description:
-        'Signals that the business programme meets specialised standards for business schools — recognised by over 1,100 member campuses worldwide.',
+        'The Accreditation Council for Business Schools and Programs (ACBSP) focuses on the quality of business education. Its framework considers teaching, learning, and continuous improvement in business programmes.',
     },
     {
       id: 'fw-qs',
       badge: 'QS Stars',
-      title: 'Employer Visibility',
+      title: 'QS Stars – International Institution Rating',
       description:
-        'QS ratings are the first thing employers and academic institutions check. A 4-Star rating positions Dunster alongside respected global institutions.',
+        "Quacquarelli Symonds (QS) uses a star-rating system to assess selected areas of higher education. A 4-Star result can help visitors understand an institution's performance in the categories covered by its rating.",
     },
   ],
-  ecosystemEyebrow: 'Professional affiliations',
-  ecosystemTitle: 'Industry & Professional Ecosystem',
+  ecosystemEyebrow: 'PROFESSIONAL NETWORK & INDUSTRY LINKS',
+  ecosystemTitle: 'Connecting Business Education with Industry',
   ecosystemSubtitle:
-    "Dunster's professional affiliations extend your credential beyond academia into the industries that matter most to executives",
+    'Business knowledge becomes more useful when it connects with professional standards and industry practices. Dunster Business School highlights its links with organisations across finance, technology, project management, and human resources to show the wider professional areas connected with its academic environment.',
   affiliations: [
     {
       id: 'acca',
       code: 'ACCA',
       name: 'Association of Chartered Certified Accountants',
+      title: 'Finance and Accounting Standards',
       description:
-        'Silver Learning Partner status. ACCA alignment adds financial governance depth to research in leadership and strategy.',
+        'ACCA is an international professional accounting body. Its reported Silver Learning Partner status connects with financial education, accounting knowledge, and responsible business management.',
     },
     {
       id: 'aws',
       code: 'AWS',
       name: 'Amazon Web Services',
+      title: 'Cloud Computing and Digital Skills',
       description:
-        'Cloud and digital infrastructure credentials. Strengthens the relevance of research in digital transformation and technology management.',
+        'Amazon Web Services provides cloud technology and digital infrastructure services. Its professional learning ecosystem is relevant to research into technology adoption and digital business development.',
     },
     {
       id: 'pmi',
       code: 'PMI',
       name: 'Project Management Institute',
+      title: 'Project and Change Management',
       description:
-        'Global project management standards. Adds structure and methodology rigour to applied research in operations and change management.',
+        'The Project Management Institute develops professional resources and standards for project management. Its work connects with research on business operations, planning, and organisational change.',
     },
     {
       id: 'comptia',
       code: 'CompTIA',
       name: 'Computing Technology Industry Association',
+      title: 'Technology and IT Knowledge',
       description:
-        'Technology industry validation. Grounds IT-related research in globally recognised professional standards.',
+        'CompTIA supports professional development in information technology. Its certifications and learning resources cover areas such as IT operations, cybersecurity, and technology management.',
     },
     {
       id: 'hrci',
       code: 'HRCI',
       name: 'Human Resource Certification Institute',
+      title: 'Human Resources and People Development',
       description:
-        'HR excellence framework. Strengthens research into talent, people strategy, and organisational behaviour with professional credibility.',
+        'HRCI offers professional HR certifications and development resources. Its work relates to talent management, employee development, workplace practices, and organisational leadership.',
     },
   ],
 };
 
 export const DUNSTER_SPECIALISATIONS = {
-  eyebrow: 'Research specialisations',
-  title: 'Doctoral Research Areas',
+  eyebrow: 'EXPLORE YOUR RESEARCH OPTIONS',
+  title: 'Explore Business Research Areas for Your DBA',
   subtitle:
-    'Choose a specialisation that connects your professional experience with original academic contribution',
+    'Choose a research topic that matches your professional background and future goals. The DBA programme at Dunster Business School gives experienced professionals the opportunity to study business challenges, explore new ideas, and develop useful knowledge through independent research.',
   items: [
-    'Leadership & Executive Strategy',
-    'Business Strategy & Competitive Advantage',
-    'Innovation & Technology Management',
-    'Entrepreneurship & Venture Creation',
-    'Digital Transformation',
-    'Global & Cross-Cultural Management',
-    'Operations & Supply Chain',
-    'Organisational Development',
+    {
+      id: 'leadership-strategic-mgmt',
+      title: 'Leadership and Strategic Management',
+      description:
+        'Study how business leaders guide teams, manage change, and make important decisions to support long-term organisational success.',
+    },
+    {
+      id: 'corporate-strategy-growth',
+      title: 'Corporate Strategy and Market Growth',
+      description:
+        'Explore how companies plan for growth, respond to competitors, and build strong positions in changing markets.',
+    },
+    {
+      id: 'technology-innovation',
+      title: 'Technology and Business Innovation',
+      description:
+        'Research how new technologies, creative ideas, and modern tools influence business performance and management practices.',
+    },
+    {
+      id: 'entrepreneurship-new-business',
+      title: 'Entrepreneurship and New Business Development',
+      description:
+        'Examine how new businesses are planned, developed, and managed. Explore business opportunities, startup challenges, and sustainable growth.',
+    },
+    {
+      id: 'digital-transformation',
+      title: 'Digital Business Transformation',
+      description:
+        'Understand how digital tools, automation, and changing customer needs are shaping business operations and future strategies.',
+    },
+    {
+      id: 'international-cultural-mgmt',
+      title: 'International Business and Cultural Management',
+      description:
+        'Explore how organisations work across countries, manage cultural differences, and develop effective international business relationships.',
+    },
+    {
+      id: 'operations-supply-chain',
+      title: 'Operations and Supply Chain Management',
+      description:
+        'Study how businesses manage resources, improve daily processes, and build efficient supply networks to meet customer needs.',
+    },
+    {
+      id: 'organisational-growth',
+      title: 'Organisational Growth and Development',
+      description:
+        'Research workplace culture, employee development, organisational change, and methods that help businesses improve over time.',
+    },
   ],
 };
 
 export const DUNSTER_JOURNEY = {
-  eyebrow: 'From application to graduation',
-  title: 'Your Doctoral Journey',
-  subtitle: 'A clear, supported pathway from application to the award of your DBA',
+  eyebrow: 'YOUR PATH TO A DBA',
+  title: 'Your Journey Towards a Doctoral Degree',
+  subtitle:
+    'Starting a DBA is an important step in your professional journey. At Dunster Business School, each stage helps you move forward with your research, from the first application to the final assessment and degree award.',
   steps: [
     {
       step: '01',
       tone: 'blue',
       eyebrow: 'STEP 01',
-      title: 'Application & Eligibility',
+      title: 'Submit Your Application',
       description:
-        'Submit your profile, academic background, and professional experience. Initial assessment within 5 business days.',
+        'Share your educational details, work experience, and professional profile. The admissions team reviews your information to check whether you meet the entry requirements.',
     },
     {
       step: '02',
       tone: 'purple',
       eyebrow: 'STEP 02',
-      title: 'Research Proposal',
+      title: 'Prepare Your Research Plan',
       description:
-        'Develop a doctoral research proposal with guidance from our admissions faculty. Refine your research question and scope.',
+        'Choose a business topic that matches your experience and interests. Develop an initial research proposal that explains the subject you want to study.',
     },
     {
       step: '03',
       tone: 'cyan',
       eyebrow: 'STEP 03',
-      title: 'Supervisor Allocation',
+      title: 'Academic Supervisor Assignment',
       description:
-        'Matched with a specialist supervisor aligned to your research domain and professional background.',
+        'Where applicable, a suitable research supervisor is assigned based on your chosen subject and academic requirements.',
     },
     {
       step: '04',
       tone: 'green',
       eyebrow: 'STEP 04',
-      title: 'Research Development',
+      title: 'Begin Your Doctoral Research',
       description:
-        'Conduct literature review, finalise methodology, and begin primary research under regular supervision.',
+        'Study relevant academic sources, select your research methods, and collect information for your chosen topic with appropriate academic guidance.',
     },
     {
       step: '05',
       tone: 'blue',
       eyebrow: 'STEP 05',
-      title: 'Dissertation Writing',
+      title: 'Develop Your Dissertation',
       description:
-        'Draft, review, and refine your doctoral dissertation — typically 60,000–80,000 words of original scholarship.',
+        'Organise your research findings and prepare your dissertation. Improve your work through feedback, revisions, and academic review.',
     },
     {
       step: '06',
       tone: 'purple',
       eyebrow: 'STEP 06',
-      title: 'Evaluation & Viva Voce',
+      title: 'Complete the Final Assessment',
       description:
-        'External examiners assess your dissertation. Present and defend your research findings.',
+        'Your completed research goes through the required evaluation process. You may also need to present and explain your findings during a doctoral viva or oral examination, as applicable.',
     },
     {
       step: '07',
@@ -368,97 +490,83 @@ export const DUNSTER_JOURNEY = {
       eyebrow: 'STEP 07',
       badge: 'Graduation',
       featured: true,
-      title: 'Graduation & Award',
+      title: 'Receive Your DBA Award',
       description:
-        'Receive your Doctor of Business Administration from Dunster Business School, Switzerland.',
+        'After successfully completing all academic requirements, you become eligible for the Doctor of Business Administration award from Dunster Business School, Switzerland.',
     },
   ],
 };
 
 export const DUNSTER_CANDIDATES = {
-  eyebrow: 'Ideal candidates',
-  title: 'Who This Programme Is For',
+  eyebrow: 'IS THE DBA RIGHT FOR YOU?',
+  title: 'Who Can Benefit from a DBA?',
   subtitle:
-    'The Dunster DBA is built for professionals who have earned their position and are ready to formalise their expertise at the highest academic level',
+    'The Doctor of Business Administration at Dunster Business School is designed for experienced professionals who want to build on their knowledge, explore business research, and take their careers in a new direction.',
   tabs: [
     {
-      id: 'corporate-leaders',
-      label: 'Corporate leaders',
+      id: 'corporate-leadership',
+      label: 'Corporate Leadership',
       cards: [
         {
           id: 'ceo',
           icon: 'building',
-          title: 'Chief Executive Officer',
+          title: 'Chief Executive Officer (CEO)',
           description:
-            'Gain academic credibility to accompany executive authority — board, advisory, and academic leadership',
+            'Strengthen your understanding of business strategy and leadership. Explore research that can support important decisions, board-level responsibilities, and future business goals.',
         },
         {
           id: 'director-vp',
           icon: 'trend',
-          title: 'Director / VP',
+          title: 'Director or Vice President',
           description:
-            'Position yourself for the next career level with doctoral-level strategic research capability',
+            'Build deeper knowledge of organisational planning and strategic management. Use research to prepare for wider leadership responsibilities.',
         },
         {
-          id: 'senior-manager',
+          id: 'senior-management',
           icon: 'chart',
-          title: 'Senior Manager',
+          title: 'Senior Management Professional',
           description:
-            'Develop research skills that transform management decisions into evidence-based, publishable insights',
+            'Develop a research-based approach to workplace challenges. Turn your management experience into useful insights for better business decisions.',
         },
       ],
     },
     {
-      id: 'entrepreneurs',
-      label: 'Entrepreneurs & consultants',
+      id: 'entrepreneurs-consultants',
+      label: 'Entrepreneurs & Consultants',
       cards: [
         {
-          id: 'founders',
+          id: 'business-owner-founder',
           icon: 'building',
-          title: 'Founders & Managing Partners',
+          title: 'Business Owner or Founder',
           description:
-            'Turn decades of venture building and strategic leadership into a formal Swiss doctoral qualification.',
+            'Explore the ideas behind your business journey through structured research. Study business growth, innovation, and the challenges of building an organisation.',
         },
         {
-          id: 'strategy-consultants',
+          id: 'management-consultant',
           icon: 'users',
-          title: 'Principal Consultants',
+          title: 'Management Consultant',
           description:
-            'Command higher advisory trust and publish proprietary frameworks backed by applied doctoral research.',
-        },
-        {
-          id: 'board-advisors',
-          icon: 'shield',
-          title: 'Independent Board Advisors',
-          description:
-            'Reinforce corporate governance and board-level credibility with an internationally accredited DBA.',
+            'Add advanced research skills to your consulting experience. Develop fresh business insights and strengthen your ability to guide organisations.',
         },
       ],
     },
     {
-      id: 'academic-public',
-      label: 'Academic & public sector',
+      id: 'academic-public-service',
+      label: 'Academic & Public Service',
       cards: [
         {
-          id: 'faculty',
+          id: 'academic-education-pro',
           icon: 'cap',
-          title: 'Business School Faculty',
+          title: 'Academic and Education Professional',
           description:
-            'Qualify for senior lecturer, professorial, and research director roles in global higher education.',
+            'Expand your research knowledge and explore opportunities in academic development, teaching, and higher education leadership.',
         },
         {
-          id: 'policy-leads',
+          id: 'government-public-sector',
           icon: 'shield',
-          title: 'Public Sector & Policy Executives',
+          title: 'Government and Public Sector Professional',
           description:
-            'Lead institutional transformation and evidence-based policy design at national and international levels.',
-        },
-        {
-          id: 'research-directors',
-          icon: 'cpu',
-          title: 'Institutional Research Leads',
-          description:
-            'Direct cross-border applied management studies and collaborate with European academic networks.',
+            'Study public management, policy planning, and organisational improvement. Use research methods to understand complex challenges in public services.',
         },
       ],
     },
@@ -466,54 +574,55 @@ export const DUNSTER_CANDIDATES = {
 };
 
 export const DUNSTER_OUTCOMES = {
-  eyebrow: 'After your DBA',
-  title: 'Graduate Outcomes',
+  eyebrow: 'AFTER YOUR DBA',
+  title: 'Where Your DBA Can Take You',
   subtitle:
-    'What a Dunster DBA enables — in professional, academic, and thought leadership terms',
+    'A Doctor of Business Administration from Dunster Business School can help you build on your professional experience. Develop stronger research skills, share your knowledge, and explore new opportunities in business, education, and leadership.',
   cards: [
     {
-      id: 'thought-leadership',
-      title: 'Thought Leadership',
+      id: 'share-knowledge',
+      title: 'Share Your Business Knowledge',
       description:
-        'Publish research, speak at conferences, and become the recognised authority in your professional domain.',
+        'Present your ideas at industry events, contribute to business discussions, and share research that brings fresh thinking to your field.',
     },
     {
-      id: 'academic-advancement',
-      title: 'Academic Advancement',
+      id: 'academic-opportunities',
+      title: 'Explore Academic Opportunities',
       description:
-        'Qualify for faculty, professorial, and research director positions at business schools globally.',
+        'Build your research and teaching profile for potential opportunities in higher education, business schools, and academic research.',
     },
     {
-      id: 'consulting-authority',
-      title: 'Consulting Authority',
+      id: 'consulting-profile',
+      title: 'Grow Your Consulting Profile',
       description:
-        'Command premium advisory engagements backed by doctoral research and a Swiss academic credential.',
+        'Use your doctoral research and professional experience to offer informed advice and help organisations solve business challenges.',
     },
     {
-      id: 'board-credibility',
-      title: 'Board-Level Credibility',
+      id: 'leadership-profile',
+      title: 'Strengthen Your Leadership Profile',
       description:
-        'The DBA is increasingly a prerequisite for board advisory positions, especially in regulated industries.',
+        'Develop a deeper understanding of business strategy, governance, and decision-making to support your growth in senior leadership roles.',
     },
     {
-      id: 'research-capability',
-      title: 'Research Capability',
+      id: 'research-skills',
+      title: 'Build Advanced Research Skills',
       description:
-        'Design and execute applied research that drives strategy, policy, or product decisions at the highest level.',
+        'Learn to study complex business problems, understand useful data, and develop research-based ideas for better organisational decisions.',
     },
     {
-      id: 'career-transformation',
-      title: 'Career Transformation',
+      id: 'career-directions',
+      title: 'Discover New Career Directions',
       description:
-        'Open pathways to roles, institutions, and markets that are simply inaccessible without doctoral standing.',
+        'Add a doctoral qualification to your professional background and explore opportunities across business, consulting, education, and research.',
     },
   ],
 };
 
 export const DUNSTER_ALUMNI = {
-  eyebrow: 'Alumni voices',
-  title: 'What Dunster Graduates Say',
-  subtitle: 'Senior professionals who transformed their careers through Swiss doctoral education',
+  eyebrow: 'LIFE AFTER THE DBA',
+  title: 'Experiences from Our DBA Graduates',
+  subtitle:
+    'Every professional has a different story to share. Explore how doctoral learning, business research, and international exposure can contribute to professional growth and new career perspectives.',
   cards: [
     {
       id: 'ronald-gharib',
@@ -521,7 +630,7 @@ export const DUNSTER_ALUMNI = {
       initials: 'RG',
       role: 'Executive Director, Middle East',
       quote:
-        'The Swiss credential opened doors that no other doctoral programme could have. My research directly shaped board-level strategy within my first year post-graduation.',
+        'My Swiss doctoral qualification helped me access new professional opportunities. The research I completed also played an important role in shaping strategic decisions at board level.',
     },
     {
       id: 'musaab-abdelrahman',
@@ -529,7 +638,7 @@ export const DUNSTER_ALUMNI = {
       initials: 'MA',
       role: 'Senior Research Lead, Gulf Region',
       quote:
-        "Dunster's applied research model meant my dissertation was immediately relevant. The supervision was rigorous yet attuned to the realities of professional life.",
+        'The DBA research approach helped me connect my studies with real business needs. The academic guidance was strong while still allowing me to balance my professional responsibilities.',
     },
     {
       id: 'inam-khan',
@@ -537,7 +646,7 @@ export const DUNSTER_ALUMNI = {
       initials: 'IK',
       role: 'Director of Operations, South Asia',
       quote:
-        "The private school model gave me direct access to supervisors who understood my industry. I wouldn't have achieved this depth with a traditional public university.",
+        'Having access to academic supervisors who understood my professional field made a real difference. Their guidance helped me explore my subject in greater depth.',
     },
     {
       id: 'laksh-narayanan',
@@ -545,7 +654,7 @@ export const DUNSTER_ALUMNI = {
       initials: 'LN',
       role: 'Business Strategy Consultant, India',
       quote:
-        'The QS 4-Star rating was the deciding factor. When clients see a Swiss credential backed by QS recognition, conversations about authority change immediately.',
+        'The international recognition associated with my Swiss qualification added value to my professional profile. It also helped me build greater confidence when discussing business strategy with clients.',
     },
     {
       id: 'james-mildenhall',
@@ -553,7 +662,7 @@ export const DUNSTER_ALUMNI = {
       initials: 'JM',
       role: 'Managing Director, Europe',
       quote:
-        "Combining a senior leadership role with doctoral research was only possible because of Dunster's flexible model. Switzerland gave my credential global weight.",
+        'The flexible study approach helped me continue my leadership responsibilities while working towards my doctorate. My Swiss academic experience also added an international dimension to my profile.',
     },
     {
       id: 'samer-haddad',
@@ -561,26 +670,28 @@ export const DUNSTER_ALUMNI = {
       initials: 'SH',
       role: 'CEO, MENA Region',
       quote:
-        'The international cohort was unexpectedly valuable. The network I built across the UAE, India, and Europe continues to drive business and academic collaboration.',
+        'Studying alongside professionals from different countries gave me valuable new perspectives. The connections I made continue to support collaboration across business and academic communities.',
     },
   ],
 };
 
 export const DUNSTER_CREDENTIALS = {
-  eyebrow: 'Credentials',
-  title: 'Your Doctoral Achievement',
+  eyebrow: 'YOUR DBA COMPLETION',
+  title: 'What You Receive After Completing Your DBA',
   subtitle:
-    'A comprehensive doctorate package recognised globally for executive advancement and professional credibility.',
+    "Completing a Doctor of Business Administration is an important academic achievement. Your programme completion may include degree documents, research records, and access to the graduate community, subject to the institution's academic requirements.",
   certificate: {
     certNo: 'Registry ID : CHE-206.619.191',
     date: 'Zug, Switzerland',
     university: 'Dunster Business School',
     certificateImage: '/certificates/dunster-dba.png',
-    certificateAlt: 'Dunster Business School Doctorate of Business Administration sample certificate',
+    certificateAlt:
+      'Dunster Business School Doctorate of Business Administration sample certificate',
     location: 'Canton of Zug, Switzerland',
     recipient: 'Executive Scholar',
     degree: 'Doctor of Business Administration',
-    conferralLine: 'with all the rights, honors and privileges thereunto pertaining.',
+    conferralLine:
+      'with all the rights, honors and privileges thereunto pertaining.',
     dateLine: 'Awarded in Zug, Switzerland under institutional autonomy',
     leftSignatory: 'PRESIDENT OF THE SCHOOL',
     rightSignatory: 'DEAN OF DOCTORAL STUDIES',
@@ -588,86 +699,130 @@ export const DUNSTER_CREDENTIALS = {
     caption: 'Official Dunster Business School DBA Certificate',
   },
   items: [
-    'Doctor of Business Administration Degree',
-    'Academic Transcript',
-    'Dissertation Completion',
-    'Doctoral Research Record',
-    'Alumni Membership',
-    'Graduation Eligibility',
+    {
+      title: 'Doctoral Degree Certificate',
+      description:
+        'Receive your Doctor of Business Administration degree certificate after meeting the required academic and research standards.',
+    },
+    {
+      title: 'Official Academic Record',
+      description:
+        'Your academic transcript provides a record of your completed studies and the results recorded during the programme.',
+    },
+    {
+      title: 'Completed Dissertation',
+      description:
+        'Your final dissertation represents the research you have carried out on a selected business or management topic.',
+    },
+    {
+      title: 'Research Documentation',
+      description:
+        'Keep a record of your doctoral research work and academic progress as part of your programme documentation.',
+    },
+    {
+      title: 'Graduate Community Access',
+      description:
+        'Explore opportunities to stay connected with fellow graduates and build professional relationships through available alumni activities.',
+    },
+    {
+      title: 'Eligibility for Graduation',
+      description:
+        'Become eligible for graduation after successfully completing the programme and fulfilling all required academic formalities.',
+    },
   ],
+};
+
+export const DUNSTER_FAQS_META = {
+  eyebrow: 'HELP & GUIDANCE',
+  title: 'Questions About the DBA Programme',
+  subtitle:
+    'Thinking about pursuing a Doctor of Business Administration? Find answers to common questions about the programme, admission, research requirements, study options, and what to expect during your doctoral journey with HazelBridge.',
 };
 
 export const DUNSTER_FAQS = [
   {
-    id: 'degree',
-    question: 'What degree will I receive upon completion?',
+    id: 'degree-earned',
+    question: 'What qualification can I earn after completing the DBA?',
     answer:
-      'Upon successful completion of your dissertation and viva voce defence, you are awarded the Doctor of Business Administration (DBA) by Dunster Business School, Zug, Switzerland.',
+      'After successfully completing all academic and research requirements, candidates may receive the Doctor of Business Administration (DBA) degree awarded by HazelBridge, subject to its official degree-awarding arrangements.',
   },
   {
-    id: 'international-recognition',
-    question: 'Is the Dunster DBA recognised internationally?',
+    id: 'use-other-countries',
+    question: 'Can I use my DBA qualification in other countries?',
     answer:
-      'Yes. Dunster holds a QS 4-Star rating, full EAHEA and QAHE accreditations, ACBSP candidacy, and AACSB Business Education Alliance membership, supporting verification across global sectors.',
+      "The use and acceptance of a DBA qualification can depend on the country, employer, university, or professional organisation. Before enrolling, check the institution's legal status, awarding authority, and recognition details for the country where you plan to use your degree.",
   },
   {
-    id: 'swiss-private-model',
-    question: 'What is the Swiss private model and how does it differ from a state university?',
+    id: 'private-vs-public',
+    question: 'How does a private business school differ from a public university?',
     answer:
-      'Dunster operates under Swiss institutional autonomy outside the Swiss Higher Education Act (HEdA), offering small executive cohorts, applied organisational research, active practitioner faculty, and fully online flexibility.',
+      'A private business school operates under a different institutional structure from a public university. Its legal status, degree-awarding powers, academic oversight, and recognition arrangements depend on the relevant laws and regulations. Review these details carefully before choosing a doctoral programme.',
   },
   {
-    id: 'duration',
-    question: 'How long does the DBA take to complete?',
+    id: 'time-plan',
+    question: 'How much time should I plan for the DBA?',
     answer:
-      'The programme typically takes 18 to 36 months depending on your research pace, proposal readiness, and dissertation timeline.',
+      'The time needed to complete a DBA depends on the programme structure, research topic, and progress of your dissertation. HazelBridge should confirm the official study period, expected milestones, and any extension options before enrolment.',
   },
   {
-    id: 'while-working',
-    question: 'Can I complete the DBA while continuing to work?',
+    id: 'study-working-full-time',
+    question: 'Can I study for a DBA while working full-time?',
     answer:
-      'Yes. The delivery is 100% online / blended and part-time, engineered specifically for CEOs, directors, and senior managers who cannot pause their careers.',
+      "Many experienced professionals choose doctoral study while continuing their careers. A flexible study schedule can make this easier. Check HazelBridge's delivery format, supervision arrangements, meeting schedule, and attendance requirements to understand how the programme fits around your work.",
   },
   {
-    id: 'entry-requirements',
-    question: 'What are the entry requirements?',
+    id: 'qualifications-experience',
+    question: 'What qualifications and experience are needed to apply?',
     answer:
-      "Applicants generally hold a Master's degree (or equivalent) along with significant senior management or executive leadership experience. Profiles are evaluated holistically.",
+      'DBA applicants are generally expected to have a relevant postgraduate qualification and suitable professional experience. Exact entry criteria can vary. Contact HazelBridge to confirm the accepted qualifications, work experience requirements, and application documents.',
   },
   {
-    id: 'research-process',
-    question: 'What does the research process involve?',
+    id: 'during-research',
+    question: 'What will I need to do during my doctoral research?',
     answer:
-      'You progress from eligibility review and research proposal refinement to literature review, primary applied research, a 60,000–80,000 word dissertation, and an external viva voce defence.',
+      "The research journey usually begins with selecting a business topic and preparing a research proposal. Candidates then review existing studies, choose suitable research methods, collect and examine information, and prepare a dissertation. The final work is assessed under the institution's academic rules.",
   },
   {
-    id: 'dedicated-supervisor',
-    question: 'Will I have a dedicated supervisor?',
+    id: 'supervisor-guidance',
+    question: 'Will an academic supervisor guide my research?',
     answer:
-      'Yes. You are matched from day one with a specialist supervisor aligned to your research domain and industry background for regular 1-on-1 guidance.',
+      'Research guidance is an important part of doctoral study. Supervision arrangements may include help with choosing a topic, planning research, reviewing progress, and improving your dissertation. Ask HazelBridge about supervisor allocation, meeting frequency, and academic support before applying.',
   },
   {
-    id: 'gulf-recognition',
-    question: 'Is the DBA recognised in the Gulf region?',
+    id: 'gulf-region',
+    question: 'Can I use my DBA qualification in the Gulf region?',
     answer:
-      'Dunster has an active cohort across the UAE, Saudi Arabia, Qatar, and wider MENA region, where its QS 4-Star rating and European/international accreditations are widely valued in corporate and advisory contexts.',
+      'Acceptance of a foreign or private doctoral qualification in the Gulf region may vary between countries and organisations. Employers, government departments, and universities can have different requirements. Check the relevant local authority and employer requirements before making an enrolment decision.',
   },
   {
-    id: 'delivery-language',
-    question: 'What language is the programme delivered in?',
+    id: 'teaching-language',
+    question: 'Which language is used for teaching and research?',
     answer:
-      'The DBA programme is delivered in English for global executives.',
+      "The programme's teaching language determines how lectures, research guidance, assignments, and academic documents are handled. Confirm with HazelBridge whether all learning and assessment activities are conducted in English and whether any language requirements apply.",
   },
   {
     id: 'dba-vs-phd',
-    question: 'How is the DBA different from a PhD?',
+    question: 'What is the difference between a DBA and a PhD?',
     answer:
-      'Both are terminal doctoral degrees; while a PhD focuses primarily on theoretical contribution to academic literature, a DBA applies doctoral research rigour directly to real-world executive and organisational challenges.',
+      'A Doctor of Business Administration (DBA) usually focuses on business challenges and research that can be applied in professional settings. A Doctor of Philosophy (PhD) generally places greater emphasis on developing academic knowledge and theory. Both are doctoral-level qualifications, but their research aims and academic structures can differ.',
   },
   {
-    id: 'after-graduation',
-    question: 'What happens after I graduate?',
+    id: 'opportunities-after-dba',
+    question: 'What opportunities can follow the completion of a DBA?',
     answer:
-      'Graduates step into thought leadership, board advisory roles, senior consulting engagements, executive promotion, and business school teaching or research leadership.',
+      'A DBA can strengthen your knowledge of business research, management, and leadership. Depending on your experience and the recognition of your qualification, it may support further development in executive roles, consulting, academic work, research, and business advisory activities.',
   },
 ];
+
+export const DUNSTER_CLOSING_CTA = {
+  eyebrow: 'YOUR FUTURE STARTS HERE',
+  title: 'Take the Next Step in Your Business Career',
+  subtitle:
+    'Build on your professional experience with a Doctor of Business Administration. Explore new ideas, strengthen your business knowledge, and develop research skills with HazelBridge. Take the first step towards your academic and professional goals.',
+  primaryLabel: 'Apply Now',
+  primaryTarget: { page: 'contact', hash: '#consultation-form' },
+  secondaryLabel: 'Book a Consultation',
+  secondaryTarget: { page: 'contact', hash: '#consultation-form' },
+  thirdLabel: 'Download Programme Brochure',
+  thirdTarget: { page: 'contact', hash: '#consultation-form' },
+};

@@ -10,32 +10,36 @@ const CEREMONY_PHOTO =
 
 export const DUNSTER_HONORARY_DATA = {
   theme: 'gold',
-  metaPosition: 'above-banner',
   universityName: 'DUNSTER BUSINESS SCHOOL',
   universityShort: 'DBS',
   universityAccent: '#b91c1c',
   programmeBadge: 'QS 4-Star',
-  eyebrow: 'Dunster Business School · Zug, Switzerland',
-  title: 'Swiss Honorary Doctorate For Global Leaders',
+  locationText: 'Zug, Switzerland',
+  eyebrow: 'DUNSTER BUSINESS SCHOOL · ZUG, SWITZERLAND',
+  title: 'Swiss Honorary Doctorate for Distinguished Global Professionals',
   subtitle:
-    "Honorary recognition from Switzerland's QS 4-Star rated private business school — a prestigious award for executives, entrepreneurs, and professionals whose careers merit formal academic distinction.",
+    'Recognising outstanding professional journeys through an honorary distinction from Dunster Business School, Switzerland. Explore the nomination process and receive application guidance from HazelBridge.',
   primaryLabel: 'Apply Now',
   secondaryLabel: 'Download Brochure',
   thirdLabel: 'Speak With Advisor',
-  bannerImage: ZUG_SWISS_PHOTO,
-  bannerAlt: 'Swiss architectural business landscape in Zug, Switzerland',
-  meta: [
-    { label: 'Award', value: 'Honorary Doctorate' },
-    { label: 'Country', value: 'Switzerland' },
-    { label: 'Location', value: 'Zug' },
-    { label: 'Timeline', value: '3–6 Months' },
-    { label: 'Entry', value: 'By Nomination' },
-  ],
-  swissAdvantage: {
-    eyebrow: 'The Swiss Advantage',
-    title: 'Why A Swiss Honorary Doctorate Carries Global Weight',
+  awardOverview: {
+    eyebrow: 'AWARD INFORMATION',
+    title: 'An Overview of the Swiss Honorary Doctorate',
     subtitle:
-      'Switzerland has led the Global Innovation Index for over a decade. A Swiss academic credential signals precision, rigour, and international credibility.',
+      'Explore the main details of the honorary doctorate offered by Dunster Business School. HazelBridge can help interested professionals understand the nomination requirements and application steps.',
+    cards: [
+      { icon: 'ribbon', label: 'Award', value: 'Honorary Doctorate' },
+      { icon: 'globe', label: 'Country', value: 'Switzerland' },
+      { icon: 'pin', label: 'Location', value: 'Zug' },
+      { icon: 'calendar', label: 'Timeline', value: '3–6 Months' },
+      { icon: 'user', label: 'Entry', value: 'By Nomination' },
+    ],
+  },
+  swissAdvantage: {
+    eyebrow: 'THE SWISS ADVANTAGE',
+    title: 'What Makes Switzerland an Important Academic Destination?',
+    subtitle:
+      'Switzerland is known for its innovation, business environment, and international outlook. Its reputation creates an interesting setting for professional education and academic recognition. Here are some highlights connected with Dunster Business School.',
     cards: [
       {
         id: 'gii',
@@ -44,41 +48,43 @@ export const DUNSTER_HONORARY_DATA = {
         stat: '#1',
         label: 'Global Innovation Index',
         description:
-          'Switzerland leads the world in innovation — a benchmark that shapes how Swiss institutions are perceived globally.',
+          'Switzerland has maintained a leading position in global innovation, reflecting its strong research and development environment.',
       },
       {
         id: 'qs-rating',
         accent: 'blue',
         icon: 'ribbon',
-        stat: 'QS 4★',
+        stat: 'QS 4-Star',
         label: 'International Rating',
         description:
-          'Dunster holds a QS 4-Star rating — the same system used to rank universities like Oxford, Harvard, and INSEAD.',
+          'Dunster Business School holds a QS 4-Star rating, reflecting its position within the QS rating framework.',
       },
       {
-        id: 'zug-capital',
+        id: 'zug-location',
         accent: 'green',
         icon: 'building',
         stat: 'Zug',
-        label: 'Business Capital',
+        label: 'Swiss Business Location',
         description:
-          "Headquartered in Zug — home to some of the world's most respected multinational corporations and business leaders.",
+          'Based in Zug, a recognised Swiss business centre with an established international corporate presence.',
       },
       {
-        id: 'countries-recognised',
+        id: 'intl-community',
         accent: 'gold',
         icon: 'globe',
         stat: '18+',
-        label: 'Countries Recognised',
+        label: 'International Community',
         description:
-          'Dunster alumni and recipients span 18+ countries across the Gulf, South Asia, Africa, and Europe.',
+          'Dunster alumni and award recipients represent different professional backgrounds across 18+ countries.',
       },
     ],
   },
   institution: {
     theme: 'gold',
-    eyebrow: 'About Dunster',
-    title: 'A Swiss Institution Built For Executive Achievement',
+    eyebrow: 'ABOUT DUNSTER',
+    title: 'A Swiss Business School With an International Outlook',
+    subtitle:
+      'Dunster Business School is based in Zug, Switzerland, and provides an academic environment with international connections. Its institutional profile includes quality-related ratings, memberships, and Swiss registration details. HazelBridge helps candidates explore the available information and understand the recognition pathway.',
     campusImage: ZUG_SWISS_PHOTO,
     campusAlt: 'Dunster Business School Swiss environment in Zug',
     factsTitle: 'Institutional Credentials',
@@ -88,185 +94,184 @@ export const DUNSTER_HONORARY_DATA = {
         icon: 'ribbon',
         title: 'QS 4-Star Rating',
         description:
-          'Quacquarelli Symonds — teaching quality, employability, internationalisation',
+          'Quacquarelli Symonds rating covering areas such as teaching quality, employability, and internationalisation.',
       },
       {
         id: 'eahea',
         icon: 'shield',
         title: 'EAHEA Accreditation',
-        description:
-          'European Association for Higher Education Advancement — full institutional accreditation',
+        description: 'European Association for Higher Education Advancement.',
       },
       {
         id: 'qahe',
         icon: 'check',
         title: 'QAHE Accreditation',
         description:
-          'International Association for Quality Assurance in Higher Education',
+          'International Association for Quality Assurance in Higher Education.',
       },
       {
         id: 'swiss-reg',
         icon: 'globe',
         title: 'Swiss Registered',
-        description: 'CHE-206.619.191 — Zug, Switzerland',
+        description: 'CHE-206.619.191 — Zug, Switzerland.',
       },
     ],
   },
   eligibility: {
-    eyebrow: 'Eligibility',
-    title: 'Who Qualifies for Dunster Honorary Recognition',
+    eyebrow: 'CANDIDATE ELIGIBILITY',
+    title: 'Who Can Be Considered for an Honorary Doctorate?',
     subtitle:
-      'Dunster evaluates candidates on documented professional achievement. These are the hallmarks of a strong nomination.',
+      "This recognition is intended for professionals with a strong record of achievement. Dunster Business School considers different aspects of a candidate's career, leadership, and contributions when reviewing a nomination.",
     cards: [
       {
         id: 'exec-leadership',
         icon: 'users',
         title: 'Executive Leadership',
         description:
-          'C-suite leaders with documented records of organisational transformation, growth, or market impact.',
+          'Senior professionals who have guided organisations, managed major responsibilities, or supported business growth.',
       },
       {
         id: 'entrepreneurial',
         icon: 'chart',
         title: 'Entrepreneurial Achievement',
         description:
-          'Founders who built enterprises, created employment, or disrupted markets over a sustained period.',
+          'Business founders who have developed successful ventures, created opportunities, or introduced new ideas.',
       },
       {
         id: 'intl-impact',
         icon: 'globe',
         title: 'International Impact',
         description:
-          'Professionals whose contributions are felt and recognised across borders and multiple markets.',
+          'Professionals whose work has influenced businesses, industries, or communities in different countries.',
       },
       {
         id: 'innovation-contrib',
         icon: 'bolt',
         title: 'Innovation Contribution',
         description:
-          'Individuals who introduced genuinely new approaches, technologies, or thinking to their domain.',
+          'Individuals who have introduced useful solutions, new technologies, or improved ways of working.',
       },
       {
         id: 'thought-leadership',
         icon: 'book',
         title: 'Thought Leadership',
         description:
-          'Authors, speakers, and knowledge leaders whose work has shaped professional or public discourse.',
+          'Authors, speakers, and experienced professionals who share knowledge and influence their industries.',
       },
       {
         id: 'verified-record',
         icon: 'check',
         title: 'Verified Track Record',
         description:
-          'A public, documentable record of achievement independently verifiable by the institutional board.',
+          'A clear history of achievements supported by documents, references, and reliable professional records.',
       },
     ],
   },
   process: {
-    eyebrow: 'Step By Step',
-    title: 'The Dunster Business School Recognition Process',
+    eyebrow: 'THE NOMINATION JOURNEY',
+    title: 'How the Dunster Honorary Doctorate Process Works',
     subtitle:
-      'A rigorous, confidential process guided by HazelBridge Education from eligibility review through to ceremonial award.',
+      'The nomination journey involves several stages, starting with a profile assessment and moving towards the institutional decision. HazelBridge provides assistance with preparing the required information and understanding each stage.',
     steps: [
       {
         num: '01',
         tone: 'gold',
-        title: 'Confidential Eligibility Assessment',
+        title: 'Initial Profile Assessment',
         description:
-          "Submit your professional profile for a private assessment against Dunster's nomination criteria.",
+          'Share your professional background and achievements for an initial review against the nomination requirements.',
       },
       {
         num: '02',
         tone: 'blue',
-        title: 'Profile Curation & Dossier',
+        title: 'Professional Dossier Preparation',
         description:
-          'HazelBridge Education compiles your professional milestones, recognition, publications, and impact into a formal nomination dossier.',
+          'Prepare your career details, awards, publications, and other supporting information in an organised format.',
       },
       {
         num: '03',
         tone: 'cyan',
-        title: 'Institutional Submission',
+        title: 'Nomination Submission',
         description:
-          "Your nomination is formally submitted to Dunster's academic board for initial vetting.",
+          'The completed nomination profile is forwarded to Dunster Business School for consideration.',
       },
       {
         num: '04',
         tone: 'gold',
-        title: 'Academic Board Review',
+        title: 'Academic Board Evaluation',
         description:
-          "The board evaluates your nomination against the institution's criteria for honorary conferment.",
+          "The institutional board reviews the submitted information and evaluates the candidate's achievements.",
       },
       {
         num: '05',
         tone: 'blue',
-        title: 'Approval & Conferment Terms',
+        title: 'Approval and Award Details',
         description:
-          'Upon board approval, you receive formal confirmation of the honorary distinction and its terms.',
+          'Following a positive decision, receive information about the honorary distinction and applicable award arrangements.',
       },
       {
         num: '06',
         tone: 'cyan',
-        title: 'Award Issuance & Ceremony',
+        title: 'Formal Award Presentation',
         description:
-          'Formal conferral of the Swiss Honorary Doctorate — certificate, documentation, and ceremonial recognition.',
+          'The approved distinction is formally conferred with the relevant certificate and recognition documents.',
       },
     ],
   },
   awardPackage: {
-    eyebrow: 'Award Package',
-    title: 'What You Receive',
+    eyebrow: 'AWARD DOCUMENTATION',
+    title: 'Recognition Documents and Award Materials',
     subtitle:
-      'The Dunster Business School honorary doctorate is delivered as a comprehensive award package.',
+      "An honorary distinction is supported by formal documents that record the recipient's achievement. The following materials describe the award package associated with Dunster Business School.",
     cards: [
       {
         id: 'swiss-cert',
         icon: 'ribbon',
         title: 'Swiss Honorary Doctorate Certificate',
         description:
-          'Formally issued, signed, and sealed certificate from Dunster Business School, Switzerland.',
+          'A formally issued certificate bearing the authorised signature and official seal of Dunster Business School, Switzerland.',
       },
       {
         id: 'citation',
         icon: 'book',
         title: 'Recognition Citation',
         description:
-          'Written citation documenting the specific achievements and contributions being formally recognised.',
+          'A written statement describing the professional contributions being acknowledged.',
       },
       {
         id: 'record-entry',
         icon: 'check',
         title: 'Institutional Record Entry',
         description:
-          "Permanent entry in Dunster's official institutional records — independently verifiable.",
+          "Relevant award information maintained within the institution's official records.",
       },
       {
         id: 'ceremonial',
         icon: 'cap',
         title: 'Ceremonial Recognition',
         description:
-          'Invitation to a virtual or in-person ceremony marking the formal conferral of your distinction.',
+          'An invitation to an available virtual or in-person award ceremony.',
       },
       {
         id: 'digital-creds',
         icon: 'globe',
         title: 'Digital Credentials',
         description:
-          'Professional digital assets confirming the honorary award for online professional profiles.',
+          'Digital materials that can be used to share the honorary recognition on professional platforms.',
       },
       {
         id: 'verification-docs',
-        icon: 'book',
+        icon: 'file',
         title: 'Verification Documentation',
         description:
-          'Official letter for professional and academic verification purposes.',
+          'Additional documents supporting the confirmation of the honorary distinction.',
       },
     ],
   },
   recognitionFields: {
-    eyebrow: 'Fields of Excellence',
-    title: 'Areas of Honorary Recognition',
+    eyebrow: 'AREAS OF ACHIEVEMENT',
+    title: 'Professional Fields for Honorary Recognition',
     subtitle:
-      'Dunster Business School awards honorary distinction in the domains that define Swiss executive excellence.',
+      'Leadership and professional contributions can create an impact across many industries. Dunster Business School considers different areas of achievement when reviewing honorary doctorate nominations.',
     items: [
       'Business Excellence',
       'Executive Leadership',
@@ -279,57 +284,60 @@ export const DUNSTER_HONORARY_DATA = {
     ],
   },
   gallery: {
-    eyebrow: 'Swiss Academic Environment',
-    title: 'Dunster Business School Gallery',
+    eyebrow: 'EXPLORE THE INSTITUTION',
+    title: 'Discover the Dunster Business School Environment',
+    subtitle:
+      'Explore the Swiss location, academic background, international community, and recognition activities associated with Dunster Business School.',
     cards: [
       {
         id: 'zug-district',
         image: ZUG_SWISS_PHOTO,
         title: 'Zug Business District',
-        subtitle: "Switzerland's premier business canton",
+        subtitle:
+          'Explore the Swiss business environment surrounding the institution.',
       },
       {
         id: 'swiss-ceremonies',
         image: CEREMONY_PHOTO,
         title: 'Swiss Recognition Ceremonies',
-        subtitle: 'Formal award traditions',
+        subtitle: 'Formal occasions marking professional achievements.',
       },
       {
         id: 'recipients',
         image: galleryRecipients,
         title: 'Distinguished Recipients',
-        subtitle: 'Global leaders & innovators',
+        subtitle: 'Professionals and leaders from different industries.',
       },
       {
         id: 'intl-community',
         image: galleryCommunity,
         title: 'International Community',
-        subtitle: '18+ countries',
+        subtitle: 'A professional network representing 18+ countries.',
       },
       {
         id: 'academic-excellence',
         image: galleryHeritage,
         title: 'Academic Excellence',
-        subtitle: 'QS 4-Star institution',
+        subtitle: 'An overview of the QS 4-Star rated institution.',
       },
       {
         id: 'award-docs',
         image: galleryDocs,
         title: 'Award Documentation',
-        subtitle: 'Swiss-certified credentials',
+        subtitle: 'Official certificates and supporting recognition materials.',
       },
     ],
   },
   credentials: {
-    eyebrow: 'Award Documentation',
-    title: 'Recognition Certificate Preview',
+    eyebrow: 'OFFICIAL AWARD DOCUMENT',
+    title: 'A Certificate That Records Your Recognition',
     subtitle:
-      'The formal Dunster Business School Honorary Doctorate certificate — Swiss academic excellence, permanently documented.',
+      'The Dunster Business School Honorary Doctorate certificate provides a formal record of the distinction awarded to an approved recipient. It includes institutional details and information about the honorary recognition.',
     comingSoon: {
       title: 'Certificate Preview Coming Soon',
       description:
-        'An example of the Dunster Business School Swiss Honorary Doctorate certificate will be displayed here. The certificate is formally issued on official institutional stationery with the Dunster seal and authorised signatures.',
-      includesTitle: 'Certificate Includes',
+        'An example of the Dunster Business School Swiss Honorary Doctorate certificate will be presented here. The final document is issued on official institutional stationery with the authorised seal and signatures.',
+      includesTitle: 'Certificate Details',
       includes: [
         'Dunster Business School official seal',
         'Recipient full name and title',
@@ -341,64 +349,79 @@ export const DUNSTER_HONORARY_DATA = {
       ],
     },
   },
+  faqsMeta: {
+    eyebrow: 'COMMON QUESTIONS',
+    title: 'Helpful Answers About the Swiss Honorary Doctorate',
+    subtitle:
+      'Learn more about the nomination requirements, institutional background, award documents, and recognition process at Dunster Business School.',
+  },
   faqs: [
     {
       id: 'dbs-hon-awards',
-      question: 'What honorary awards does Dunster Business School confer?',
+      question: 'What honorary distinction does Dunster Business School offer?',
       answer:
-        'Dunster Business School confers Doctor Honoris Causa (Honorary Doctorate) distinctions across executive and professional domains including Business Excellence, Executive Leadership, Entrepreneurship, Innovation & Technology, Financial Leadership, and Global Management.',
+        'Dunster Business School offers an Honorary Doctorate, also known as Doctor Honoris Causa. It is intended to recognise notable professional achievements, leadership, and meaningful contributions to business, innovation, and public life.',
     },
     {
       id: 'dbs-hon-international',
       question:
-        'Is the Dunster Business School honorary doctorate internationally recognised?',
+        'What is the international standing of the Dunster honorary doctorate?',
       answer:
-        'Yes. Dunster Business School holds a QS 4-Star rating alongside EAHEA and QAHE accreditations and Swiss commercial registration (CHE-206.619.191), supporting international recognition across 18+ countries.',
+        'Dunster Business School reports a QS 4-Star rating, EAHEA accreditation, and QAHE accreditation. Each recognition has its own scope and should be reviewed through the relevant official organisation.',
     },
     {
       id: 'dbs-hon-private-model',
-      question:
-        'What does the Swiss private model mean for an honorary doctorate?',
+      question: 'What does the Swiss private institution model mean?',
       answer:
-        'Under Swiss private institutional autonomy, Dunster operates independently outside the federal HEdA framework while adhering to international quality assurance standards — allowing global recognition of extraordinary executive and entrepreneurial merit without residential academic study.',
+        'Dunster Business School operates within the Swiss private education environment. Its institutional status and the scope of its honorary awards should be understood separately from state-recognised academic degree qualifications.',
     },
     {
       id: 'dbs-hon-dr-title',
       question:
-        'Can I use "Dr." after receiving a Dunster honorary doctorate?',
+        'Can recipients use the Dr. title after receiving an honorary doctorate?',
       answer:
-        'Recipients may use the honorary designation (Doctor Honoris Causa / Hon.D. or Dr. in ceremonial, biographical, speaking, and public contexts) subject to local laws, institutional conventions, and appropriate honorary attribution.',
+        'The use of an honorary doctorate title depends on applicable local laws and institutional guidelines. Candidates should confirm the rules in the country where they intend to use the title.',
     },
     {
       id: 'dbs-hon-swiss-location',
-      question: 'Why does the Swiss location matter?',
+      question: 'Why is the Swiss location important?',
       answer:
-        'Headquartered in Zug — one of Europe’s premier corporate and financial cantons — Dunster carries Switzerland’s global reputation for precision, governance rigour, and #1 ranking on the Global Innovation Index.',
+        'Switzerland is recognised for its business environment, innovation, and international connections. Dunster Business School is located in Zug, providing a Swiss setting for its institutional activities.',
     },
     {
       id: 'dbs-hon-timeline',
-      question:
-        'What is the typical timeline for Dunster honorary recognition?',
+      question: 'How long does the nomination process usually take?',
       answer:
-        'From confidential eligibility screening and dossier curation with HazelBridge Education through Academic Board review to formal conferment and documentation issuance, the process typically takes 3 to 6 months.',
+        "The estimated timeline is 3–6 Months. The actual duration depends on the candidate's documents and the institution's evaluation schedule.",
     },
     {
       id: 'dbs-hon-docs',
-      question: 'What documentation do I need to submit?',
+      question: 'Which documents should I prepare?',
       answer:
-        'Candidates provide an updated executive CV or biography, documented career milestones, evidence of leadership or entrepreneurial impact (press coverage, awards, publications, board roles), and valid government-issued photo identification.',
+        'Candidates may need a professional biography, CV or resume, achievement summary, recommendation letters, and supporting evidence of their contributions. HazelBridge can help with understanding the documentation requirements.',
     },
     {
       id: 'dbs-hon-physical-cert',
       question: 'Will I receive a physical certificate?',
       answer:
-        'Yes. Every recipient receives a formally issued, signed, and sealed Swiss Honorary Doctorate Certificate on official institutional stationery, alongside a Recognition Citation, Verification Documentation, and digital credentials.',
+        'Approved recipients can receive the formally issued honorary doctorate certificate. The certificate delivery and supporting documentation arrangements should be confirmed with the institution.',
     },
     {
       id: 'dbs-hon-ceremony',
-      question: 'Is there a graduation ceremony?',
+      question: 'Does Dunster Business School organise an award ceremony?',
       answer:
-        'Yes. Honourees receive an invitation to attend a formal virtual or in-person recognition ceremony celebrating the conferral of their Swiss Honorary Doctorate.',
+        'Ceremonial recognition may be available through virtual or in-person arrangements. The available options are communicated after approval.',
     },
   ],
+  closingCta: {
+    eyebrow: 'DUNSTER BUSINESS SCHOOL · SWITZERLAND',
+    title: 'Explore Your Path to an Honorary Doctorate',
+    subtitle:
+      'Your professional achievements may be suitable for honorary recognition. Share your background with HazelBridge and learn about the nomination process at Dunster Business School. Begin with an initial assessment and understand your next steps.',
+    primaryLabel: 'Apply for Assessment',
+    primaryTarget: { page: 'contact', hash: '#consultation-form' },
+    secondaryLabel: 'Book Consultation',
+    secondaryTarget: { page: 'contact', hash: '#consultation-form' },
+    bgImage: ZUG_SWISS_PHOTO,
+  },
 };

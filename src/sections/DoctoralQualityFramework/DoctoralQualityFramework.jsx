@@ -2,8 +2,8 @@ import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor
 import './DoctoralQualityFramework.css';
 
 /**
- * Tiered accreditation standing, Global Quality Framework cards,
- * and Industry & Professional Ecosystem affiliations.
+ * Tiered accreditation standing, optional other affiliations,
+ * Global Quality Framework cards, and Industry & Professional Ecosystem affiliations.
  */
 export default function DoctoralQualityFramework({ data }) {
   return (
@@ -39,6 +39,22 @@ export default function DoctoralQualityFramework({ data }) {
           ))}
         </div>
 
+        {data.otherAffiliations?.length > 0 && (
+          <>
+            <div className="doc-quality__group-label doc-quality__group-label--spaced">
+              {data.otherTitle}
+            </div>
+            <div className="doc-quality__other-grid">
+              {data.otherAffiliations.map((item) => (
+                <article key={item.id} className="doc-quality__card">
+                  <h3 className="doc-quality__card-title">{item.name}</h3>
+                  <p className="doc-quality__card-desc">{item.description}</p>
+                </article>
+              ))}
+            </div>
+          </>
+        )}
+
         <div className="doc-quality__block">
           <div className="doc-quality__subhead">
             <span className="eyebrow">{data.frameworkEyebrow}</span>
@@ -73,6 +89,9 @@ export default function DoctoralQualityFramework({ data }) {
               <article key={item.id} className="doc-quality__eco-card">
                 <span className="doc-quality__eco-code">{item.code}</span>
                 <h4 className="doc-quality__eco-name">{item.name}</h4>
+                {item.title && (
+                  <p className="doc-quality__eco-title">{item.title}</p>
+                )}
                 <p className="doc-quality__card-desc">{item.description}</p>
               </article>
             ))}

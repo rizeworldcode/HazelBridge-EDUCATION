@@ -4,6 +4,7 @@ import './DoctoralSpecialisations.css';
 
 /**
  * Grid of doctoral research specialisation areas or honorary recognition fields.
+ * Supports either string labels or `{ title, description }` card objects.
  */
 export default function DoctoralSpecialisations({
   data,
@@ -29,21 +30,38 @@ export default function DoctoralSpecialisations({
         </div>
 
         <div className={`doc-specs__grid ${gridClass}`}>
-          {data.items.map((item) => (
-            <div
-              key={item}
-              className={`doc-specs__card ${
-                showGoldIcon ? 'doc-specs__card--icon' : ''
-              }`}
-            >
-              {showGoldIcon && (
-                <span className="doc-specs__gold-icon" aria-hidden="true">
-                  <RibbonAwardIcon />
-                </span>
-              )}
-              <span>{item}</span>
-            </div>
-          ))}
+          {data.items.map((item) => {
+            const isObject = typeof item === 'object' && item !== null;
+            const key = isObject ? item.id || item.title : item;
+
+            if (isObject) {
+              return (
+                <article
+                  key={key}
+                  className="doc-specs__card doc-specs__card--detailed"
+                >
+                  <h3 className="doc-specs__card-title">{item.title}</h3>
+                  <p className="doc-specs__card-desc">{item.description}</p>
+                </article>
+              );
+            }
+
+            return (
+              <div
+                key={key}
+                className={`doc-specs__card ${
+                  showGoldIcon ? 'doc-specs__card--icon' : ''
+                }`}
+              >
+                {showGoldIcon && (
+                  <span className="doc-specs__gold-icon" aria-hidden="true">
+                    <RibbonAwardIcon />
+                  </span>
+                )}
+                <span>{item}</span>
+              </div>
+            );
+          })}
         </div>
       </div>
     </section>

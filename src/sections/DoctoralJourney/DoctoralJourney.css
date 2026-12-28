@@ -48,6 +48,27 @@
   color: #0891b2;
 }
 
+.doc-journey__phase-heading {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-top: -0.6rem;
+  margin-bottom: 0.3rem;
+}
+
+.doc-journey__phase-sub {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  margin-bottom: 1.5rem;
+}
+
+.doc-journey__item-duration {
+  margin-top: 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
 .doc-journey__list {
   display: flex;
   flex-direction: column;

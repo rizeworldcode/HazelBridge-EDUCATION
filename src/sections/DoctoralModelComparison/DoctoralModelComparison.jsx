@@ -21,7 +21,9 @@ export default function DoctoralModelComparison({ data }) {
             <div className="doc-model__rows">
               {data.rows.map((row) => (
                 <div key={row.aspect}>
-                  <div className="doc-model__row-label">{row.aspect}</div>
+                  <div className="doc-model__row-label">
+                    {row.publicAspect || row.aspect}
+                  </div>
                   <p className="doc-model__row-val">{row.publicVal}</p>
                 </div>
               ))}
@@ -33,7 +35,9 @@ export default function DoctoralModelComparison({ data }) {
             <div className="doc-model__rows">
               {data.rows.map((row) => (
                 <div key={row.aspect}>
-                  <div className="doc-model__row-label">{row.aspect}</div>
+                  <div className="doc-model__row-label">
+                    {row.dunsterAspect || row.aspect}
+                  </div>
                   <p className="doc-model__row-val">{row.dunsterVal}</p>
                 </div>
               ))}
@@ -41,7 +45,12 @@ export default function DoctoralModelComparison({ data }) {
           </div>
         </div>
 
-        <p className="doc-model__autonomy">{data.autonomyNote}</p>
+        <p className="doc-model__autonomy">
+          {data.autonomyNote}
+          {data.closingBrandLine && (
+            <span className="doc-model__brand-line">{data.closingBrandLine}</span>
+          )}
+        </p>
 
         <div className="doc-model__about">
           <div>

@@ -10,415 +10,453 @@ const CEREMONY_PHOTO =
 
 export const LSBS_HONORARY_DATA = {
   theme: 'gold',
-  metaPosition: 'above-banner',
-  universityName: 'LONDON SCHOOL OF BUSINESS & SCIENCE',
+  universityName: 'London School of Business & Science',
   universityShort: 'LSBS',
   universityAccent: '#1e3a8a',
+  locationBadge: 'United Kingdom',
   programmeBadge: 'ASIC Accredited',
-  eyebrow: 'London School of Business & Science',
-  title: 'Honorary Doctorate — Doctor Honoris Causa',
+  eyebrow: 'HONORARY DOCTORATE PROGRAMME',
+  title: 'Recognising a Lifetime of Professional Achievement',
   subtitle:
-    "The highest institutional distinction LSBS can bestow — reserved for individuals whose life's work demonstrates extraordinary leadership, significant contribution, and transformative impact.",
+    'An honorary doctorate celebrates individuals who have made a meaningful contribution through leadership, business, education, innovation, or social work. HazelBridge helps interested candidates understand the nomination requirements and assessment process.',
   primaryLabel: 'Apply Now',
   secondaryLabel: 'Download Brochure',
   thirdLabel: 'Speak With Advisor',
-  bannerImage: LONDON_HERO_PHOTO,
-  bannerAlt: 'London skyline and British institutional heritage',
+  bannerImage: CEREMONY_PHOTO,
+  bannerAlt:
+    'Professionals celebrating an academic achievement at a formal award ceremony',
   meta: [
     { label: 'Country', value: 'United Kingdom' },
     { label: 'City', value: 'London' },
     { label: 'Award', value: 'Doctor Honoris Causa' },
-    { label: 'Process', value: '6–8 Weeks' },
-    { label: 'Intake', value: 'By Nomination' },
+    { label: 'Duration', value: '6–8 Weeks' },
+    { label: 'Admission Type', value: 'Nomination Based' },
   ],
   institution: {
     theme: 'gold',
-    eyebrow: 'About LSBS',
-    title: 'A London Institution With a Tradition of Distinguished Recognition',
-    campusImage: LONDON_HERO_PHOTO,
-    campusAlt: 'London School of Business & Science in London, United Kingdom',
+    eyebrow: 'ABOUT THE INSTITUTION',
+    title: 'A London-Based Institution With an Academic Vision',
+    subtitle:
+      'London School of Business & Science is associated with an academic environment that values knowledge, professional development, and achievement. Through HazelBridge, candidates can learn about the honorary doctorate opportunity, understand the requirements, and receive assistance with their nomination documents.',
+    campusImage: galleryCampus,
+    campusAlt:
+      'Official institution building and professional academic environment',
     factsTitle: 'Institutional Highlights',
     facts: [
       {
-        id: 'lsbs-asic',
+        id: 'lsbs-accreditation',
         icon: 'shield',
-        title: 'ASIC Accredited',
-        description:
-          'Accreditation Service for International Colleges — UK quality assurance endorsement',
+        title: 'Accreditation',
+        description: 'ASIC Accredited',
       },
       {
-        id: 'lsbs-uk',
+        id: 'lsbs-country',
         icon: 'check',
-        title: 'UK Recognized',
-        description:
-          'UK-registered institution operating under UK legal and academic frameworks',
+        title: 'Country',
+        description: 'United Kingdom',
       },
       {
-        id: 'lsbs-1988',
+        id: 'lsbs-established',
         icon: 'ribbon',
-        title: '1988 Established',
-        description:
-          'Founded in 1988 with decades of academic heritage and institutional continuity',
+        title: 'Established',
+        description: '1988',
       },
       {
-        id: 'lsbs-london',
+        id: 'lsbs-location',
         icon: 'globe',
-        title: 'London Headquarters',
-        description:
-          "Anchored in London — a global capital of commerce, finance, and scholarship",
+        title: 'Location',
+        description: 'London',
       },
     ],
   },
   distinction: {
-    eyebrow: 'The Distinction',
-    title: 'What Makes This Special',
+    eyebrow: 'ABOUT THE HONOUR',
+    title: 'Important Elements of an Honorary Doctorate',
     subtitle:
-      'Four defining characteristics that elevate the LSBS Doctor Honoris Causa above other forms of recognition',
+      "This award recognises individuals whose work has made a difference in their profession or community. Each nomination is considered through an institutional process based on the candidate's background and achievements.",
     cards: [
       {
-        id: 'elite-nomination',
+        id: 'nomination-selection',
         icon: 'ribbon',
-        title: 'Elite Nomination Process',
+        title: 'Nomination-Based Selection',
         description:
-          'Award is granted through an invitation or highly selective nomination-only process — ensuring every recipient has been independently identified as truly exceptional.',
+          'Candidates are considered through a nomination process that takes their experience, achievements, and contributions into account.',
       },
       {
-        id: 'uk-affiliation',
+        id: 'academic-association',
         icon: 'globe',
-        title: 'UK Institutional Affiliation',
+        title: 'Academic Association',
         description:
-          'Recipients gain formal affiliation with a respected UK-based academic institution, granting credentials that carry the weight of British academic standing.',
+          'The award is connected with London School of Business & Science and its institutional background in the United Kingdom.',
       },
       {
-        id: 'title-rights',
+        id: 'recognition-experience',
         icon: 'cap',
-        title: 'Professional Title Rights',
+        title: 'Recognition of Experience',
         description:
-          'Confers the right to utilise the Dr. honorific title professionally — a globally recognised mark of distinction across business, academic, and diplomatic circles.',
+          'The distinction highlights years of professional work, leadership, and meaningful contributions to a chosen field.',
       },
       {
-        id: 'legacy-brand',
+        id: 'record-achievement',
         icon: 'chart',
-        title: 'Legacy & Brand Elevation',
+        title: 'A Record of Achievement',
         description:
-          'Recognition drives elevation of personal brand and legacy — opening new doors in global leadership, media, philanthropy, and high-level advisory networks.',
+          "Successful recognition provides a formal way to acknowledge an individual's professional journey and accomplishments.",
       },
     ],
   },
   eligibilityPillars: {
-    eyebrow: 'Eligibility Criteria',
-    title: 'Eligibility & Profile Requirements',
+    eyebrow: 'NOMINATION REQUIREMENTS',
+    title: 'What Makes a Candidate Suitable for Consideration?',
     subtitle:
-      'The LSBS honorary doctorate is reserved for individuals who meet all four pillars of distinction',
+      'The honorary doctorate is intended for individuals with a strong professional background and notable achievements. Their experience and contributions should be supported by relevant information and records.',
     cards: [
       {
-        id: 'longevity',
+        id: 'years-experience',
         accent: 'purple',
         icon: 'trend',
         stat: '15–20+',
-        label: 'Years of Longevity',
+        label: 'Years of Experience',
         description:
-          'A sustained career spanning at least 15–20 years at the highest levels of professional, civic, or creative achievement. Depth of contribution matters as much as duration.',
+          'A long professional journey with leadership responsibilities, valuable work, and achievements developed over time.',
       },
       {
-        id: 'industry-innovation',
+        id: 'professional-innovation',
         accent: 'blue',
         icon: 'bolt',
         stat: 'Proven',
-        label: 'Industry Innovation',
+        label: 'Professional Innovation',
         description:
-          'Documented industry innovation — whether through a pioneering business model, a public policy transformation, a scientific breakthrough, or a creative movement.',
+          'Examples of new ideas, business growth, industry improvements, or important developments in a particular field.',
       },
       {
-        id: 'societal-impact',
+        id: 'social-contribution',
         accent: 'green',
         icon: 'users',
-        stat: 'Measurable',
-        label: 'Societal Impact',
+        stat: 'Positive',
+        label: 'Social Contribution',
         description:
-          'Philanthropic, humanitarian, or societal contributions that have created tangible, measurable positive change for communities, industries, or entire nations.',
+          'Work that supports communities through education, charity, public service, or other meaningful activities.',
       },
       {
-        id: 'track-record',
+        id: 'professional-background',
         accent: 'gold',
         icon: 'shield',
-        stat: 'Public',
-        label: 'Verifiable Track Record',
+        stat: 'Verified',
+        label: 'Professional Background',
         description:
-          'A verifiable public track record — whether through media coverage, publications, registered companies, public records, academic work, or professional awards.',
+          'Relevant records such as awards, publications, business achievements, media features, or professional documents.',
       },
     ],
   },
   nominationProcess: {
-    eyebrow: 'From Nomination to Conferment',
-    title: 'The Nomination Process',
+    eyebrow: 'THE NOMINATION JOURNEY',
+    title: 'How the Honorary Doctorate Application Moves Forward',
     subtitle:
-      'A structured four-phase pathway from profile evaluation to official conferment of the Doctor Honoris Causa',
+      "HazelBridge guides candidates through the preparation and submission stages. The nomination process involves four steps, followed by the institution's review and final decision.",
     steps: [
       {
         num: '01',
         tone: 'gold',
-        meta: 'Phase 1 · 1–2 Weeks',
-        title: 'Profile Curation & Advisory',
+        meta: '1–2 Weeks',
+        title: 'Initial Profile Assessment',
         description:
-          'Your advisory team conducts an initial assessment of your professional portfolio, achievements, and eligibility. Supporting documentation is identified and curated to present the strongest possible nomination file.',
+          'Your professional background, career history, and major achievements are reviewed. HazelBridge helps identify the documents needed for the nomination.',
       },
       {
         num: '02',
         tone: 'blue',
-        meta: 'Phase 2 · Week 3',
-        title: 'Institutional Submission',
+        meta: 'Week 3',
+        title: 'Document Preparation & Submission',
         description:
-          'The completed nomination package — including career evidence, impact documentation, and supporting references — is formally submitted to the LSBS honorary awards committee.',
+          'Your profile and supporting records are organised and prepared for submission through the relevant institutional process.',
       },
       {
         num: '03',
         tone: 'cyan',
-        meta: 'Phase 3 · 2–4 Weeks',
-        title: 'Board Review & Evaluation',
+        meta: '2–4 Weeks',
+        title: 'Institutional Review',
         description:
-          'The LSBS board of honorary awards reviews the submitted profile against established criteria. This independent evaluation upholds the rigour and prestige of the Doctor Honoris Causa distinction.',
+          "The submitted nomination is reviewed against the applicable requirements. The institution considers the candidate's experience and supporting evidence.",
       },
       {
         num: '04',
         tone: 'gold',
-        meta: 'Phase 4 · Week 6–8',
-        title: 'Conferment & Certification',
+        meta: 'Week 6–8',
+        title: 'Final Outcome & Award',
         description:
-          "Upon successful evaluation, the honorary doctorate is formally conferred. You receive official LSBS certification documents, the right to use the Dr. title, and your place among LSBS's most distinguished recipients.",
+          'Candidates are informed of the institutional decision. Successful nominees receive further information about the award and official documentation.',
       },
     ],
   },
   idealCandidates: {
-    eyebrow: 'Ideal Candidates',
-    title: 'Distinguished Recipients Profile',
+    eyebrow: 'WHO MAY BE CONSIDERED',
+    title: 'Recognising Achievements Across Different Professions',
     subtitle:
-      'The LSBS Doctor Honoris Causa is conferred upon leaders who have shaped industries, nations, and human lives through exceptional service and vision',
+      'People from different professional backgrounds can have a lasting influence on their industries and communities. The nomination process considers individuals with notable experience and meaningful contributions.',
     cards: [
       {
-        id: 'founders',
+        id: 'business-founders',
         icon: 'bolt',
-        title: 'Founders & Entrepreneurs',
+        title: 'Business Founders & Entrepreneurs',
         description:
-          'Visionary builders whose enterprises have created significant economic value, employment, and industry transformation at scale.',
+          'People who have built successful organisations, created employment, and contributed to business development.',
       },
       {
-        id: 'chairpersons',
+        id: 'corporate-leaders',
         icon: 'ribbon',
-        title: 'Chairpersons & Heads of State',
+        title: 'Corporate Leaders & Directors',
         description:
-          'Leaders who have exercised institutional authority at the highest levels of government, diplomacy, or corporate governance.',
+          'Senior professionals who have managed teams, guided organisations, and made important business decisions.',
       },
       {
-        id: 'authors',
+        id: 'authors-educators',
         icon: 'book',
-        title: 'Authors & Intellectuals',
+        title: 'Authors & Educators',
         description:
-          'Thinkers, writers, and public intellectuals whose published work has shaped global conversation and cultural discourse.',
+          'Individuals whose books, teaching, research, or ideas have supported learning and professional development.',
       },
       {
-        id: 'philanthropists',
+        id: 'philanthropists-social',
         icon: 'users',
-        title: 'Philanthropists & Humanitarians',
+        title: 'Philanthropists & Social Workers',
         description:
-          'Individuals whose philanthropic commitment has delivered measurable, lasting impact for communities and causes across the world.',
+          'People who have supported communities through charitable work and long-term social initiatives.',
       },
       {
-        id: 'industry-pioneers',
+        id: 'industry-experts',
         icon: 'chart',
-        title: 'Industry Pioneers',
+        title: 'Industry Experts',
         description:
-          'Professionals who have fundamentally transformed their sectors through innovation, advocacy, or sustained market leadership.',
+          'Professionals who have introduced valuable ideas, improved working practices, or supported growth in their industries.',
       },
       {
-        id: 'change-makers',
+        id: 'international-pros',
         icon: 'globe',
-        title: 'Global Change-Makers',
+        title: 'International Professionals',
         description:
-          'Cross-sector leaders whose influence spans geographies — building bridges between business, government, civil society, and academia.',
+          'Individuals whose work has created positive results across different regions, industries, and communities.',
       },
     ],
   },
   globalPositioning: {
-    eyebrow: 'Global Positioning',
-    title: 'Entry Into an Elite Global Network',
+    eyebrow: 'BEYOND PROFESSIONAL BOUNDARIES',
+    title: 'Bring Your Professional Achievements to an International Platform',
     paragraphs: [
-      'Recipients join an elite global network of respected leaders — individuals who have already demonstrated extraordinary impact and now carry formal academic recognition to match their professional standing.',
-      'The Doctor Honoris Causa opens pathways within diplomatic, philanthropic, and global business circles that demand the combination of proven achievement and credentialled distinction. In these arenas, formal recognition is not ceremonial — it is currency.',
-      "Whether you operate in international finance, public policy, creative industries, or global philanthropy, an LSBS honorary doctorate from a UK institution communicates a singular message: your life's work has been formally acknowledged by an independent academic institution as deserving the highest recognition.",
+      "Years of experience and dedication can create an impact beyond a person's workplace or home country. An honorary doctorate is a form of academic recognition that acknowledges notable contributions and professional accomplishments.",
+      'Through HazelBridge, candidates can learn about the nomination requirements and prepare their profiles for institutional consideration.',
+      'Whether your background is in business, education, research, or community service, your professional experience can be presented as part of your nomination.',
     ],
-    highlightsTitle: 'Core Benefits of Recognition',
-    highlights: [
+    image: galleryNetwork,
+    imageAlt: 'International business leaders attending a formal academic event',
+  },
+  benefitsOfRecognition: {
+    eyebrow: 'WHY THIS RECOGNITION MATTERS',
+    title: 'A Meaningful Addition to Your Professional Journey',
+    subtitle:
+      'An honorary doctorate recognises achievements developed through years of dedication and work. It provides a formal acknowledgement of contributions that have made a positive difference.',
+    cards: [
       {
-        id: 'legacy-solidification',
-        label: 'Ultimate Legacy Solidification',
-        text: 'A formal, permanent record of your lifetime contribution — preserved in institutional records and public documentation.',
+        id: 'acknowledgement-work',
+        title: 'Acknowledgement of Your Work',
+        description:
+          'Recognise the effort, experience, and contributions that have shaped your professional career.',
       },
       {
-        id: 'honorary-title',
-        label: 'Use of Honorary Title',
-        text: 'The right to use the "Dr." honorific in all professional, academic, and public contexts globally.',
+        id: 'academic-recognition',
+        title: 'Academic Recognition',
+        description:
+          'Receive an honorary distinction from the awarding institution following successful consideration.',
       },
       {
-        id: 'media-profile',
-        label: 'Heightened Public & Media Profile',
-        text: 'Honorary doctorate status amplifies media credibility and positions you as a recognised authority figure.',
+        id: 'professional-profile',
+        title: 'Professional Profile',
+        description:
+          'Include your honorary recognition in your professional biography with a clear description of the award.',
       },
       {
-        id: 'stakeholder-trust',
-        label: 'Increased Trust Among Stakeholders',
-        text: 'Clients, partners, investors, and collaborators respond to the clarity and weight of formally recognised distinction.',
+        id: 'lasting-achievement',
+        title: 'A Lasting Achievement',
+        description:
+          'Create a formal record of an important milestone in your professional life.',
       },
     ],
   },
-  lsbsDifference: {
-    eyebrow: 'The LSBS Difference',
-    title: 'Why LSBS',
+  whyHazelBridge: {
+    eyebrow: 'THE HAZELBRIDGE APPROACH',
+    title: 'Support That Makes the Nomination Process Clearer',
     subtitle:
-      'Three defining reasons why the LSBS Doctor Honoris Causa carries singular weight among honorary distinctions',
+      'Understanding an honorary doctorate nomination can involve several steps. HazelBridge helps candidates learn about the process, organise their professional information, and understand the documents required for submission.',
     cards: [
       {
-        id: 'uk-standing',
-        title: 'UK Academic Standing',
+        id: 'personal-profile-guidance',
+        title: 'Personal Profile Guidance',
         description:
-          "LSBS is a London-based institution operating within the UK higher education framework. The UK's academic brand carries unparalleled global recognition — in business, diplomacy, and public life. An LSBS honorary doctorate carries that brand.",
+          'Get help understanding how to present your career background, experience, and major achievements.',
       },
       {
-        id: 'rigorous-eval',
-        title: 'Rigorous Evaluation',
+        id: 'document-assistance',
+        title: 'Document Assistance',
         description:
-          'The LSBS honorary awards process is not a formality. Each nominee undergoes independent board review against documented eligibility criteria — ensuring the title retains its meaning and prestige for every recipient.',
+          'Receive guidance on preparing the supporting information required during the nomination process.',
       },
       {
-        id: 'prestigious-network',
-        title: 'Prestigious Network',
+        id: 'application-support',
+        title: 'Application Support',
         description:
-          'Recipients join a distinguished community of acknowledged leaders across industry, government, academia, and civil society — a network built on shared recognition of exceptional human achievement.',
+          'Understand the different stages of nomination, submission, and institutional assessment.',
       },
     ],
   },
   institutionalCredentials: {
-    eyebrow: 'Institutional Credentials',
-    title: 'Recognition & Accreditation',
+    eyebrow: 'INSTITUTIONAL BACKGROUND',
+    title: "Explore the Institution's Academic Credentials",
     subtitle:
-      'The institutional framework that gives the LSBS Doctor Honoris Causa its verified authority and global standing',
+      'Learn more about London School of Business & Science, its institutional background, and the relevant quality assurance information before proceeding with a nomination.',
     cards: [
       {
         id: 'cred-asic',
         icon: 'check',
         title: 'ASIC Accredited',
-        kicker: 'Accreditation Service for International Colleges',
+        kicker:
+          'Accreditation Service for International Schools, Colleges and Universities',
         description:
-          "LSBS holds ASIC accreditation — the UK's recognised quality assurance body for international colleges and higher education providers. ASIC accreditation is internationally verifiable and endorses institutional standards, governance, and student outcomes.",
+          "Explore the institution's accreditation information and the quality assurance framework associated with ASIC.",
       },
       {
         id: 'cred-uk',
         icon: 'globe',
-        title: 'UK Recognized',
-        kicker: 'United Kingdom Institutional Status',
+        title: 'United Kingdom',
+        kicker: 'Institutional Location',
         description:
-          'LSBS is a UK-registered institution operating under UK legal and academic frameworks. UK institutional affiliation carries global recognition across education, business, government, and professional certification bodies.',
+          "Learn about the institution's UK presence and its relevant registration and organisational details.",
       },
       {
         id: 'cred-intl',
         icon: 'ribbon',
-        title: 'International Standing',
-        kicker: 'Global Recognition Framework',
+        title: 'International Academic Context',
+        kicker: 'Understanding Academic Recognition',
         description:
-          'The Doctor Honoris Causa conferred by LSBS is recognised across international professional, academic, and diplomatic contexts — enabling recipients to use their title with confidence in global arenas.',
+          'Understand how honorary awards differ from academic qualifications earned through formal study and research.',
       },
       {
-        id: 'cred-1988',
+        id: 'cred-history',
         icon: 'book',
-        title: 'Est. 1988',
-        kicker: 'Established Academic Heritage',
+        title: 'Institutional History',
+        kicker: 'Background & Development',
         description:
-          "Founded in 1988, LSBS brings decades of academic heritage to its honorary recognition programme. The institution's longevity and consistent standards underpin the enduring value of awards it confers.",
+          "Discover the institution's history, academic background, and development over the years.",
       },
     ],
   },
   gallery: {
-    eyebrow: 'Honorary Recognition',
-    title: 'Moments of Distinction',
+    eyebrow: 'A LOOK AT THE EXPERIENCE',
+    title: 'Explore Different Moments of Academic Recognition',
     subtitle:
-      'Capturing the ceremony, gravitas, and permanence of the Doctor Honoris Causa conferment',
+      'Explore the professional environment, award presentation, and important milestones associated with honorary academic recognition.',
     cards: [
       {
-        id: 'conferment-ceremony',
+        id: 'formal-award-presentation',
         image: CEREMONY_PHOTO,
-        title: 'Conferment Ceremony',
-        subtitle: 'The formal LSBS honorary award ceremony',
+        title: 'Formal Award Presentation',
+        subtitle: 'An academic occasion celebrating professional achievements.',
       },
       {
-        id: 'certificate-honour',
+        id: 'official-award-docs',
         image: galleryCert,
-        title: 'Certificate of Honour',
-        subtitle: 'Official LSBS documentation and credentials',
+        title: 'Official Award Documents',
+        subtitle:
+          'A closer look at the documents provided after successful conferment.',
       },
       {
-        id: 'global-alumni',
-        image: galleryNetwork,
-        title: 'Global Alumni Network',
-        subtitle: 'Distinguished recipients across 50+ countries',
-      },
-      {
-        id: 'academic-community',
+        id: 'professional-connections',
         image: galleryCommunity,
-        title: 'Academic Community',
-        subtitle: 'Integration into UK academic circles',
+        title: 'Professional Connections',
+        subtitle:
+          'An opportunity to connect with experienced people from different fields.',
       },
       {
-        id: 'london-heritage',
-        image: LONDON_HERO_PHOTO,
-        title: 'London Heritage',
-        subtitle: 'A city synonymous with global leadership',
-      },
-      {
-        id: 'legacy-recognition',
+        id: 'academic-environment',
         image: galleryCampus,
-        title: 'Legacy Recognition',
-        subtitle: 'A permanent record of extraordinary achievement',
+        title: 'Academic Environment',
+        subtitle:
+          'Discover the setting associated with business and professional education.',
+      },
+      {
+        id: 'london-city',
+        image: LONDON_HERO_PHOTO,
+        title: 'London City',
+        subtitle: "Explore the city connected with the institution's location.",
+      },
+      {
+        id: 'career-milestones',
+        image: galleryNetwork,
+        title: 'Career Milestones',
+        subtitle: 'Celebrating dedication, experience, and professional growth.',
       },
     ],
   },
+  faqsMeta: {
+    eyebrow: 'HELP & INFORMATION',
+    title: 'Frequently Asked Questions About Honorary Doctorates',
+    subtitle:
+      'Find useful information about the award, eligibility, nomination steps, and the recognition process.',
+  },
   faqs: [
     {
-      id: 'lsbs-faq-earned',
-      question: 'Is an honorary doctorate the same as an earned doctorate?',
+      id: 'lsbs-faq-same-phd-dba',
+      question: 'Is an honorary doctorate the same as a PhD or DBA?',
       answer:
-        'No. An earned doctorate (such as a PhD or DBA) requires multi-year academic coursework and original dissertation research. An honorary doctorate (Doctor Honoris Causa) is the highest distinction an institution bestows to honour an exceptional lifetime of leadership, innovation, and societal impact.',
+        'No. An honorary doctorate and an earned doctorate are different. A PhD or DBA requires formal academic study, research, and assessment. An honorary doctorate recognises notable achievements and contributions outside the usual academic qualification process.',
     },
     {
       id: 'lsbs-faq-dr-title',
-      question: 'Can I use "Dr." after receiving the LSBS honorary doctorate?',
+      question: 'Can I use the Dr. title after receiving an honorary doctorate?',
       answer:
-        'Yes. Recipients may use the "Dr." honorific title professionally, in biographical profiles, public speaking, media appearances, and ceremonial settings, while adhering to standard attribution guidelines (Hon.D. / Doctor Honoris Causa) where required by local jurisdiction.',
+        "The use of an honorary doctoral title depends on the awarding institution's rules and applicable requirements. Recipients should clearly identify the qualification as honorary and should not present it as an earned PhD or DBA.",
     },
     {
-      id: 'lsbs-faq-process',
-      question: 'What does the nomination process involve?',
+      id: 'lsbs-faq-steps',
+      question: 'What are the main steps in the nomination process?',
       answer:
-        'The process spans four structured phases: confidential profile curation & advisory with HazelBridge Education, formal submission to the LSBS Honorary Awards Committee, independent board review and evaluation, and formal conferment with official documentation.',
+        'The process generally includes an initial profile review, preparation of supporting documents, nomination submission, and institutional assessment. The final decision rests with the awarding institution.',
     },
     {
-      id: 'lsbs-faq-timeline',
-      question:
-        'How long does the process take from nomination to conferment?',
+      id: 'lsbs-faq-duration',
+      question: 'How long does the nomination process take?',
       answer:
-        'From initial profile curation to official board evaluation and conferment certification, the typical timeline is 6 to 8 weeks.',
+        "The estimated timeline is around 6–8 weeks. The actual duration may change depending on document preparation and the institution's review process.",
     },
     {
-      id: 'lsbs-faq-qualifies',
-      question: 'Who typically qualifies for an LSBS honorary doctorate?',
+      id: 'lsbs-faq-who-apply',
+      question: 'Who can apply for honorary doctorate consideration?',
       answer:
-        'Senior founders, entrepreneurs, chairpersons, corporate executives, authors, public intellectuals, philanthropists, and global change-makers with 15–20+ years of leadership, proven innovation, measurable societal impact, and a verifiable public track record.',
+        "Experienced business owners, senior professionals, educators, authors, researchers, and social contributors may be considered if their background meets the institution's requirements.",
+    },
+    {
+      id: 'lsbs-faq-docs',
+      question: 'Which documents are needed for nomination?',
+      answer:
+        'Candidates may be asked to provide their professional profile, career details, achievements, supporting records, and other relevant documents.',
     },
     {
       id: 'lsbs-faq-professorship',
       question:
-        'What is the difference between an honorary doctorate and an honorary professorship?',
+        'How is an honorary doctorate different from an honorary professorship?',
       answer:
-        'A Doctor Honoris Causa recognises a lifetime of extraordinary achievement and confers honorary doctoral standing, whereas an honorary professorship recognises distinguished scholarly or professional eminence tied specifically to teaching, visiting lectures, or academic mentorship.',
+        "An honorary doctorate recognises significant contributions through an honorary doctoral award. An honorary professorship recognises an individual's expertise or association with an academic institution. Both have different purposes and forms of recognition.",
     },
   ],
+  closingCta: {
+    eyebrow: 'YOUR NEXT MILESTONE',
+    title: 'Your Achievements Deserve to Be Recognised',
+    subtitle:
+      'Have you made a valuable contribution through your career, leadership, or community work? Connect with HazelBridge to understand the nomination requirements and learn whether your profile may be suitable for consideration by London School of Business & Science.',
+    primaryLabel: 'Start Your Assessment',
+    primaryTarget: { page: 'contact', hash: '#consultation-form' },
+    secondaryLabel: 'Book a Consultation',
+    secondaryTarget: { page: 'contact', hash: '#consultation-form' },
+    thirdLabel: 'Download Brochure',
+    thirdTarget: { page: 'contact', hash: '#consultation-form' },
+  },
 };

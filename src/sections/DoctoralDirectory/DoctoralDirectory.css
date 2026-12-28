@@ -35,6 +35,17 @@
   line-height: 1.66;
 }
 
+.doc-dir__intro-note {
+  margin-top: 0.85rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+}
+
+.doc-dir__intro-btn {
+  margin-top: 1.35rem;
+}
+
 .doc-dir__header {
   max-width: 680px;
   margin-bottom: 2.5rem;

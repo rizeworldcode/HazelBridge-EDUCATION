@@ -1,425 +1,584 @@
-import { DUNSTER_HERO_DATA, DUNSTER_QUALITY } from './dunsterDbaData';
-
 export const DUNSTER_PHD_HERO = {
-  ...DUNSTER_HERO_DATA,
-  title: "Swiss Doctoral Research for the World's Next Thought Leaders",
+  universityName: 'DUNSTER BUSINESS SCHOOL',
+  universityShort: 'DBS',
+  universityAccent: '#b91c1c',
+  programmeBadge: 'QS 4-Star',
+  eyebrow: 'DUNSTER BUSINESS SCHOOL · ZUG, SWITZERLAND',
+  title: 'Advance Your Knowledge Through Doctoral Research',
   subtitle:
-    'A PhD pathway designed for scholars and senior professionals committed to original knowledge contribution, academic distinction, and global intellectual impact — anchored in the Swiss tradition of precision and rigour.',
+    'Take your academic journey further with doctoral studies at Dunster Business School. Explore your chosen research area, develop advanced academic skills, and build knowledge that supports your professional and academic goals.',
+  primaryLabel: 'Apply for PhD',
+  secondaryLabel: 'Download Programme Guide',
+  thirdLabel: 'Speak with an Adviser',
+  bannerImage:
+    'https://images.unsplash.com/photo-1527668752968-14dc70a27c95?auto=format&fit=crop&w=1400&q=80',
+  bannerAlt: 'Swiss architectural academic landscape in Zug',
   meta: [
-    { label: 'Country', value: 'Switzerland' },
-    { label: 'Location', value: 'Zug' },
-    { label: 'Delivery Mode', value: 'Online / Blended' },
-    { label: 'Duration', value: '36–48 Months' },
-    { label: 'Intake', value: 'Rolling' },
+    { label: 'COUNTRY', value: 'Switzerland' },
+    { label: 'LOCATION', value: 'Zug' },
+    { label: 'STUDY FORMAT', value: 'Online' },
+    { label: 'PROGRAMME DURATION', value: '36–48 Months' },
+    { label: 'ADMISSION', value: 'Year-Round Admissions' },
   ],
 };
 
 export const DUNSTER_PHD_SWISS_ADVANTAGE = {
-  eyebrow: 'The Swiss advantage',
-  title: 'Why Switzerland Changes Everything',
+  eyebrow: 'THE SWISS ACADEMIC EXPERIENCE',
+  title: 'Explore the Benefits of Swiss Education',
   subtitle:
-    "Switzerland consistently ranks among the world's top nations for research output, academic rigour, and innovation — for reasons that define a doctoral credential's long-term value.",
+    'Switzerland is known for its academic traditions, research environment, modern technology, and international business culture. These qualities make it an interesting place to explore advanced learning and doctoral research at Dunster Business School.',
   cards: [
     {
-      id: 'gii',
+      id: 'innovation-environment',
+      accent: 'purple',
+      icon: 'trend',
       stat: '#1',
-      title: 'Global Innovation Index',
+      label: 'A Leading Environment for Innovation',
       description:
-        'Switzerland has led the Global Innovation Index for over a decade — producing research methodologies and institutional standards adopted by leading scholars worldwide.',
+        'Switzerland has a strong focus on research, modern technology, and new ideas. Its innovative environment encourages fresh thinking and practical solutions.',
     },
     {
-      id: 'tradition',
+      id: 'educational-heritage',
+      accent: 'blue',
+      icon: 'shield',
       stat: '200+',
-      title: 'Years of Academic Tradition',
+      label: 'Years of Educational Heritage',
       description:
-        'Swiss institutions are built on centuries of intellectual rigour, precision, and a culture of scholarly contribution — values embedded in every Dunster doctoral programme.',
+        'Switzerland has a long history of academic development and learning. Its education culture values knowledge, research, quality, and continuous improvement.',
     },
     {
-      id: 'languages',
+      id: 'national-languages',
+      accent: 'green',
+      icon: 'users',
       stat: '4',
-      title: 'National Languages',
+      label: 'National Languages',
       description:
-        'A genuinely multilingual academic environment that mirrors global scholarship and business — uniquely suited to doctoral candidates from across the world.',
+        "German, French, Italian, and Romansh are Switzerland's four national languages. This cultural variety creates an international setting for learning and professional exchange.",
     },
     {
-      id: 'research-hub',
+      id: 'business-destination',
+      accent: 'gold',
+      icon: 'bolt',
       stat: 'Top 3',
-      title: 'European Research Hub',
+      label: 'International Business Destination',
       description:
-        'Home to ETH Zurich, IMD, University of Zurich, and a thriving private research ecosystem — Switzerland commands serious academic credibility globally.',
+        'Switzerland has a strong international business environment and is home to respected education institutions. Its global outlook offers a wider perspective on management and professional development.',
     },
   ],
   quote:
-    '"A Swiss doctoral credential signals precision, rigour, and global intellectual standing — values that define how the world\'s leading institutions measure academic excellence."',
+    '"Swiss doctoral education brings together academic learning, research interests, and international perspectives in a diverse professional environment."',
 };
 
 export const DUNSTER_PHD_COMPARISON = {
-  eyebrow: 'The Swiss private model',
-  title: 'The Dunster Difference',
+  eyebrow: 'A DIFFERENT APPROACH TO DOCTORAL STUDY',
+  title: 'A PhD Experience Connected to Professional Life',
   subtitle:
-    'Why senior researchers and executives increasingly choose private Swiss business schools for doctoral study over traditional public institutions.',
-  publicTitle: 'Public University',
-  dunsterTitle: 'Dunster Business School',
+    'Explore a doctoral learning approach that brings academic research closer to real business experience. Through the PhD journey at Dunster Business School, you can develop your research interests while building a deeper understanding of business and management.',
+  publicTitle: 'CONVENTIONAL ACADEMIC ROUTE',
+  dunsterTitle: 'DUNSTER BUSINESS SCHOOL PHD',
   rows: [
     {
-      aspect: 'Supervision Access',
-      publicVal: 'Limited supervisor availability — large doctoral cohorts',
-      dunsterVal: 'Dedicated specialist supervisor — regular one-to-one guidance',
-    },
-    {
-      aspect: 'Research Scope',
-      publicVal: 'Theoretical contribution emphasis — academic literature focus',
+      aspect: 'Classroom Experience',
+      publicAspect: 'CLASSROOM EXPERIENCE',
+      publicVal:
+        'Learning may take place in larger groups, with fewer chances for individual discussion.',
+      dunsterAspect: 'FOCUSED ACADEMIC GUIDANCE',
       dunsterVal:
-        'Original scholarship with real-world application and academic contribution',
+        'Explore your research interests with academic guidance throughout your doctoral studies.',
     },
     {
-      aspect: 'Professional Relevance',
-      publicVal: 'Scholarly publishing prioritised over applied outcomes',
+      aspect: 'Theory vs Business',
+      publicAspect: 'THEORY-BASED STUDY',
+      publicVal:
+        'Many programmes place strong attention on academic subjects and established theories.',
+      dunsterAspect: 'BUSINESS PERSPECTIVES',
       dunsterVal:
-        'Research designed to generate professional, strategic, and scholarly impact',
+        'Study business and management ideas through the lens of professional experience.',
     },
     {
-      aspect: 'Flexibility',
-      publicVal: 'Residency requirements and rigid timetables common',
-      dunsterVal: 'Fully online — no residency requirement, zero career disruption',
-    },
-    {
-      aspect: 'Industry Integration',
-      publicVal: 'Faculty primarily academic — limited current industry exposure',
+      aspect: 'Academic Research',
+      publicAspect: 'ACADEMIC RESEARCH',
+      publicVal:
+        'Research often aims to expand knowledge and explore questions within a chosen subject.',
+      dunsterAspect: 'RESEARCH WITH PURPOSE',
       dunsterVal:
-        'Faculty with active industry engagement — research stays close to practice',
+        'Choose research questions connected to business needs, leadership, and organisations.',
     },
     {
-      aspect: 'Candidate Profile',
-      publicVal: 'Predominantly full-time students or early-career researchers',
+      aspect: 'Faculty Interaction',
+      publicAspect: 'FACULTY INTERACTION',
+      publicVal:
+        'Meetings with academic staff may follow planned sessions and formal schedules.',
+      dunsterAspect: 'DOCTORAL RESEARCH SUPPORT',
       dunsterVal:
-        'Senior professionals, executives, and mid-career researchers',
+        'Receive guidance as you shape your research topic and develop your thesis.',
+    },
+    {
+      aspect: 'Practical Relevance',
+      publicAspect: 'PRACTICAL RELEVANCE',
+      publicVal:
+        'Some research topics may be less connected to the challenges professionals face at work.',
+      dunsterAspect: 'WORKPLACE CONNECTIONS',
+      dunsterVal:
+        'Explore how your research can relate to business decisions and professional challenges.',
+    },
+    {
+      aspect: 'Study Commitments',
+      publicAspect: 'STUDY COMMITMENTS',
+      publicVal:
+        'Regular campus attendance and fixed schedules may be harder to balance with work.',
+      dunsterAspect: 'ONLINE LEARNING',
+      dunsterVal:
+        'Explore online study options that may help you balance doctoral work with your career.',
     },
   ],
   autonomyNote:
-    'Dunster Business School operates under Swiss institutional autonomy and is not bound by the Swiss Higher Education Act (HEdA), enabling independent, internationally accredited doctoral research programmes.',
-  aboutEyebrow: 'About Dunster',
-  aboutTitle: 'A Swiss Institution Built for Intellectual Ambition',
+    'A PhD at Dunster Business School offers an opportunity to explore advanced research with a business-focused perspective. Build on your professional knowledge and develop new ideas through doctoral study.',
+  closingBrandLine:
+    'For programme information and application guidance, connect with the HazelBridge team.',
+  aboutEyebrow: 'MEET DUNSTER BUSINESS SCHOOL',
+  aboutTitle: 'Discover a Swiss Setting for Doctoral Studies',
   aboutParagraphs: [
-    "Dunster Business School is a private higher education institution incorporated in Switzerland (ID: CHE-206.619.191), headquartered in Zug — Switzerland's premier business canton and a globally connected centre of research and enterprise.",
-    'The PhD pathway is built for independent researchers and accomplished professionals pursuing original theoretical and practical contributions under dedicated specialist supervision.',
-    'Candidates collaborate across 18+ nationalities, supported by active practitioner-scholars who connect Swiss academic standards with global organisational and policy impact.',
+    'Dunster Business School is based in Zug, Switzerland. It offers a business-focused academic environment for professionals interested in advanced learning, management, and doctoral research.',
+    'The PhD journey gives learners an opportunity to explore important business questions and develop deeper knowledge through research. Students can connect their academic interests with professional experience and gain a better understanding of modern organisations.',
+    'With an international outlook, Dunster Business School brings together people from different countries and professional backgrounds. Through the HazelBridge website, prospective students can explore programme information and find guidance on the next steps towards their doctoral studies.',
   ],
   aboutStats: [
-    { value: 'CHE-206', label: 'Swiss Registered' },
-    { value: '18+', label: 'Nationalities' },
-    { value: 'Zug', label: 'Canton' },
+    { value: 'CHE-206', label: 'Swiss Registration Reference' },
+    { value: '18+', label: 'Nationalities Represented' },
+    { value: 'Zug', label: 'Swiss Canton' },
   ],
 };
 
 export const DUNSTER_PHD_ADVANTAGES = {
-  eyebrow: 'Programme advantages',
-  title: 'Why Scholars Choose Dunster',
+  eyebrow: 'THE SWISS DOCTORAL EXPERIENCE',
+  title: 'What Makes the Dunster PhD Journey Different?',
   subtitle:
-    'Six reasons researchers and senior professionals select a Swiss PhD over other doctoral pathways',
+    'Explore doctoral studies at Dunster Business School in Zug, Switzerland. Develop your research skills, understand modern business challenges, and build advanced knowledge that connects with your professional experience.',
   cards: [
     {
-      id: 'swiss-standards',
+      id: 'swiss-academic-setting',
       icon: 'target',
-      title: 'Swiss Academic Standards',
+      title: 'A Swiss Academic Setting',
       description:
-        'Accredited against European and global quality frameworks — your credential is independently verifiable and internationally respected.',
+        'Discover a learning environment in Zug, Switzerland, with an international outlook and a focus on business education.',
     },
     {
-      id: 'original-research',
+      id: 'research-business-challenges',
       icon: 'bolt',
-      title: 'Original Research Culture',
+      title: 'Research Around Business Challenges',
       description:
-        "The PhD demands a genuine contribution to knowledge. Dunster's research culture supports ambitious, original scholarship with expert guidance.",
+        'Explore questions related to leadership, management, and business growth through focused doctoral research.',
     },
     {
-      id: 'working-scholars',
+      id: 'learning-alongside-career',
       icon: 'users',
-      title: 'Flexible for Working Scholars',
+      title: 'Learning Alongside Your Career',
       description:
-        'Fully online, part-time delivery enables doctoral research without interrupting professional or academic careers.',
+        'Explore study arrangements that may help you continue your professional work while making progress with your PhD.',
     },
     {
-      id: 'scholarly-network',
+      id: 'wider-intl-outlook',
       icon: 'globe',
-      title: 'International Scholarly Network',
+      title: 'A Wider International Outlook',
       description:
-        'Connect with a community of doctoral candidates and researchers across 18+ countries for genuine global academic collaboration.',
+        'Learn about business from different perspectives and explore how organisations work across countries and industries.',
     },
     {
-      id: 'specialist-supervision',
+      id: 'support-through-research',
       icon: 'book',
-      title: 'Specialist Supervision',
+      title: 'Support Through Your Research',
       description:
-        'Supervisors are selected for expertise alignment with your specific research domain — not assigned by availability.',
+        'Build your research topic, organise your ideas, and develop your thesis with appropriate academic guidance.',
     },
     {
-      id: 'multilateral-recognition',
+      id: 'knowledge-future-goals',
       icon: 'target',
-      title: 'Multilateral Recognition',
+      title: 'Knowledge for Future Goals',
       description:
-        'QS 4-Star, EAHEA, QAHE, and ACBSP candidacy create a verifiable recognition profile respected by employers and institutions globally.',
+        'Strengthen your understanding of business strategy and leadership through independent research and advanced study.',
     },
   ],
+  closingNote:
+    'Take the next step towards your academic goals. Visit the HazelBridge website to explore Dunster Business School PhD information and learn about the application process.',
 };
 
 export const DUNSTER_PHD_QUALITY = {
-  ...DUNSTER_QUALITY,
+  eyebrow: 'GLOBAL ACADEMIC CONNECTIONS',
+  title: 'A Wider Network of Academic Recognition',
   subtitle:
-    'A tiered framework of international quality assurance that validates your Dunster PhD credential across institutions and industries',
+    'Based in Zug, Switzerland, the institution reports connections with international education bodies and professional organisations. These associations cover academic quality, business education, and professional development.',
+  flagshipTitle: 'EDUCATION QUALITY AND RECOGNITION',
   flagship: [
     {
       id: 'qs-4',
       name: 'QS 4-Star Rating',
       description:
-        'Awarded by Quacquarelli Symonds — one of the most prestigious global university rating systems, recognising teaching quality, research, and internationalisation.',
+        "QS reviews institutions across areas such as teaching, employability, and international outlook. A 4-Star rating is listed among the school's reported credentials.",
     },
     {
       id: 'eahea',
-      name: 'EAHEA Accreditation',
+      name: 'EAHEA Association',
       description:
-        'European Association for Higher Education Advancement — full institutional accreditation and quality certification confirming Dunster meets the highest European academic standards.',
+        "EAHEA supports the development of higher education. Its association is included in the institution's reported academic connections.",
     },
     {
       id: 'qahe',
-      name: 'QAHE Accreditation',
+      name: 'QAHE Recognition',
       description:
-        'Full accreditation from the International Association for Quality Assurance in Pre-Tertiary & Higher Education — globally recognised across universities, research institutions, and professional bodies.',
+        "QAHE works with education providers on quality improvement and academic development. It is listed among the school's reported affiliations.",
     },
   ],
+  candidacyTitle: 'BUSINESS EDUCATION NETWORKS',
   candidacy: [
     {
       id: 'acbsp',
-      name: 'ACBSP Candidate for Accreditation',
+      name: 'ACBSP Candidacy',
       description:
-        'Recognised candidacy from the Accreditation Council for Business Schools and Programs — validating the business and management doctoral programme against internationally respected standards.',
+        'ACBSP promotes quality and continuous improvement in business education. The institution reports candidacy with this organisation.',
     },
     {
       id: 'aacsb',
-      name: 'AACSB Business Education Alliance Member',
+      name: 'AACSB Alliance Membership',
       description:
-        "The gold standard in business school accreditation, reflecting Dunster's commitment to quality research, faculty excellence, and doctoral student outcomes.",
+        "AACSB connects business schools and education professionals worldwide. An alliance membership is listed among the institution's reported connections.",
     },
   ],
+  otherTitle: 'OTHER INTERNATIONAL AFFILIATIONS',
+  otherAffiliations: [
+    {
+      id: 'aroqa',
+      name: 'AROQA',
+      description:
+        'An organisation focused on supporting education quality across the Arab region, listed through a reported QAHE connection.',
+    },
+    {
+      id: 'conies',
+      name: 'CONIES – Austria',
+      description:
+        'Listed as an institutional membership connected with international higher education supervision.',
+    },
+    {
+      id: 'ace-indonesia',
+      name: 'ACE Indonesia',
+      description:
+        'Included among the reported education-related connections through QAHE.',
+    },
+    {
+      id: 'tcodl-india',
+      name: 'TCODL – India',
+      description:
+        'A reported memorandum of understanding is listed through QAHE with this distance-learning council.',
+    },
+    {
+      id: 'ieb',
+      name: 'International Education Board',
+      description:
+        'Listed through QAHE and associated with the Asia-Pacific Quality Network.',
+    },
+    {
+      id: 'ukaf',
+      name: 'UKAF – CB-035',
+      description:
+        'A reference listed in connection with the accreditation of ISO certification bodies.',
+    },
+    {
+      id: 'ukcert',
+      name: 'UKcert',
+      description:
+        'A UK-based certification body described as working with standards assessment and compliance.',
+    },
+    {
+      id: 'dun-bradstreet',
+      name: 'Dun & Bradstreet',
+      description:
+        'Provides company information, business identity data, and insights used by organisations worldwide.',
+    },
+  ],
+  frameworkEyebrow: 'YOUR ACADEMIC JOURNEY',
+  frameworkTitle: 'Understanding the Standards Behind Doctoral Education',
   frameworkSubtitle:
-    'Each body plays a distinct role in ensuring your PhD carries lasting academic and professional credibility',
+    'Choosing a PhD programme is an important decision. It helps to understand how education organisations assess academic quality and institutional practices. Their work may cover teaching, research, management, and student learning. This information can help you explore the academic environment connected with the PhD programme at Dunster Business School.',
   frameworkCards: [
     {
       id: 'fw-eahea',
       badge: 'EAHEA',
-      title: 'European Academic Validity',
+      title: 'EAHEA – Progress in Higher Education',
       description:
-        'Validates that your research and degree meet European higher education benchmarks — widely recognised by universities, employers, and professional bodies across Europe.',
+        'EAHEA supports the development of higher education. Its work highlights academic growth, improved learning practices, and the value of maintaining quality in education.',
     },
     {
       id: 'fw-qahe',
       badge: 'QAHE',
-      title: 'Global Quality Assurance',
+      title: 'QAHE – Education Quality Practices',
       description:
-        'External review of academic governance, faculty standards, and doctoral process rigour. Provides independent verification of institutional quality to international stakeholders.',
+        'QAHE works to promote quality in education. Its approach can include reviewing how institutions manage academic activities, organise learning, and support students.',
     },
     {
       id: 'fw-acbsp',
       badge: 'ACBSP',
-      title: 'Business Research Standards',
+      title: 'ACBSP – Business Learning Standards',
       description:
-        'Signals that doctoral research in business and management meets globally recognised standards for academic quality — respected by 1,100+ member campuses worldwide.',
+        'ACBSP focuses on business education and its learning outcomes. Its framework gives attention to teaching, student progress, and efforts to improve academic programmes.',
     },
     {
       id: 'fw-qs',
       badge: 'QS Stars',
-      title: 'Research Visibility',
+      title: 'QS Stars – A Look at Education Quality',
       description:
-        'QS ratings are the benchmark employers and universities check first. A 4-Star rating places Dunster among institutions that command respect in academic and professional circles.',
+        "QS Stars reviews selected areas of higher education through a rating system. Its results provide an overview of an institution's performance in the areas included in the assessment.",
     },
   ],
+  ecosystemEyebrow: 'LEARNING BEYOND THE CLASSROOM',
+  ecosystemTitle: 'Explore Professional Fields Connected with Business',
   ecosystemSubtitle:
-    "Dunster's professional affiliations ensure PhD research stays relevant to the industries that shape the modern world",
+    'Research becomes more meaningful when it considers the needs of different industries. Professional organisations provide resources, standards, and knowledge across areas such as finance, technology, project management, and people development. These fields can offer useful context for business and management research.',
   affiliations: [
     {
       id: 'acca',
       code: 'ACCA',
       name: 'Association of Chartered Certified Accountants',
+      title: 'Accounting and Financial Knowledge',
       description:
-        'Silver Learning Partner status. Financial governance and accountability frameworks enrich research in organisational strategy and management.',
+        'ACCA is a global professional accounting body. Its work covers financial reporting, accounting, business management, and professional development.',
     },
     {
       id: 'aws',
       code: 'AWS',
       name: 'Amazon Web Services',
+      title: 'Cloud Technology and Digital Development',
       description:
-        'Cloud computing and AI ecosystem. Grounds technology management research in the infrastructure and platforms transforming every industry.',
+        'AWS provides cloud computing services and digital tools. These areas are relevant to research into technology, business systems, and digital change.',
     },
     {
       id: 'pmi',
       code: 'PMI',
       name: 'Project Management Institute',
+      title: 'Project Planning and Management',
       description:
-        'Global standards for programme and project research. Adds methodological structure to research in change management and complex systems.',
+        'PMI develops resources and professional standards for project management. Its work relates to research on planning, business operations, and organisational development.',
     },
     {
       id: 'comptia',
       code: 'CompTIA',
       name: 'Computing Technology Industry Association',
+      title: 'Information Technology and Digital Skills',
       description:
-        'Technology industry validation. Supports doctoral research in digital transformation, cybersecurity, and information governance.',
+        'CompTIA supports professional learning in technology. Its areas of focus include IT operations, cybersecurity, and technology-related skills.',
     },
     {
       id: 'hrci',
       code: 'HRCI',
       name: 'Human Resource Certification Institute',
+      title: 'People Management and Workplace Development',
       description:
-        'Global HR excellence standards. Provides professional validation for research into talent strategy, organisational behaviour, and people leadership.',
+        'HRCI provides professional HR certifications and learning resources. Its work connects with subjects such as employee development, talent management, and workplace practices.',
     },
   ],
 };
 
 export const DUNSTER_PHD_SPECIALISATIONS = {
-  eyebrow: 'Research specialisations',
-  title: 'PhD Research Areas',
+  eyebrow: 'FIND YOUR RESEARCH DIRECTION',
+  title: 'Discover Areas of Research for Your PhD',
   subtitle:
-    'Choose a research domain where your professional expertise enables original scholarly contribution',
+    'A PhD gives you the chance to study a subject in greater depth. Choose a research area that connects with your interests, experience, and future plans. Explore business topics, examine real challenges, and develop ideas that can add value to your field.',
   items: [
-    'Leadership & Organisational Theory',
-    'Business Strategy & Competitive Intelligence',
-    'Innovation, Technology & Society',
-    'Entrepreneurship & New Venture Research',
-    'Digital Transformation & AI Governance',
-    'Global & Cross-Cultural Management',
-    'Operations Research & Systems Thinking',
-    'Organisational Behaviour & Change',
+    {
+      id: 'business-leadership-decision-making',
+      title: 'Business Leadership and Decision-Making',
+      description:
+        'Explore how leaders guide people, handle challenges, and make decisions. Study the skills and approaches that support responsible business leadership.',
+    },
+    {
+      id: 'business-strategy-planning',
+      title: 'Business Strategy and Long-Term Planning',
+      description:
+        'Examine how organisations set goals, plan ahead, and respond to market changes. Research the choices that can shape business growth.',
+    },
+    {
+      id: 'technology-research-innovation',
+      title: 'Technology, Research and Innovation',
+      description:
+        'Study how technology changes the way businesses work. Explore new ideas, digital tools, and their impact on business practices.',
+    },
+    {
+      id: 'entrepreneurship-creation',
+      title: 'Entrepreneurship and Business Creation',
+      description:
+        'Research how business ideas become real ventures. Explore startup planning, business challenges, and ways to build lasting organisations.',
+    },
+    {
+      id: 'digital-change-organisations',
+      title: 'Digital Change in Modern Organisations',
+      description:
+        'Understand how online platforms, automation, and digital services affect business activities. Study how organisations adapt to changing customer needs.',
+    },
+    {
+      id: 'global-business-cultural',
+      title: 'Global Business and Cultural Relations',
+      description:
+        'Explore how businesses operate in different countries. Study international markets, cultural understanding, and relationships between global teams.',
+    },
+    {
+      id: 'business-operations-improvement',
+      title: 'Business Operations and Process Improvement',
+      description:
+        'Look at how organisations manage their daily work, people, and resources. Research practical ways to improve processes and service quality.',
+    },
+    {
+      id: 'workplace-development-change',
+      title: 'Workplace Development and Organisational Change',
+      description:
+        'Study how workplace culture, employee growth, and leadership influence an organisation. Explore how businesses respond to change and develop over time.',
+    },
   ],
 };
 
 export const DUNSTER_PHD_JOURNEY = {
-  eyebrow: 'From application to award',
-  title: 'Your Doctoral Journey',
-  subtitle: 'A structured, supervised pathway from first contact to doctoral graduation',
+  eyebrow: 'YOUR DOCTORAL JOURNEY',
+  title: 'Your Steps Towards Completing a PhD',
+  subtitle:
+    'Beginning a PhD takes planning, commitment, and a clear research goal. Each stage helps you move from your first enquiry to the completion of your research. Understand the key steps involved in pursuing doctoral studies at Dunster Business School.',
   steps: [
     {
       step: '01',
       tone: 'blue',
       eyebrow: 'STEP 01',
-      title: 'Application & Eligibility Review',
+      title: 'Start Your Application',
       description:
-        'Submit your academic credentials and professional background. Initial assessment and programme fit evaluation within 5 business days.',
+        "Share your academic background, professional details, and research interests. Your submitted information can then be reviewed against the programme's entry requirements.",
     },
     {
       step: '02',
       tone: 'purple',
       eyebrow: 'STEP 02',
-      title: 'Research Proposal Development',
+      title: 'Choose Your Research Topic',
       description:
-        'Develop a structured research proposal including research questions, theoretical framework, and proposed methodology — supported by admissions faculty.',
+        'Select a subject that matches your interests and academic goals. Identify a research question that you would like to explore in greater detail.',
     },
     {
       step: '03',
       tone: 'cyan',
       eyebrow: 'STEP 03',
-      title: 'Supervisor Allocation',
+      title: 'Prepare Your Research Proposal',
       description:
-        'Matched with a specialist supervisor whose expertise aligns with your research domain. Begin regular scheduled supervision sessions.',
+        'Create an outline of your proposed study. Explain the main topic, research aims, and how you plan to investigate the subject.',
     },
     {
       step: '04',
       tone: 'green',
       eyebrow: 'STEP 04',
-      title: 'Literature Review & Methodology',
+      title: 'Build Your Research Foundation',
       description:
-        'Conduct a systematic literature review and finalise your research design under supervisor guidance.',
+        'Read relevant studies, explore existing ideas, and select suitable research methods. This stage helps you develop a strong base for your PhD work.',
     },
     {
       step: '05',
       tone: 'blue',
       eyebrow: 'STEP 05',
-      title: 'Data Collection & Original Research',
+      title: 'Carry Out Your Research',
       description:
-        'Execute your research design — primary or secondary data collection, analysis, and interpretation.',
+        'Collect and study information related to your research question. Review your findings and develop clear points supported by your work.',
     },
     {
       step: '06',
       tone: 'purple',
       eyebrow: 'STEP 06',
-      title: 'Dissertation Writing & Review',
+      title: 'Write and Submit Your Thesis',
       description:
-        'Write, review, and refine your doctoral thesis — typically 70,000–90,000 words of original scholarly contribution.',
+        'Present your research in a clear academic format. Review each chapter, make the required improvements, and prepare your final thesis for assessment.',
     },
     {
       step: '07',
-      tone: 'gold',
+      tone: 'cyan',
       eyebrow: 'STEP 07',
-      badge: 'Graduation',
-      featured: true,
-      title: 'Examination & Graduation',
+      title: 'Complete the Final Evaluation',
       description:
-        'External examination, viva voce defence, and award of the Doctor of Philosophy from Dunster Business School, Switzerland.',
+        'Your thesis is assessed according to the academic requirements. Depending on the programme rules, you may also need to discuss your research in an oral examination.',
+    },
+    {
+      step: '08',
+      tone: 'gold',
+      eyebrow: 'STEP 08',
+      badge: 'Completion',
+      featured: true,
+      title: 'Reach Your Doctoral Goal',
+      description:
+        "After meeting all academic and research requirements, you can progress towards the PhD award, subject to the institution's final approval.",
     },
   ],
 };
 
 export const DUNSTER_PHD_CANDIDATES = {
-  eyebrow: 'Ideal candidates',
-  title: 'Who This Programme Is For',
+  eyebrow: 'IS DOCTORAL STUDY RIGHT FOR YOU?',
+  title: 'Who Can Explore a PhD Journey?',
   subtitle:
-    'The Dunster PhD is designed for those who seek to make a lasting intellectual contribution — in academia, practice, or policy',
+    'A PhD can be a valuable next step for people who want to explore a subject in depth. It may suit professionals, researchers, educators, and individuals who want to develop their knowledge through independent research.',
   tabs: [
     {
-      id: 'researchers-academics',
-      label: 'Researchers & academics',
+      id: 'business-corporate',
+      label: 'Business and Corporate Professionals',
       cards: [
         {
-          id: 'research-scholar',
-          icon: 'cap',
-          title: 'Research scholar',
-          description:
-            'Pursue original scholarship in a flexible environment that supports independent, rigorous academic inquiry',
-        },
-        {
-          id: 'academic-professional',
-          icon: 'users',
-          title: 'Academic professional',
-          description:
-            'Progress to senior faculty, research directorship, or professorial positions with a Swiss doctoral credential',
-        },
-      ],
-    },
-    {
-      id: 'senior-professionals',
-      label: 'Senior professionals',
-      cards: [
-        {
-          id: 'exec-scholars',
-          icon: 'user',
-          title: 'Executive researchers',
-          description:
-            'Translate years of senior management insight into peer-reviewed scholarly work and strategic frameworks.',
-        },
-        {
-          id: 'strategy-leads',
-          icon: 'trend',
-          title: 'Industry strategy directors',
-          description:
-            'Design original empirical investigations addressing complex organisational and market transformations.',
-        },
-      ],
-    },
-    {
-      id: 'entrepreneurs-public',
-      label: 'Entrepreneurs & public sector',
-      cards: [
-        {
-          id: 'policy-researchers',
-          icon: 'shield',
-          title: 'Policy advisors & institutional leads',
-          description:
-            'Produce research that strengthens governance, public administration, and cross-border regulatory frameworks.',
-        },
-        {
-          id: 'venture-founders',
+          id: 'senior-business-leaders',
           icon: 'building',
-          title: 'Founders & advisory principals',
+          title: 'Senior Business Leaders',
           description:
-            'Establish independent intellectual authority backed by a Swiss doctoral credential.',
+            'Explore business challenges through research. Study leadership, organisational decisions, and the factors that influence long-term business development.',
+        },
+        {
+          id: 'directors-department-heads',
+          icon: 'trend',
+          title: 'Directors and Department Heads',
+          description:
+            'Build a deeper understanding of management and organisational practices. Connect your professional experience with structured academic research.',
+        },
+        {
+          id: 'experienced-managers',
+          icon: 'chart',
+          title: 'Experienced Managers',
+          description:
+            'Examine workplace challenges and develop research skills. Explore how evidence and new ideas can support better organisational decisions.',
+        },
+      ],
+    },
+    {
+      id: 'entrepreneurs-independent',
+      label: 'Entrepreneurs and Independent Professionals',
+      cards: [
+        {
+          id: 'business-owners-founders',
+          icon: 'building',
+          title: 'Business Owners and Founders',
+          description:
+            'Study business development, innovation, and market challenges. Turn your interests into research questions that can be explored in depth.',
+        },
+        {
+          id: 'consultants-advisors',
+          icon: 'users',
+          title: 'Consultants and Business Advisors',
+          description:
+            'Develop stronger research skills and explore complex business topics. Use academic study to build a deeper understanding of your professional field.',
+        },
+      ],
+    },
+    {
+      id: 'education-public-sector',
+      label: 'Education and Public Sector Professionals',
+      cards: [
+        {
+          id: 'teachers-academic',
+          icon: 'cap',
+          title: 'Teachers and Academic Professionals',
+          description:
+            'Explore research methods, academic subjects, and new ideas. Develop knowledge that may support future work in education and research.',
+        },
+        {
+          id: 'public-sector-pros',
+          icon: 'shield',
+          title: 'Public Sector Professionals',
+          description:
+            'Study public administration, policy, and institutional development. Explore ways to understand and research challenges within public organisations.',
         },
       ],
     },
@@ -427,55 +586,55 @@ export const DUNSTER_PHD_CANDIDATES = {
 };
 
 export const DUNSTER_PHD_OUTCOMES = {
-  eyebrow: 'After your PhD',
-  title: 'Graduate Outcomes',
+  eyebrow: 'AFTER YOUR DOCTORAL STUDIES',
+  title: 'Where Can Your PhD Take Your Knowledge?',
   subtitle:
-    'What a Dunster PhD enables — in academic, professional, and thought leadership terms',
+    'Completing a PhD can help you develop advanced research skills and a deeper understanding of your chosen subject. Your experience, research area, and career goals may shape how you use this knowledge in professional, academic, or research settings.',
   cards: [
     {
-      id: 'thought-leadership',
-      title: 'Thought Leadership',
+      id: 'contribute-to-field',
+      title: 'Contribute to Your Field',
       description:
-        'Publish research, deliver keynotes, and become the definitive academic voice in your professional domain.',
+        'Share your research through academic writing, professional events, and industry discussions. Help others understand new ideas within your area of study.',
     },
     {
-      id: 'academic-advancement',
-      title: 'Academic Advancement',
+      id: 'explore-academic-work',
+      title: 'Explore Academic Work',
       description:
-        'Qualify for professorial, associate professor, and research director roles at business schools worldwide.',
+        'Build your research profile and explore possible roles in higher education, teaching, and academic development, depending on your qualifications and experience.',
     },
     {
-      id: 'consulting-authority',
-      title: 'Consulting Authority',
+      id: 'develop-research-career',
+      title: 'Develop Your Research Career',
       description:
-        'Command premium engagements as an advisor, researcher, and independent scholar with doctoral standing.',
+        'Use your research knowledge to explore opportunities in research teams, institutions, and organisations that value specialist knowledge.',
     },
     {
-      id: 'board-credibility',
-      title: 'Board-Level Credibility',
+      id: 'strengthen-expertise',
+      title: 'Strengthen Your Professional Expertise',
       description:
-        'The PhD increasingly commands respect in board advisory and governance contexts, particularly in regulated industries.',
+        'Apply the knowledge gained during your doctoral studies to complex questions in your field. Develop a stronger understanding of evidence-based decisions.',
     },
     {
-      id: 'research-capability',
-      title: 'Research Capability',
+      id: 'build-consulting-profile',
+      title: 'Build a Consulting Profile',
       description:
-        'Design rigorous research programmes that influence strategy, policy, and industry practice at the highest level.',
+        'Combine your professional background with research knowledge. Explore opportunities to advise organisations within your area of expertise.',
     },
     {
-      id: 'global-influence',
-      title: 'Global Influence',
+      id: 'open-new-learning',
+      title: 'Open New Areas of Learning',
       description:
-        'Contribute to the international scholarly conversation — publications, citations, and collaborative research networks.',
+        'Continue developing your academic interests through further research, publications, professional learning, or related study opportunities.',
     },
   ],
 };
 
 export const DUNSTER_PHD_ALUMNI = {
-  eyebrow: 'Alumni voices',
-  title: 'What Dunster Graduates Say',
+  eyebrow: 'VOICES FROM THE RESEARCH COMMUNITY',
+  title: 'Stories Behind Doctoral Research',
   subtitle:
-    'Researchers and executives who transformed their intellectual standing through Swiss doctoral education',
+    'Every research journey is different. A doctoral experience can involve new questions, fresh perspectives, and valuable learning. Read experiences shared by graduates to understand what their research journey meant to them.',
   cards: [
     {
       id: 'laksh-narayanan',
@@ -529,10 +688,10 @@ export const DUNSTER_PHD_ALUMNI = {
 };
 
 export const DUNSTER_PHD_CREDENTIALS = {
-  eyebrow: 'Credentials',
-  title: 'Your Doctoral Achievement',
+  eyebrow: 'YOUR RESEARCH ACHIEVEMENT',
+  title: 'Documents Connected with PhD Completion',
   subtitle:
-    'Official PhD credentials recognised globally for academic and professional advancement.',
+    "Completing a PhD involves meeting the required academic and research standards. Depending on the institution's regulations, graduates may receive official academic documents that record their studies and research work.",
   certificate: {
     certNo: 'Registry ID : CHE-206.619.191',
     date: 'Zug, Switzerland',
@@ -550,87 +709,130 @@ export const DUNSTER_PHD_CREDENTIALS = {
     caption: 'Official Dunster Business School PhD Certificate',
   },
   items: [
-    'Doctor of Philosophy Degree',
-    'Academic Transcript',
-    'Thesis Completion Record',
-    'Research Supervision Record',
-    'Alumni Membership',
-    'Graduation Eligibility',
+    {
+      title: 'PhD Degree Certificate',
+      description:
+        'The official degree certificate is issued after the candidate fulfils the academic requirements and receives final approval for the award.',
+    },
+    {
+      title: 'Academic Transcript',
+      description:
+        "An academic transcript records the candidate's academic progress and results, where applicable under the programme structure.",
+    },
+    {
+      title: 'Final Research Thesis',
+      description:
+        "The completed thesis presents the candidate's research question, study methods, findings, and conclusions.",
+    },
+    {
+      title: 'Research Records',
+      description:
+        'Relevant research documents may provide a record of the work completed during the doctoral study process.',
+    },
+    {
+      title: 'Graduate Network',
+      description:
+        'Graduates may have opportunities to stay connected with other researchers and professionals through available alumni activities.',
+    },
+    {
+      title: 'Completion and Graduation',
+      description:
+        "Graduation follows the successful completion of the required academic process and the institution's final approval.",
+    },
   ],
+};
+
+export const DUNSTER_PHD_FAQS_META = {
+  eyebrow: 'SUPPORT FOR YOUR NEXT STEP',
+  title: 'Common Questions About PhD Study',
+  subtitle:
+    'Planning to pursue a PhD? Find helpful information about research, admission, academic requirements, and the doctoral study process. For programme-specific details, contact HazelBridge before making your application.',
 };
 
 export const DUNSTER_PHD_FAQS = [
   {
-    id: 'degree',
-    question: 'What degree will I receive upon completion?',
+    id: 'degree-awarded',
+    question: 'What qualification is awarded after completing the PhD?',
     answer:
-      'Upon successful examination and viva voce defence of your dissertation, you are awarded the Doctor of Philosophy (PhD) by Dunster Business School, Zug, Switzerland.',
+      "The PhD award is subject to the institution's official degree-awarding authority and academic regulations. Confirm the awarding institution and the exact qualification details with HazelBridge before applying.",
   },
   {
-    id: 'international-recognition',
-    question: 'Is the Dunster PhD recognised internationally?',
+    id: 'use-another-country',
+    question: 'Can I use my PhD qualification in another country?',
     answer:
-      'Yes. Dunster holds a QS 4-Star rating, full EAHEA and QAHE accreditations, ACBSP candidacy, and AACSB Business Education Alliance membership, giving your credential strong multilateral credibility worldwide.',
+      'Recognition can vary between countries, employers, universities, and professional bodies. Check the relevant authority’s requirements in the country where you plan to use your qualification.',
   },
   {
-    id: 'swiss-private-model',
-    question:
-      'What is the Swiss private model and how does it differ from a state university?',
+    id: 'private-vs-public',
+    question: 'How is a private business school different from a public university?',
     answer:
-      'Dunster operates under Swiss institutional autonomy outside the Swiss Higher Education Act (HEdA), pairing Swiss academic rigour with dedicated one-to-one supervision, practitioner-engaged faculty, and fully online flexibility without residency requirements.',
+      'Private institutions and public universities can operate under different legal and academic arrangements. Their approval, degree-awarding powers, and recognition depend on the applicable rules. Review these details before choosing a programme.',
+  },
+  {
+    id: 'how-long-phd',
+    question: 'How long does it take to complete a PhD?',
+    answer:
+      'The time required depends on the programme structure, research subject, academic progress, and thesis requirements. Contact HazelBridge for the confirmed duration and study schedule.',
+  },
+  {
+    id: 'pursue-while-working',
+    question: 'Can I pursue a PhD while working?',
+    answer:
+      "Some doctoral candidates continue working while carrying out their research. Whether this is possible depends on the programme's study format, supervision arrangements, and academic commitments.",
+  },
+  {
+    id: 'qualifications-needed',
+    question: 'What qualifications are needed to apply?',
+    answer:
+      'PhD entry requirements commonly include relevant previous academic qualifications and a suitable research background. The exact criteria may differ, so ask HazelBridge to confirm the accepted qualifications and application documents.',
+  },
+  {
+    id: 'candidate-research',
+    question: 'What does a PhD candidate do during research?',
+    answer:
+      'A candidate usually selects a research subject, develops a proposal, studies existing academic work, and chooses suitable research methods. The process may also involve collecting information, analysing findings, and preparing a final thesis.',
+  },
+  {
+    id: 'receive-guidance',
+    question: 'Will I receive guidance during my research?',
+    answer:
+      "Research guidance arrangements depend on the institution's academic structure. Ask about supervisor allocation, progress reviews, research support, and communication with academic staff before enrolling.",
+  },
+  {
+    id: 'gulf-region',
+    question: 'Can I use my PhD qualification in the Gulf region?',
+    answer:
+      'Acceptance of an international qualification can differ across Gulf countries and organisations. Check the rules of the relevant education authority, employer, or professional body before making an enrolment decision.',
+  },
+  {
+    id: 'language-phd',
+    question: 'Which language is used for PhD study?',
+    answer:
+      "The teaching and research language depends on the programme's official arrangements. Confirm the language used for academic guidance, research submissions, and final assessment before applying.",
   },
   {
     id: 'phd-vs-dba',
-    question: 'How is a PhD different from a DBA?',
+    question: 'What is the difference between a PhD and a DBA?',
     answer:
-      'The PhD focuses on original scholarly knowledge contribution, theoretical depth, and peer-reviewed academic or policy research, whereas the DBA emphasises applied executive problem-solving within an organisation.',
+      'A PhD generally focuses on developing original research and contributing to academic knowledge. A Doctor of Business Administration (DBA) usually focuses on research connected with business and professional practice. Their aims and research approaches can differ.',
   },
   {
-    id: 'duration',
-    question: 'How long does the PhD take?',
+    id: 'after-completing-phd',
+    question: 'What can I do after completing a PhD?',
     answer:
-      'The PhD programme typically takes 36 to 48 months depending on your research complexity, empirical data collection, and thesis completion timeline.',
-  },
-  {
-    id: 'while-working',
-    question: 'Can I complete the PhD while working?',
-    answer:
-      'Yes. Delivery is fully online or blended with zero residency requirements so senior professionals, academics, and researchers can complete doctoral study without career interruption.',
-  },
-  {
-    id: 'entry-requirements',
-    question: 'What are the entry requirements?',
-    answer:
-      "Applicants typically hold a Master's degree (or equivalent) with strong research readiness and a clear preliminary research proposal.",
-  },
-  {
-    id: 'research-process',
-    question: 'What does the research process involve?',
-    answer:
-      'You progress from eligibility review and research proposal development into systematic literature review, methodology design, original data collection, writing a 70,000–90,000 word dissertation, and external viva voce examination.',
-  },
-  {
-    id: 'dedicated-supervisor',
-    question: 'Will I have a dedicated supervisor?',
-    answer:
-      'Yes. You are matched one-to-one with a specialist supervisor aligned with your specific research area for scheduled regular guidance throughout your candidacy.',
-  },
-  {
-    id: 'gulf-asia',
-    question: 'Is the PhD recognised in the Gulf and Asia?',
-    answer:
-      'Dunster attracts scholars across the UAE, Saudi Arabia, Qatar, India, Singapore, Mauritius, and Africa, with QS 4-Star, EAHEA, QAHE, and ACBSP candidacy supporting international employer and academic verification.',
-  },
-  {
-    id: 'language',
-    question: 'What language is the programme delivered in?',
-    answer:
-      'The Dunster PhD programme is delivered in English for an international cohort.',
-  },
-  {
-    id: 'career-outcomes',
-    question: 'What career outcomes can I expect after graduating?',
-    answer:
-      'Graduates advance into university faculty and research director posts, senior policy advisory roles, board governance, R&D leadership, and international thought leadership.',
+      'Depending on your subject, experience, and qualification recognition, a PhD may support opportunities in research, higher education, specialist roles, consulting, and professional development.',
   },
 ];
+
+export const DUNSTER_PHD_CLOSING_CTA = {
+  eyebrow: 'TAKE YOUR NEXT ACADEMIC STEP',
+  title: 'Start Planning Your Doctoral Research Journey',
+  subtitle:
+    'Explore your research interests and learn more about the PhD programme at Dunster Business School. Visit HazelBridge for programme information and guidance on the next steps.',
+  primaryLabel: 'Explore PhD Programme',
+  primaryTarget: { page: 'all-phd' },
+  secondaryLabel: 'Book a Consultation',
+  secondaryTarget: { page: 'contact', hash: '#consultation-form' },
+  thirdLabel: 'Download Programme Brochure',
+  thirdTarget: { page: 'contact', hash: '#consultation-form' },
+};

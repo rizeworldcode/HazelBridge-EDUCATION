@@ -11,19 +11,30 @@ import Faq from '../sections/Faq/Faq';
 import AiAdviserCta from '../sections/AiAdviserCta/AiAdviserCta';
 import Footer from '../components/Footer/Footer';
 import FloatingActions from '../components/FloatingActions/FloatingActions';
+import { useRouter } from '../context/useRouter';
 import { LSBS_HONORARY_DATA } from '../data/lsbsHonoraryData';
 
 /**
  * London School of Business & Science (LSBS) Honorary Doctorate — Doctor Honoris Causa page.
  */
 export default function LsbsHonoraryPage() {
+  const { navigate } = useRouter();
+
   return (
     <>
       <Navbar />
       <main>
-        <DoctoralHero data={LSBS_HONORARY_DATA} />
+        <DoctoralHero
+          data={LSBS_HONORARY_DATA}
+          layout="split"
+          showActions={true}
+          onPrimaryClick={() => navigate('contact', '#consultation-form')}
+          onSecondaryClick={() => navigate('contact', '#consultation-form')}
+          onThirdClick={() => navigate('contact', '#consultation-form')}
+        />
         <DoctoralInstitution
           data={LSBS_HONORARY_DATA.institution}
+          layout="split-cards"
           surface={true}
         />
         <DoctoralAdvantages
@@ -53,33 +64,42 @@ export default function LsbsHonoraryPage() {
           surface={false}
         />
         <DoctoralOutcomes
-          data={LSBS_HONORARY_DATA.lsbsDifference}
-          columns={3}
+          data={LSBS_HONORARY_DATA.benefitsOfRecognition}
+          columns={4}
           surface={true}
+        />
+        <DoctoralOutcomes
+          data={LSBS_HONORARY_DATA.whyHazelBridge}
+          columns={3}
+          surface={false}
         />
         <DoctoralAdvantages
           data={LSBS_HONORARY_DATA.institutionalCredentials}
           columns={2}
-          surface={false}
+          surface={true}
         />
         <DoctoralGallery
           data={LSBS_HONORARY_DATA.gallery}
-          surface={true}
-        />
-        <Faq
-          eyebrow="Common Questions"
-          title="Frequently Asked Questions"
-          subtitle="Everything you need to understand before initiating your LSBS Doctor Honoris Causa nomination"
-          items={LSBS_HONORARY_DATA.faqs}
           surface={false}
         />
+        <Faq
+          eyebrow={LSBS_HONORARY_DATA.faqsMeta.eyebrow}
+          title={LSBS_HONORARY_DATA.faqsMeta.title}
+          subtitle={LSBS_HONORARY_DATA.faqsMeta.subtitle}
+          items={LSBS_HONORARY_DATA.faqs}
+          surface={true}
+        />
         <AiAdviserCta
-          eyebrow="Your Legacy Awaits"
-          title="Honour Your Lifetime of Achievement"
-          subtitle="Submit your credentials for a confidential, obligation-free assessment by our senior facilitation team. Discover whether you qualify for the LSBS Doctor Honoris Causa."
-          primaryLabel="Start Confidential Assessment"
-          middleLabel="Book Consultation"
-          secondaryLabel="Download Brochure"
+          eyebrow={LSBS_HONORARY_DATA.closingCta.eyebrow}
+          title={LSBS_HONORARY_DATA.closingCta.title}
+          subtitle={LSBS_HONORARY_DATA.closingCta.subtitle}
+          showActions={true}
+          primaryLabel={LSBS_HONORARY_DATA.closingCta.primaryLabel}
+          primaryTarget={LSBS_HONORARY_DATA.closingCta.primaryTarget}
+          secondaryLabel={LSBS_HONORARY_DATA.closingCta.secondaryLabel}
+          secondaryTarget={LSBS_HONORARY_DATA.closingCta.secondaryTarget}
+          thirdLabel={LSBS_HONORARY_DATA.closingCta.thirdLabel}
+          thirdTarget={LSBS_HONORARY_DATA.closingCta.thirdTarget}
           theme="gold"
         />
       </main>

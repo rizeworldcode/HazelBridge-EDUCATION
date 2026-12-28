@@ -2,477 +2,539 @@ export const KENNEDY_DBA_DATA = {
   universityName: 'KENNEDY UNIVERSITY',
   universityShort: 'KU',
   universityAccent: '#166534',
-  programmeBadge: 'DBA Programme',
-  eyebrow: 'KENNEDY UNIVERSITY · USA / FRANCE',
-  title: 'Doctor of Business Administration',
+  programmeBadge: 'Kennedy University · USA / France',
+  eyebrow: 'DOCTORAL STUDY OPTION',
+  title: 'Explore a Doctorate in Business Administration',
   subtitle:
-    'Doctoral advancement through globally connected academic pathways. Research-led executive education for experienced professionals seeking the highest academic distinction.',
+    'Discover a DBA pathway for experienced professionals who want to take their business knowledge further. Explore management ideas, study practical business issues and gain a deeper understanding of leadership and organisational growth.',
+  primaryLabel: 'Discuss Your Study Options',
+  secondaryLabel: 'Get Programme Brochure',
   bannerImage:
     'https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1400&q=80',
   bannerAlt: 'Executive partnership handshake',
   meta: [
-    { label: 'COUNTRY', value: 'USA / France' },
-    { label: 'DELIVERY MODE', value: 'Online' },
-    { label: 'DURATION', value: '24–36 Months' },
-    { label: 'LANGUAGE', value: 'English' },
-    { label: 'INTAKE', value: 'Rolling' },
+    { label: 'Study Location', value: 'United States and France' },
+    { label: 'Learning Format', value: 'Online Study' },
+    { label: 'Expected Study Period', value: '2–3 Years' },
+    { label: 'Teaching Language', value: 'English/Hindi' },
+    { label: 'Admission Schedule', value: 'Year-Round Admissions' },
   ],
   institution: {
-    eyebrow: 'ABOUT KENNEDY UNIVERSITY',
-    title: 'Global Academic Institution',
+    eyebrow: 'About Kennedy University',
+    title: 'An International Organization for Higher Education',
     campusImage:
       'https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1000&q=80',
     campusAlt: 'Kennedy University campus building',
-    factsTitle: 'Key institutional facts',
+    factsTitle: 'University at a Glance',
     facts: [
       {
         id: 'presence',
         icon: 'globe',
-        title: 'Global Presence',
-        description: 'USA, France, and multiple African regions',
+        title: 'International Reach',
+        description:
+          'Institutional presence in the United Kingdom, France and several parts of USA.',
       },
       {
         id: 'experience',
         icon: 'ribbon',
-        title: '25+ Years Experience',
-        description: 'Established track record in doctoral education',
+        title: 'Experience in Doctoral Education',
+        description: 'More than 10 years of experience in higher education.',
       },
       {
         id: 'graduates',
         icon: 'users',
-        title: '5 000+ Graduates',
-        description: 'Distributed across 18+ countries',
+        title: 'Graduate Community',
+        description: 'Over 4,000 graduates from more than 16 countries.',
       },
     ],
   },
   advantages: {
-    eyebrow: 'COMPETITIVE ADVANTAGES',
-    title: 'Why Professionals Choose Kennedy University',
+    eyebrow: 'Why Choose Our DBA Programme',
+    title: 'Grow Your Business Knowledge',
     subtitle:
-      'Distinctive benefits that set our DBA programme apart from traditional doctoral pathways',
+      'HazelBridge helps professionals build business knowledge, improve research skills, and grow their careers.',
     cards: [
       {
-        id: 'flexible-research',
+        id: 'flexible-study',
         icon: 'bolt',
-        title: 'Flexible Research Model',
+        title: 'Flexible Study Options',
         description:
-          'Pursue original research that aligns with your professional context and career goals',
+          'Study while working. Manage your learning alongside your job and daily tasks.',
       },
       {
-        id: 'intl-network',
+        id: 'global-learning',
         icon: 'globe',
-        title: 'International Academic Network',
+        title: 'Global Learning Opportunities',
         description:
-          'Access faculty and peer networks spanning 18+ countries for global collaboration',
+          'Explore business ideas and experiences from different countries.',
       },
       {
-        id: 'exec-structure',
+        id: 'working-professionals',
         icon: 'users',
-        title: 'Executive-Friendly Structure',
+        title: 'Made for Working Professionals',
         description:
-          'Part-time delivery designed for working professionals managing demanding roles',
+          'Balance your studies with your job, business, and personal life.',
       },
       {
-        id: 'faculty-exposure',
+        id: 'learn-from-experts',
         icon: 'book',
-        title: 'Global Faculty Exposure',
+        title: 'Learn From Experts',
         description:
-          'Learn from leading academics and practitioners with international expertise',
+          'Gain useful knowledge from experienced teachers and business professionals.',
       },
       {
-        id: 'cross-border',
+        id: 'international-exposure',
         icon: 'target',
-        title: 'Cross-Border Recognition',
+        title: 'International Exposure',
         description:
-          'Credentials recognised across multiple jurisdictions and professional sectors',
+          'Understand global business practices and explore new career opportunities.',
       },
       {
-        id: 'applied-research',
+        id: 'practical-research',
         icon: 'bolt',
-        title: 'Applied Research Focus',
+        title: 'Practical Business Research',
         description:
-          'Conduct research that solves real-world business and organisational challenges',
+          'Work on real business topics, leadership ideas, and management challenges.',
       },
     ],
   },
   accreditation: {
-    eyebrow: 'GLOBAL ACCREDITATION',
-    title: 'Recognition & Institutional Standing',
-    subtitle: 'Kennedy University holds accreditation from leading international bodies',
+    eyebrow: 'International Quality & Recognition',
+    title: 'Our Academic Credentials',
+    subtitle:
+      'HazelBridge focuses on quality education, strong academic standards, and international learning opportunities.',
     cards: [
       {
-        id: 'qahe',
+        id: 'quality-assurance',
         icon: 'ribbon',
-        title: 'QAHE Accreditation',
+        title: 'Quality Assurance',
         description:
-          'Full accreditation from the International Association for Quality Assurance in Higher Education',
+          'Learn about the quality standards and reviews that support academic education.',
       },
       {
-        id: 'french-reg',
+        id: 'french-registration',
         icon: 'pin',
-        title: 'French Higher Education Registration',
+        title: 'French Education Registration',
         description:
-          "Registered as a Centre d'enseignement à distance under the French Education Code",
+          "Explore the institution's education registration and its status under French regulations.",
       },
       {
-        id: 'intl-partnerships',
+        id: 'global-connections',
         icon: 'link',
-        title: 'International Academic Partnerships',
+        title: 'Global Academic Connections',
         description:
-          'Strategic partnerships with EIMS, ECI, University of Pacific, and leading institutions worldwide',
+          'Connect with international education providers and discover new learning opportunities.',
       },
       {
-        id: 'eclbs',
+        id: 'business-membership',
         icon: 'cap',
-        title: 'ECLBS Membership',
+        title: 'Business Education Membership',
         description:
-          'Member of the European Council of Leading Business Schools with international quality standards',
+          'Connect with organisations that support quality business and management education.',
       },
       {
-        id: 'govt-reg',
+        id: 'official-registrations',
         icon: 'file',
-        title: 'Government Registrations',
+        title: 'Official Registrations',
         description:
-          'Registered with Florida Department of State and recognised by Galmudug and Hirshabelle States',
+          "Explore the institution's official records and registration details.",
       },
       {
-        id: 'undesa',
+        id: 'intl-org-listing',
         icon: 'globe',
-        title: 'UN DESA Listing',
+        title: 'International Organisation Listing',
         description:
-          'Listed in the UN Department of Economic and Social Affairs database of recognised institutions',
+          'Find information about institutional listings and international education networks.',
       },
     ],
-    partnersHeading: 'Academic partners',
-    partnersSubtitle: 'Collaborate across a network of leading international institutions',
+    partnersHeading: 'Our Global Education Network',
+    partnersSubtitle:
+      'HazelBridge connects with international education providers to create learning, research, and academic growth opportunities.',
     partners: [
       {
         id: 'eims',
         name: 'European Institute for Medical Studies (EIMS)',
-        country: 'MALTA',
+        country: 'Malta',
         description:
-          'Joint research initiatives and academic collaboration in healthcare innovation',
+          'Explore shared research interests and academic activities in healthcare and medical education.',
       },
       {
         id: 'eci',
         name: 'European College of Innovation (ECI)',
-        country: 'MALTA',
+        country: 'Malta',
         description:
-          'Collaborative programmes in innovation and technology-driven business research',
+          'Discover learning opportunities related to new technologies, business ideas, and innovation.',
       },
       {
         id: 'uop',
-        name: 'University of Pacific',
+        name: 'University of the Pacific',
         country: 'USA',
         description:
-          'Dual degree pathways and credit transfer agreements for graduate students',
+          'Explore possible study routes, academic credit arrangements, and graduate learning options.',
       },
       {
         id: 'riau',
         name: 'College of Pharmaceutical Sciences Riau',
-        country: 'INDONESIA',
+        country: 'Indonesia',
         description:
-          'Joint research, academic exchanges, and collaborative seminar programmes',
+          'Learn about shared academic interests, research activities, and educational events.',
       },
       {
         id: 'taongi',
         name: 'Taongi National University',
-        country: 'LIBERIA',
+        country: 'Liberia',
         description:
-          'Credit recognition and student transfer pathways for programme continuation',
+          'Explore academic progression options and possible credit recognition for continuing studies.',
       },
       {
         id: 'kbs',
         name: 'KBS Sport College',
-        country: 'SOUTH KOREA',
+        country: 'South Korea',
         description:
-          'Academic collaboration and specialised research in sports management and leadership',
+          'Discover academic interests in sports education, management, and leadership development.',
       },
     ],
   },
   specialisations: {
-    eyebrow: 'AREAS OF FOCUS',
-    title: 'Doctoral Research Specialisations',
+    eyebrow: 'Academic Fields',
+    title: 'Explore Your Business Research Interests',
     subtitle:
-      'Choose research areas aligned with your professional expertise and career ambitions',
+      'HazelBridge offers different business research areas to help professionals explore their interests and build advanced knowledge.',
     items: [
-      'Business Strategy',
-      'Leadership Development',
-      'Innovation & Technology',
-      'Organisational Development',
-      'Digital Transformation',
-      'Entrepreneurship',
-      'Global Management',
-      'Strategic Planning',
+      {
+        id: 'business-growth',
+        title: 'Business Growth & Planning',
+        description:
+          'Study how businesses set goals, make decisions, and achieve long-term growth.',
+      },
+      {
+        id: 'leadership-skills',
+        title: 'Leadership Skills',
+        description:
+          'Explore better ways to guide teams, manage people, and lead organisations.',
+      },
+      {
+        id: 'technology-innovation',
+        title: 'Technology & Innovation',
+        description:
+          'Understand how new ideas and modern technology can improve business performance.',
+      },
+      {
+        id: 'workplace-development',
+        title: 'Workplace Development',
+        description:
+          'Learn how organisations improve teamwork, employee skills, and daily operations.',
+      },
+      {
+        id: 'digital-business-change',
+        title: 'Digital Business Change',
+        description:
+          'Explore how digital tools help businesses improve services and work processes.',
+      },
+      {
+        id: 'starting-growing-business',
+        title: 'Starting & Growing a Business',
+        description:
+          'Study business ideas, new ventures, and ways to build successful companies.',
+      },
+      {
+        id: 'international-business',
+        title: 'International Business',
+        description:
+          'Understand global markets, international trade, and business across countries.',
+      },
+      {
+        id: 'business-decision-making',
+        title: 'Business Decision Making',
+        description:
+          'Learn how planning, research, and clear decisions support business success.',
+      },
     ],
   },
   journey: {
-    eyebrow: 'YOUR DOCTORAL JOURNEY',
-    title: 'From Application to Degree',
-    subtitle: 'A clear, structured pathway from your first enquiry to doctoral award',
-    phase1Label: 'Phase 1 — Admissions',
+    eyebrow: 'Your Study Path',
+    title: 'Your Path to a DBA Degree',
+    subtitle:
+      'Kennedy University guides you through each stage of your doctoral studies, from your first application to your final research assessment.',
+    phase1Label: 'PHASE 1 — ADMISSION PROCESS',
+    phase1Heading: 'Getting Started',
+    phase1Subtitle: 'Your first steps towards joining the DBA programme.',
     phase1Steps: [
       {
-        step: 1,
-        title: 'Eligibility Review',
+        step: '01',
+        title: 'Academic Background Check',
         description:
-          'Assessment of your academic background and professional experience (Weeks 1–2)',
+          'Review your education and work experience to understand your eligibility.',
+        duration: 'Suggested duration: Weeks 1–2',
       },
       {
-        step: 2,
-        title: 'Application & Interview',
+        step: '02',
+        title: 'Application & Selection',
         description:
-          'Comprehensive application form, research intent statement, and selection interview (Weeks 3–6)',
+          'Submit your application and research interests. Complete the required selection process.',
+        duration: 'Suggested duration: Weeks 3–6',
       },
       {
-        step: 3,
-        title: 'Enrolment & Onboarding',
+        step: '03',
+        title: 'Admission & Registration',
         description:
-          'Document verification, admission offer, and programme commencement (Weeks 7–8)',
+          'Complete your document checks, receive your admission decision, and prepare to begin.',
+        duration: 'Suggested duration: Weeks 7–8',
       },
     ],
-    phase2Label: 'Phase 2 — Academic Timeline',
+    phase2Label: 'PHASE 2 — DOCTORAL STUDIES',
+    phase2Heading: 'Your Research Journey',
+    phase2Subtitle: 'Build your research skills and complete your doctoral work.',
     phase2Steps: [
       {
-        duration: 'MONTHS 1–4',
-        title: 'Research Proposal Development',
+        duration: 'Months 1–4',
+        title: 'Research Planning',
         description:
-          'Work with your assigned supervisor to refine your dissertation topic, research methodology, and scholarly framework',
+          'Choose your research topic and prepare a clear plan with academic guidance.',
       },
       {
-        duration: 'MONTHS 5–30',
-        title: 'Research & Dissertation',
+        duration: 'Months 5–30',
+        title: 'Research & Thesis Writing',
         description:
-          'Conduct original research, gather data, and develop your doctoral dissertation with ongoing supervisor guidance',
+          'Carry out your research, study the results, and write your doctoral thesis with supervisor support.',
       },
       {
-        duration: 'MONTHS 31–36',
-        title: 'Examination & Award',
+        duration: 'Months 31–36',
+        title: 'Final Review & Assessment',
         description:
-          'Thesis submission, viva voce examination, revisions, and formal degree conferment',
-      },
-    ],
-  },
-  experience: {
-    eyebrow: 'HOW YOU WILL LEARN',
-    title: 'The Learning Experience',
-    subtitle: 'Multi-faceted support throughout your doctoral journey',
-    cards: [
-      {
-        id: 'online-platform',
-        title: 'Online Learning Platform',
-        description:
-          'Comprehensive digital learning resources, research materials, and academic databases available 24/7',
-      },
-      {
-        id: 'supervision',
-        title: 'Research Supervision',
-        description:
-          'One-on-one guidance from experienced supervisors with expertise in your research specialisation',
-      },
-      {
-        id: 'academic-support',
-        title: 'Academic Support',
-        description:
-          'Research methodology workshops, writing clinics, and academic skills development throughout your journey',
-      },
-      {
-        id: 'faculty-access',
-        title: 'Faculty Access',
-        description:
-          'Direct interaction with leading academics through seminars, webinars, and consultation sessions',
-      },
-      {
-        id: 'library',
-        title: 'Library Resources',
-        description:
-          'Unlimited access to academic journals, databases, and scholarly publications for research',
-      },
-      {
-        id: 'peer-network',
-        title: 'Peer Network',
-        description:
-          'Collaboration with fellow doctoral candidates across 18+ countries and diverse professional backgrounds',
+          'Submit your thesis, attend the final examination, complete any required changes, and receive your degree if all requirements are met.',
       },
     ],
   },
   profiles: {
-    eyebrow: 'PROFESSIONAL PROFILES',
-    title: 'Who Is This Programme Designed For?',
+    eyebrow: 'Who Can Apply?',
+    title: 'Is Our DBA Programme Right for You?',
     subtitle:
-      'The DBA is ideal for experienced professionals seeking doctoral credentials and thought leadership',
+      'HazelBridge is designed for professionals who want to improve their business knowledge, develop research skills, and grow in their careers.',
     tabs: [
       {
         id: 'corporate-leaders',
-        label: 'Corporate leaders',
+        label: 'Corporate Leaders',
         cards: [
           {
-            id: 'c-level',
+            id: 'senior-business-leaders',
             icon: 'user',
-            title: 'C-Level Executives',
+            title: 'Senior Business Leaders',
             description:
-              'CEOs, CFOs, and senior leaders advancing to thought leadership and academic recognition',
+              'For experienced leaders who want to strengthen their business knowledge and take on wider responsibilities.',
           },
           {
-            id: 'senior-managers',
+            id: 'experienced-managers',
             icon: 'chart',
-            title: 'Senior Managers',
+            title: 'Experienced Managers',
             description:
-              'Senior professionals with 10+ years experience pursuing advanced academic qualifications',
+              'For managers looking to improve their leadership skills and handle complex business challenges.',
           },
         ],
       },
       {
         id: 'entrepreneurs',
-        label: 'Entrepreneurs & consultants',
+        label: 'Entrepreneurs & Consultants',
         cards: [
           {
-            id: 'founders',
+            id: 'entrepreneurs-owners',
             icon: 'building',
-            title: 'Founders & Business Owners',
+            title: 'Entrepreneurs & Business Owners',
             description:
-              'Entrepreneurs translating practical venture leadership into formal doctoral standing',
+              'For business owners who want to explore new ideas, improve decisions, and grow their companies.',
           },
           {
-            id: 'consultants',
+            id: 'independent-consultants',
             icon: 'users',
-            title: 'Management Consultants',
+            title: 'Independent Consultants',
             description:
-              'Independent advisors elevating client credibility and global advisory authority',
+              'For consultants who want to build deeper knowledge and improve their professional expertise.',
           },
         ],
       },
       {
         id: 'academic-public',
-        label: 'Academic & public sector',
+        label: 'Academic & Public Sector',
         cards: [
           {
-            id: 'educators',
+            id: 'teachers-researchers',
             icon: 'cap',
-            title: 'Educators & Researchers',
+            title: 'Teachers & Researchers',
             description:
-              'Academic leaders seeking applied doctoral research and scholarly publishing opportunities',
+              'For academic professionals interested in advanced business studies and practical research.',
           },
           {
-            id: 'public-sector',
+            id: 'public-sector-professionals',
             icon: 'shield',
-            title: 'Public Sector Directors',
+            title: 'Public Sector Professionals',
             description:
-              'Policy and institutional leaders advancing evidence-based governance and strategy',
+              'For professionals who want to improve their management and leadership knowledge.',
           },
         ],
       },
     ],
   },
-  outcomes: {
-    eyebrow: 'YOUR FUTURE',
-    title: 'Recognition & Graduate Outcomes',
-    subtitle: 'What Kennedy University DBA graduates achieve',
+  experience: {
+    eyebrow: 'How Learning Works at KennedyUniversity',
+    title: 'Support Throughout Your DBA Studies',
+    subtitle:
+      'Kennedy University provides learning resources, academic guidance, and research support to help you throughout your doctoral studies.',
     cards: [
       {
-        id: 'career',
-        title: 'Career Advancement',
-        description: 'C-level and thought leadership positions',
+        id: 'digital-study-materials',
+        title: 'Digital Study Materials',
+        description:
+          'Access useful study materials, research documents, and online learning resources to support your studies.',
       },
       {
-        id: 'academic',
-        title: 'Academic Progression',
-        description: 'University teaching and research positions',
+        id: 'personal-research-guidance',
+        title: 'Personal Research Guidance',
+        description:
+          'Get guidance from an academic supervisor to plan your research and develop your ideas.',
       },
       {
-        id: 'recognition',
-        title: 'Professional Recognition',
-        description: 'Publishing and speaking opportunities',
+        id: 'academic-skills-development',
+        title: 'Academic Skills Development',
+        description:
+          'Improve your research, writing, and study skills with helpful academic guidance.',
       },
       {
-        id: 'global',
-        title: 'Global Opportunities',
-        description: 'International business and consulting roles',
+        id: 'meet-academic-experts',
+        title: 'Meet Academic Experts',
+        description:
+          'Take part in academic discussions, online sessions, and meetings with experienced educators.',
+      },
+      {
+        id: 'online-research-library',
+        title: 'Online Research Library',
+        description:
+          'Find useful journals, research papers, and academic publications for your studies.',
+      },
+      {
+        id: 'professional-learning-community',
+        title: 'Professional Learning Community',
+        description:
+          'Connect with other professionals, share ideas, and learn from different work experiences.',
+      },
+    ],
+  },
+  outcomes: {
+    eyebrow: 'Career Opportunities',
+    title: 'Where Your DBA Can Take You',
+    subtitle:
+      'A DBA helps you grow your business knowledge, improve your skills, and explore new career opportunities with HazelBridge.',
+    cards: [
+      {
+        id: 'leadership-career-growth',
+        title: 'Leadership & Career Growth',
+        description:
+          'Build the knowledge and confidence needed to pursue senior management and business leadership roles.',
+      },
+      {
+        id: 'teaching-research-careers',
+        title: 'Teaching & Research Careers',
+        description:
+          'Explore opportunities in higher education, academic research, and business teaching.',
+      },
+      {
+        id: 'industry-knowledge-recognition',
+        title: 'Industry Knowledge & Recognition',
+        description:
+          'Share your business knowledge through professional articles, industry events, and speaking activities.',
+      },
+      {
+        id: 'international-career-paths',
+        title: 'International Career Paths',
+        description:
+          'Explore opportunities in international business, consulting, and cross-border professional work.',
       },
     ],
   },
   alumni: {
-    eyebrow: 'ALUMNI VOICES',
-    title: 'Student Success Stories',
-    subtitle: 'Real stories from Kennedy University DBA graduates',
+    eyebrow: 'Graduate Experiences',
+    title: 'Stories From Our Learning Community',
+    subtitle:
+      'Discover how advanced business learning and research can help professionals develop new skills, improve their knowledge, and grow in their careers.',
     cards: [
       {
-        id: 'sarah-chen',
-        name: 'Sarah Chen',
-        initials: 'SC',
-        role: 'Chief Innovation Officer, Global Tech Firm',
-        photo:
-          'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=240&q=80',
-        quote:
-          'The DBA programme transformed how I approach strategic business challenges. The research skills and global network have been instrumental in my advancement.',
-      },
-      {
-        id: 'david-williams',
-        name: 'David Williams',
-        initials: 'DW',
-        role: 'Founder & CEO, Management Consulting',
+        id: 'alex-morgan',
+        name: 'Alex Morgan',
+        initials: 'AM',
+        role: 'Chief Technology Officer',
         photo:
           'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=240&q=80',
         quote:
-          'Pursuing the DBA while running my business was demanding but rewarding. The flexible delivery enabled me to maintain my practice while building thought leadership.',
+          '"My learning experience helped me understand business challenges from a new perspective. It also improved my confidence in making decisions and leading technology projects."',
       },
       {
-        id: 'maria-rodriguez',
-        name: 'Maria Rodriguez',
-        initials: 'MR',
-        role: 'Research Director, University of Madrid',
-        photo:
-          'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=240&q=80',
-        quote:
-          "Kennedy's international community and rigorous research standards elevated my academic profile. I have published multiple papers from my dissertation work.",
-      },
-      {
-        id: 'james-mitchell',
-        name: 'James Mitchell',
-        initials: 'JM',
-        role: 'Strategic Advisor, Fortune 500 Company',
+        id: 'daniel-brooks',
+        name: 'Daniel Brooks',
+        initials: 'DB',
+        role: 'Operations Manager',
         photo:
           'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=240&q=80',
         quote:
-          'The doctoral credential opened doors I did not expect. I now advise on strategic initiatives and speak at international conferences regularly.',
+          '"The programme helped me connect business knowledge with my everyday work. I gained useful ideas for managing teams and improving operations."',
       },
       {
-        id: 'priya-patel',
-        name: 'Priya Patel',
-        initials: 'PP',
-        role: 'Executive Director, Non-profit Organisation',
+        id: 'sofia-bennett',
+        name: 'Sofia Bennett',
+        initials: 'SB',
+        role: 'Senior Business Consultant',
         photo:
-          'https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?auto=format&fit=crop&w=240&q=80',
+          'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=240&q=80',
         quote:
-          'As a mid-career professional, the DBA provided the academic foundation and credibility to advance organisational impact. The curriculum was highly relevant.',
+          '"I developed a better understanding of business research and strategy. The experience encouraged me to think differently and explore new professional opportunities."',
       },
       {
-        id: 'hans-mueller',
-        name: 'Hans Mueller',
-        initials: 'HM',
-        role: 'Business Development Lead, International Consulting',
+        id: 'ryan-carter',
+        name: 'Ryan Carter',
+        initials: 'RC',
+        role: 'Financial Director',
         photo:
           'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=240&q=80',
         quote:
-          'The global network I built during the programme has become invaluable. I have collaborated with peers across six continents on research and business initiatives.',
+          '"The learning experience gave me fresh ideas about business planning, financial decisions, and long-term organisational growth."',
+      },
+      {
+        id: 'emily-parker',
+        name: 'Emily Parker',
+        initials: 'EP',
+        role: 'Project Manager',
+        photo:
+          'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=240&q=80',
+        quote:
+          '"I gained valuable knowledge that helped me look at projects, teamwork, and leadership with a wider perspective."',
+      },
+      {
+        id: 'lucas-anderson',
+        name: 'Lucas Anderson',
+        initials: 'LA',
+        role: 'Managing Director',
+        photo:
+          'https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?auto=format&fit=crop&w=240&q=80',
+        quote:
+          '"Exploring different business ideas and research topics helped me strengthen my professional knowledge and approach challenges with greater confidence."',
       },
     ],
   },
   credentials: {
-    eyebrow: 'CREDENTIALS',
-    title: 'Your Doctoral Achievement',
+    eyebrow: 'Doctoral Credentials',
+    title: 'Your DBA Qualification Package',
     subtitle:
-      'A comprehensive doctorate package recognised globally for executive advancement and professional credibility.',
+      'Complete your doctoral journey with academic records and documents that reflect your research, learning, and programme achievements at HazelBridge.',
     certificate: {
       certNo: 'Certificate no : 0052023004012001',
       date: 'August 5, 2023',
       university: 'Kennedy University',
       certificateImage: '/certificates/kennedy-dba.jpg',
-      certificateAlt: 'Kennedy University Doctor of Business Administration sample certificate',
+      certificateAlt:
+        'Kennedy University Doctor of Business Administration sample certificate',
       location: 'City of Paris in France',
       recipient: 'Johnson Doe',
       degree: 'Doctor of Business Administration',
-      conferralLine: 'with all the rights, honors and privileges thereunto pertaining.',
+      conferralLine:
+        'with all the rights, honors and privileges thereunto pertaining.',
       dateLine: 'Given at the University this fifth day of August, 2023',
       leftSignatory: 'PRESIDENT OF THE UNIVERSITY',
       rightSignatory: 'CHIEF ACADEMIC OFFICER',
@@ -480,50 +542,90 @@ export const KENNEDY_DBA_DATA = {
       caption: 'Official Kennedy University DBA Certificate',
     },
     items: [
-      'Doctor of Business Administration Degree',
-      'Academic Transcript',
-      'Dissertation Completion',
-      'Doctoral Research Record',
-      'Alumni Membership',
-      'Graduation Eligibility',
+      {
+        title: 'Doctor of Business Administration',
+        description:
+          "Receive your DBA qualification after meeting the programme's academic and research requirements.",
+      },
+      {
+        title: 'Official Academic Record',
+        description:
+          'Review your academic progress and completed programme requirements in an organised record.',
+      },
+      {
+        title: 'Research Thesis Submission',
+        description:
+          'Complete and submit your doctoral research as part of your final academic assessment.',
+      },
+      {
+        title: 'Doctoral Study Documentation',
+        description:
+          'Keep a record of your research work, academic progress, and key study milestones.',
+      },
+      {
+        title: 'Graduate Community',
+        description:
+          'Stay connected with fellow graduates and explore opportunities to share professional knowledge.',
+      },
+      {
+        title: 'Graduation Requirements',
+        description:
+          'Understand the academic steps and final requirements needed to qualify for graduation.',
+      },
     ],
+  },
+  faqsMeta: {
+    eyebrow: 'DBA Programme Help',
+    title: 'Questions About Your DBA Journey',
+    subtitle:
+      'Find helpful answers about the DBA programme, admission process, study format, research guidance, and academic requirements at HazelBridge.',
   },
   faqs: [
     {
-      id: 'degree-awarded',
-      question: 'What degree will I receive upon completion?',
+      id: 'qualification-earned',
+      question: 'What qualification can I earn after completing the DBA?',
       answer:
-        'Upon successful completion of all programme requirements, including the dissertation and viva voce examination, you will be awarded the Doctor of Business Administration (DBA) by Kennedy University.',
+        'After completing all required coursework, research, and final assessments, eligible candidates may receive a Doctor of Business Administration (DBA) degree from the awarding institution.',
     },
     {
-      id: 'international-recognition',
-      question: 'Is the DBA recognised internationally?',
+      id: 'accepted-internationally',
+      question: 'Is the DBA qualification accepted internationally?',
       answer:
-        'Yes. Kennedy University holds accreditation from QAHE and is registered with multiple government bodies including the French Ministry of Education. The credential is recognised across jurisdictions in Europe, the Americas, and Africa.',
+        "Recognition depends on the awarding institution, its approvals, and the rules of each country or organisation. Applicants should check the qualification's status for their intended use before enrolling.",
     },
     {
-      id: 'study-full-time',
-      question: 'Can I study while working full-time?',
+      id: 'continue-job',
+      question: 'Can I continue my job while studying for a DBA?',
       answer:
-        'Absolutely. The programme is delivered entirely online in a part-time format, specifically designed for working executives and professionals who cannot interrupt their careers.',
+        'The DBA study format may offer flexibility for working professionals. You should review the available study schedule and learning requirements before applying.',
     },
     {
-      id: 'programme-duration',
-      question: 'How long does the programme take?',
+      id: 'usual-duration',
+      question: 'What is the usual duration of a DBA programme?',
       answer:
-        'The DBA programme typically takes 24 to 36 months to complete, depending on your research progress and dissertation timeline.',
+        'A Doctor of Business Administration programme may take around 24 to 36 months, depending on the study plan, research progress, and dissertation requirements.',
     },
     {
-      id: 'entry-requirements',
-      question: 'What are the entry requirements?',
+      id: 'qualifications-needed',
+      question: 'What qualifications do I need to apply?',
       answer:
-        "Applicants should hold a Master's degree (or equivalent) and have at least 5 years of relevant professional experience. Each application is reviewed holistically.",
+        "Applicants generally need a relevant master's degree or an equivalent qualification. Professional experience may also be considered, depending on the admission rules of the awarding institution.",
     },
     {
-      id: 'research-supervisor',
-      question: 'Will I have a dedicated research supervisor?',
+      id: 'research-help',
+      question: 'Will I receive help with my doctoral research?',
       answer:
-        'Yes. Each DBA candidate is matched with an experienced supervisor who provides regular one-on-one guidance aligned with your research specialisation.',
+        'Research guidance may be available to help candidates select a suitable topic, plan their study, and develop their dissertation. The level of supervision depends on the programme arrangements.',
     },
   ],
+  closingCta: {
+    eyebrow: 'Academic Support',
+    title: 'Get Guidance for Your DBA Studies',
+    subtitle:
+      'Choosing a doctoral programme is an important step. Speak with the HazelBridge team to understand the DBA study process, research options, admission requirements, and available learning support.',
+    primaryLabel: 'Talk to an Adviser',
+    primaryTarget: { page: 'contact', hash: '#consultation-form' },
+    secondaryLabel: 'View DBA Programmes',
+    secondaryTarget: { page: 'all-dba' },
+  },
 };

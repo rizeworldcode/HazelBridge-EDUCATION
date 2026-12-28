@@ -23,12 +23,32 @@ export default function DoctoralAdmissionPath({ data, surface = true }) {
           <div>
             <h3 className="doc-admit-path__col-title">{data.stepsTitle}</h3>
             <ol className="doc-admit-path__steps">
-              {data.steps.map((step, index) => (
-                <li key={step} className="doc-admit-path__step">
-                  <span className="doc-admit-path__num">{index + 1}</span>
-                  <span>{step}</span>
-                </li>
-              ))}
+              {data.steps.map((step, index) => {
+                const isObject = typeof step === 'object' && step !== null;
+                const key = isObject ? step.title : step;
+                const numLabel = isObject && step.num ? step.num : index + 1;
+                return (
+                  <li key={key} className="doc-admit-path__step">
+                    <span className="doc-admit-path__num">{numLabel}</span>
+                    <div>
+                      {isObject ? (
+                        <>
+                          <div className="doc-admit-path__step-title">
+                            {step.title}
+                          </div>
+                          {step.description && (
+                            <p className="doc-admit-path__step-desc">
+                              {step.description}
+                            </p>
+                          )}
+                        </>
+                      ) : (
+                        <span>{step}</span>
+                      )}
+                    </div>
+                  </li>
+                );
+              })}
             </ol>
           </div>
 

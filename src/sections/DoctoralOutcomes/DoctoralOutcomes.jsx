@@ -11,11 +11,13 @@ export default function DoctoralOutcomes({
   align = 'center',
 }) {
   const gridClass =
-    columns === 3
-      ? 'doc-outcomes__grid--three'
-      : columns === 5
-        ? 'doc-outcomes__grid--five'
-        : '';
+    columns === 2
+      ? 'doc-outcomes__grid--two'
+      : columns === 3
+        ? 'doc-outcomes__grid--three'
+        : columns === 5
+          ? 'doc-outcomes__grid--five'
+          : '';
 
   return (
     <section

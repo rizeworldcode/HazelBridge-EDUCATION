@@ -21,6 +21,12 @@ export default function DoctoralJourney({ data }) {
             <span className="doc-journey__phase-pill doc-journey__phase-pill--blue">
               {data.phase1Label}
             </span>
+            {data.phase1Heading && (
+              <h3 className="doc-journey__phase-heading">{data.phase1Heading}</h3>
+            )}
+            {data.phase1Subtitle && (
+              <p className="doc-journey__phase-sub">{data.phase1Subtitle}</p>
+            )}
 
             <div className="doc-journey__list">
               {data.phase1Steps.map((item) => (
@@ -29,6 +35,9 @@ export default function DoctoralJourney({ data }) {
                   <div>
                     <h3 className="doc-journey__item-title">{item.title}</h3>
                     <p className="doc-journey__item-desc">{item.description}</p>
+                    {item.duration && (
+                      <p className="doc-journey__item-duration">{item.duration}</p>
+                    )}
                   </div>
                 </div>
               ))}
@@ -39,6 +48,12 @@ export default function DoctoralJourney({ data }) {
             <span className="doc-journey__phase-pill doc-journey__phase-pill--cyan">
               {data.phase2Label}
             </span>
+            {data.phase2Heading && (
+              <h3 className="doc-journey__phase-heading">{data.phase2Heading}</h3>
+            )}
+            {data.phase2Subtitle && (
+              <p className="doc-journey__phase-sub">{data.phase2Subtitle}</p>
+            )}
 
             <div className="doc-journey__list">
               {data.phase2Steps.map((item) => (

@@ -1,17 +1,18 @@
+import researcherBgImg from '../assets/kennedy-phd-banner.jpg';
 import Navbar from '../components/Navbar/Navbar';
 import PageHero from '../components/PageHero/PageHero';
 import DoctoralDirectory from '../sections/DoctoralDirectory/DoctoralDirectory';
 import DoctoralKnowledgePillar from '../sections/DoctoralKnowledgePillar/DoctoralKnowledgePillar';
 import DoctoralOutcomes from '../sections/DoctoralOutcomes/DoctoralOutcomes';
 import DoctoralThemeGrid from '../sections/DoctoralThemeGrid/DoctoralThemeGrid';
-import DoctoralTimeline from '../sections/DoctoralTimeline/DoctoralTimeline';
-import DoctoralAdvantages from '../sections/DoctoralAdvantages/DoctoralAdvantages';
 import DoctoralAccreditationsSummary from '../sections/DoctoralAccreditationsSummary/DoctoralAccreditationsSummary';
-import DoctoralSampleMaterials from '../sections/DoctoralSampleMaterials/DoctoralSampleMaterials';
 import DoctoralCredentials from '../sections/DoctoralCredentials/DoctoralCredentials';
+import DoctoralStepGrid from '../sections/DoctoralStepGrid/DoctoralStepGrid';
+import DoctoralAdvantages from '../sections/DoctoralAdvantages/DoctoralAdvantages';
 import DoctoralPathComparison from '../sections/DoctoralPathComparison/DoctoralPathComparison';
 import Faq from '../sections/Faq/Faq';
 import AiAdviserCta from '../sections/AiAdviserCta/AiAdviserCta';
+import AcademicGuidanceBanner from '../sections/AcademicGuidanceBanner/AcademicGuidanceBanner';
 import Footer from '../components/Footer/Footer';
 import FloatingActions from '../components/FloatingActions/FloatingActions';
 import { useRouter } from '../context/useRouter';
@@ -38,6 +39,8 @@ export default function AllPhdPage() {
           eyebrow={ALL_PHD_DATA.hero.eyebrow}
           title={ALL_PHD_DATA.hero.title}
           subtitle={ALL_PHD_DATA.hero.subtitle}
+          badge={ALL_PHD_DATA.hero.badge}
+          showActions={true}
           primaryLabel={ALL_PHD_DATA.hero.primaryLabel}
           onPrimaryClick={() => navigate('contact', '#consultation-form')}
           secondaryLabel={ALL_PHD_DATA.hero.secondaryLabel}
@@ -52,6 +55,7 @@ export default function AllPhdPage() {
         <DoctoralKnowledgePillar
           data={ALL_PHD_DATA.knowledgePillar}
           surface={true}
+          checkColumns={2}
         />
         <DoctoralOutcomes
           data={ALL_PHD_DATA.whoPursues}
@@ -61,7 +65,7 @@ export default function AllPhdPage() {
         />
         <DoctoralOutcomes
           data={ALL_PHD_DATA.achievements}
-          columns={5}
+          columns={2}
           surface={true}
           align="left"
         />
@@ -70,10 +74,20 @@ export default function AllPhdPage() {
           surface={false}
           columns={3}
         />
-        <DoctoralTimeline
-          data={ALL_PHD_DATA.researchProcess}
+        <DoctoralAccreditationsSummary
+          data={ALL_PHD_DATA.accreditations}
           surface={true}
-          columns={2}
+        />
+        <DoctoralCredentials
+          data={ALL_PHD_DATA.certificateShowcase}
+          layout="split"
+          surface={false}
+        />
+        <DoctoralStepGrid
+          data={ALL_PHD_DATA.researchProcess}
+          columns={5}
+          surface={true}
+          vertical={true}
         />
         <DoctoralAdvantages
           data={ALL_PHD_DATA.researchImpact}
@@ -81,15 +95,7 @@ export default function AllPhdPage() {
           surface={false}
         />
         <DoctoralAccreditationsSummary
-          data={ALL_PHD_DATA.accreditations}
-          surface={true}
-        />
-        <DoctoralSampleMaterials
-          data={ALL_PHD_DATA.sampleCertificate}
-          surface={false}
-        />
-        <DoctoralCredentials
-          data={ALL_PHD_DATA.certificateShowcase}
+          data={ALL_PHD_DATA.institutionalQuality}
           surface={true}
         />
         <DoctoralPathComparison
@@ -105,25 +111,38 @@ export default function AllPhdPage() {
           data={ALL_PHD_DATA.eligibilityCriteria}
           surface={false}
         />
-        <DoctoralTimeline
+        <DoctoralStepGrid
           data={ALL_PHD_DATA.applicationJourney}
+          columns={4}
           surface={true}
-          columns={2}
         />
         <Faq
-          eyebrow="Questions answered"
-          title="PhD Frequently Asked Questions"
-          subtitle="Comprehensive answers about pursuing a Doctor of Philosophy."
+          eyebrow={ALL_PHD_DATA.faqsMeta.eyebrow}
+          title={ALL_PHD_DATA.faqsMeta.title}
+          subtitle={ALL_PHD_DATA.faqsMeta.subtitle}
           items={ALL_PHD_DATA.faqs}
           surface={false}
         />
         <AiAdviserCta
-          eyebrow="Expert guidance"
-          title="Speak with an Academic Adviser"
-          subtitle="Explore research pathways, supervisor matching, and globally recognised PhD programmes — speak with one of our doctoral advisers at no obligation."
-          primaryLabel="Book a Free Consultation"
-          secondaryLabel="Explore All Doctoral Pathways"
-          secondaryTarget={{ page: 'home', hash: '#programs' }}
+          eyebrow={ALL_PHD_DATA.consultationCta.eyebrow}
+          title={ALL_PHD_DATA.consultationCta.title}
+          subtitle={ALL_PHD_DATA.consultationCta.subtitle}
+          bgImage={researcherBgImg}
+          showActions={true}
+          primaryLabel={ALL_PHD_DATA.consultationCta.primaryLabel}
+          primaryTarget={ALL_PHD_DATA.consultationCta.primaryTarget}
+          secondaryLabel={ALL_PHD_DATA.consultationCta.secondaryLabel}
+          onSecondaryClick={scrollToUniversities}
+        />
+        <AcademicGuidanceBanner
+          white={false}
+          eyebrow={ALL_PHD_DATA.exploreMoreCta.eyebrow}
+          title={ALL_PHD_DATA.exploreMoreCta.title}
+          subtitle={ALL_PHD_DATA.exploreMoreCta.subtitle}
+          ctaLabel={ALL_PHD_DATA.exploreMoreCta.primaryLabel}
+          onCtaClick={() => navigate('contact', '#consultation-form')}
+          secondaryLabel={ALL_PHD_DATA.exploreMoreCta.secondaryLabel}
+          onSecondaryClick={() => navigate('home', '#programs')}
         />
       </main>
       <Footer />

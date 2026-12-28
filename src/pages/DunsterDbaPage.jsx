@@ -15,13 +15,16 @@ import Faq from '../sections/Faq/Faq';
 import AiAdviserCta from '../sections/AiAdviserCta/AiAdviserCta';
 import Footer from '../components/Footer/Footer';
 import FloatingActions from '../components/FloatingActions/FloatingActions';
+import { useRouter } from '../context/useRouter';
 import {
   DUNSTER_ADVANTAGES,
   DUNSTER_ALUMNI,
   DUNSTER_CANDIDATES,
+  DUNSTER_CLOSING_CTA,
   DUNSTER_COMPARISON,
   DUNSTER_CREDENTIALS,
   DUNSTER_FAQS,
+  DUNSTER_FAQS_META,
   DUNSTER_HERO_DATA,
   DUNSTER_JOURNEY,
   DUNSTER_OUTCOMES,
@@ -34,11 +37,19 @@ import {
  * Dunster Business School (Zug, Switzerland) Doctor of Business Administration page.
  */
 export default function DunsterDbaPage() {
+  const { navigate } = useRouter();
+
   return (
     <>
       <Navbar />
       <main>
-        <DoctoralHero data={DUNSTER_HERO_DATA} />
+        <DoctoralHero
+          data={DUNSTER_HERO_DATA}
+          showActions={true}
+          onPrimaryClick={() => navigate('contact', '#consultation-form')}
+          onSecondaryClick={() => navigate('contact', '#consultation-form')}
+          onThirdClick={() => navigate('contact', '#consultation-form')}
+        />
         <UpgradCertificate data={DUNSTER_CREDENTIALS} surface={false} />
         <AiOpportunity
           eyebrow={DUNSTER_SWISS_ADVANTAGE.eyebrow}
@@ -68,18 +79,22 @@ export default function DunsterDbaPage() {
         <DoctoralAlumni data={DUNSTER_ALUMNI} />
         <DoctoralCredentials data={DUNSTER_CREDENTIALS} />
         <Faq
-          eyebrow="Common questions"
-          title="Frequently Asked Questions"
-          subtitle="Everything you need to know before beginning your Dunster DBA journey"
+          eyebrow={DUNSTER_FAQS_META.eyebrow}
+          title={DUNSTER_FAQS_META.title}
+          subtitle={DUNSTER_FAQS_META.subtitle}
           items={DUNSTER_FAQS}
         />
         <AiAdviserCta
-          eyebrow="Your Next Chapter"
-          title="Advance Your Professional Legacy Through Swiss Doctoral Education"
-          subtitle="Join a select community of executives, founders, and thought leaders earning doctoral credentials from Switzerland's premier private business school."
-          primaryLabel="Apply Now"
-          secondaryLabel="Book Consultation"
-          secondaryTarget={{ page: 'contact', hash: '#consultation-form' }}
+          eyebrow={DUNSTER_CLOSING_CTA.eyebrow}
+          title={DUNSTER_CLOSING_CTA.title}
+          subtitle={DUNSTER_CLOSING_CTA.subtitle}
+          showActions={true}
+          primaryLabel={DUNSTER_CLOSING_CTA.primaryLabel}
+          primaryTarget={DUNSTER_CLOSING_CTA.primaryTarget}
+          secondaryLabel={DUNSTER_CLOSING_CTA.secondaryLabel}
+          secondaryTarget={DUNSTER_CLOSING_CTA.secondaryTarget}
+          thirdLabel={DUNSTER_CLOSING_CTA.thirdLabel}
+          thirdTarget={DUNSTER_CLOSING_CTA.thirdTarget}
         />
       </main>
       <Footer />

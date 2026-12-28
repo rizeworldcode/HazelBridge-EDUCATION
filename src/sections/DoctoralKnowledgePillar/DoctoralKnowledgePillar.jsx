@@ -5,7 +5,11 @@ import './DoctoralKnowledgePillar.css';
 /**
  * Three-tier academic progression cards paired with a multi-item credibility strip.
  */
-export default function DoctoralKnowledgePillar({ data, surface = true }) {
+export default function DoctoralKnowledgePillar({
+  data,
+  surface = true,
+  checkColumns = 3,
+}) {
   return (
     <section
       className={`doc-know ${surface ? '' : 'doc-know--white'}`}
@@ -32,7 +36,15 @@ export default function DoctoralKnowledgePillar({ data, surface = true }) {
           ))}
         </div>
 
-        <div className="doc-know__checks">
+        {data.highlightsHeading && (
+          <h3 className="doc-know__checks-heading">{data.highlightsHeading}</h3>
+        )}
+
+        <div
+          className={`doc-know__checks ${
+            checkColumns === 2 ? 'doc-know__checks--two' : ''
+          }`}
+        >
           {data.highlights.map((item) => (
             <div key={item} className="doc-know__check-item">
               <span className="doc-know__check-icon">

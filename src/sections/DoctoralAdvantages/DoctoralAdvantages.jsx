@@ -55,6 +55,7 @@ export default function DoctoralAdvantages({
   iconTheme = 'blue',
   cardAlign = 'left',
   cardSurface = 'white',
+  headerAlign = 'left',
 }) {
   const gridClass =
     columns === 2
@@ -76,7 +77,11 @@ export default function DoctoralAdvantages({
     >
       <CoralRibbonDecor variant="bottom-right" />
       <div className="container">
-        <div className="doc-adv__header">
+        <div
+          className={`doc-adv__header ${
+            headerAlign === 'center' ? 'doc-adv__header--center' : ''
+          }`}
+        >
           <span className="eyebrow">{data.eyebrow}</span>
           <h2 className="section-heading doc-adv__title">{data.title}</h2>
           <p className="doc-adv__subtitle">{data.subtitle}</p>
@@ -131,6 +136,10 @@ export default function DoctoralAdvantages({
 
         {data.quote && (
           <blockquote className="doc-adv__quote">{data.quote}</blockquote>
+        )}
+
+        {data.closingNote && (
+          <p className="doc-adv__closing">{data.closingNote}</p>
         )}
 
         {data.badges && (

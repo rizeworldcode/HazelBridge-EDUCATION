@@ -48,6 +48,9 @@ export default function DoctoralAccreditation({ data }) {
         </div>
 
         <div className="doc-accred__partners-wrap">
+          {data.partnersEyebrow && (
+            <span className="eyebrow">{data.partnersEyebrow}</span>
+          )}
           <h3 className="doc-accred__partners-title">{data.partnersHeading}</h3>
           <p className="doc-accred__partners-sub">{data.partnersSubtitle}</p>
 

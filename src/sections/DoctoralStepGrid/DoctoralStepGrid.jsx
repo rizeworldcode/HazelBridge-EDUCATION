@@ -10,13 +10,18 @@ export default function DoctoralStepGrid({
   surface = false,
   columns = 2,
   vertical = false,
+  wide = false,
 }) {
   const gridClass =
     columns === 1
       ? 'doc-steps__grid--single'
       : columns === 3
-        ? 'doc-steps__grid--three'
-        : '';
+        ? `doc-steps__grid--three ${wide ? 'doc-steps__grid--wide' : ''}`
+        : columns === 4
+          ? 'doc-steps__grid--four'
+          : columns === 5
+            ? 'doc-steps__grid--five'
+            : '';
 
   return (
     <section
@@ -31,6 +36,10 @@ export default function DoctoralStepGrid({
           <h2 className="section-heading doc-steps__title">{data.title}</h2>
           <p className="doc-steps__subtitle">{data.subtitle}</p>
         </div>
+
+        {data.subheading && (
+          <h3 className="doc-steps__subheading">{data.subheading}</h3>
+        )}
 
         <div className={`doc-steps__grid ${gridClass}`}>
           {data.steps.map((item) => (
