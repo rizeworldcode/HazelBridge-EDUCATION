@@ -17,7 +17,7 @@ export const ADVANTAGE_CARDS = [
     icon: 'shield',
     title: 'Admission Decisions Made by Institutions',
     description:
-      'AcdyOn provides guidance, while partner institutions manage their own admission process, academic rules and final award decisions. This helps you understand who is responsible at every stage.',
+      'HazelBridge provides guidance, while partner institutions manage their own admission process, academic rules and final award decisions. This helps you understand who is responsible at every stage.',
   },
   {
     id: 'career-goals-guidance',

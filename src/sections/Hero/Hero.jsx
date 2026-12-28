@@ -15,7 +15,7 @@ export default function Hero() {
       <div className="hero__backdrop">
         <img
           src="/hero.avif"
-          alt="AcdyOn university campus"
+          alt="HazelBridge university campus"
           className="hero__bg-img"
         />
         <div className="hero__scrim" aria-hidden="true" />
@@ -45,7 +45,7 @@ export default function Hero() {
 
             <p className="hero__subtitle">
               Explore online DBA and PhD options, executive doctorate programmes and
-              honorary recognition pathways. AcdyOn helps you understand the
+              honorary recognition pathways. HazelBridge helps you understand the
               available choices and eligibility requirements through its partner
               institutions.
             </p>

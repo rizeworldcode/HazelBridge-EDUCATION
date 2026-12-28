@@ -3,7 +3,7 @@ import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor
 import './GlobalReach.css';
 
 /**
- * Regional breakdown showing learner distribution across 18+ countries.
+ * Regional breakdown showing learner distribution across international markets.
  */
 export default function GlobalReach() {
   return (
@@ -11,14 +11,15 @@ export default function GlobalReach() {
       <CoralRibbonDecor variant="bottom-right" />
       <div className="container">
         <div className="global-reach__header">
-          <span className="eyebrow">GLOBAL REACH</span>
+          <span className="eyebrow">OUR INTERNATIONAL PRESENCE</span>
           <h2 className="section-heading global-reach__title">
-            18+ countries. One consistent standard of guidance.
+            Connecting Professionals with Learning Opportunities Worldwide
           </h2>
           <p className="global-reach__subtitle">
-            HazelBridge Education serves professionals across South Asia, the Middle East, Europe, and the
-            Americas — with every consultation, programme, and recognition pathway held to the
-            same institutional standard.
+            HazelBridge helps professionals explore academic and career development options through
+            partner institutions in different parts of the world. Our approach focuses on clear
+            communication, useful information and guidance that considers each person&apos;s goals
+            and background.
           </p>
         </div>
 

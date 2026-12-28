@@ -56,7 +56,7 @@ export default function Programs() {
           <p className="programs__subtitle">
             Explore learning opportunities that help professionals build new skills, improve their
             knowledge and move towards their future goals. From AI education to doctoral admission
-            guidance, AcdyOn helps you explore suitable options through its academic partners.
+            guidance, HazelBridge helps you explore suitable options through its academic partners.
           </p>
         </div>
 
@@ -67,7 +67,7 @@ export default function Programs() {
             <div className="programs__photo-wrap">
               <img
                 src={campusPhoto}
-                alt="AcdyOn academic pathways and campus showcase"
+                alt="HazelBridge academic pathways and campus showcase"
                 className="programs__photo"
               />
             </div>

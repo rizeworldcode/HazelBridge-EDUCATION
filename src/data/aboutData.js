@@ -1,205 +1,219 @@
 export const ABOUT_HERO_DATA = {
-  eyebrow: 'ABOUT HAZELBRIDGE EDUCATION',
-  title: 'Built for professionals whose experience deserves academic weight',
+  eyebrow: 'ABOUT HAZELBRIDGE',
+  title: 'Helping Professionals Take Their Next Step',
   subtitle:
-    'HazelBridge Education connects executive learning, global academic recognition, and AI-era capability into one guided platform — designed for accomplished professionals at senior career stage.',
+    'We help experienced professionals explore new learning opportunities that match their interests and career goals. Whether you want to continue your education, learn about doctoral study or build your knowledge of AI, our team helps you understand the available options through our partner institutions.',
+  primaryLabel: 'Book a Consultation',
+  secondaryLabel: 'Explore Programmes',
 };
 
-export const WHY_WE_EXIST_DATA = {
-  eyebrow: 'WHY WE EXIST',
-  title: 'The traditional academic model was never built for you',
+export const OUR_STORY_DATA = {
+  eyebrow: 'OUR STORY',
+  title: 'Making Further Education Easier for Experienced Professionals',
   paragraphs: [
-    'Traditional universities were designed for students entering the workforce for the first time. The structure, the timelines, the entry requirements — all of it assumes you are at the beginning of a career, not 20 years into one.',
-    'HazelBridge Education exists because experienced professionals deserve a different kind of education. One that starts from where you are — not where an institution needs you to be. One that honours your professional record, your industry standing, and your need to keep operating at full capacity while you advance.',
-    'This is not a shortcut. It is a more accurate route — designed for people who have already proven their capability and simply require the academic framing and institutional recognition to match.',
+    'HazelBridge began with a simple idea: people who have spent years building their careers should be able to explore new academic opportunities without putting their professional lives on hold.',
+    'Many business owners, managers and experienced professionals want to continue learning, but they may not know which programmes are suitable for their background. Finding clear information about institutions, entry requirements and study options can also take time.',
+    'We created HazelBridge to make this process easier. Our team helps people understand different learning routes, explore opportunities with partner institutions and make informed choices based on their goals.',
   ],
-  ctaLabel: 'Explore Our Programmes',
+  pillars: [
+    {
+      id: 'busy-professionals',
+      title: 'Designed Around Busy Professionals',
+      description:
+        "We understand that work and personal responsibilities come first. That's why we help professionals explore study options that may fit around their existing commitments.",
+    },
+    {
+      id: 'guidance-before-decision',
+      title: 'Guidance Before Any Decision',
+      description:
+        'Choosing a programme is an important step. We encourage people to understand the requirements, available options and expected learning experience before moving forward.',
+    },
+    {
+      id: 'opportunities-beyond-borders',
+      title: 'Opportunities Beyond Borders',
+      description:
+        'Through our academic partners, professionals can explore study options offered by institutions in different countries. We help them find relevant information and understand the details of each opportunity.',
+    },
+    {
+      id: 'changing-business-world',
+      title: 'Learning for a Changing Business World',
+      description:
+        'Education continues to change with new technology. Alongside academic pathways, HazelBridge also helps professionals discover AI learning opportunities and practical ways to understand modern business tools.',
+    },
+  ],
 };
 
 export const PURPOSE_CARDS = [
   {
     id: 'mission',
-    eyebrow: 'MISSION',
+    eyebrow: 'OUR MISSION',
     tone: 'blue',
-    title: 'To guide professionals toward credentials that reflect their actual professional standing',
+    title: 'Helping Professionals Make Better Education Choices',
     description:
-      "HazelBridge Education bridges the gap between professional achievement and academic recognition — through personalised guidance, global institutional partnerships, and programmes that respect the learner's existing expertise, time, and professional identity.",
+      'Our aim is to help people understand their academic options and find programmes that suit their experience. Through clear information and guidance, we help them explore opportunities offered by our partner institutions and choose their next step with confidence.',
   },
   {
     id: 'vision',
-    eyebrow: 'VISION',
+    eyebrow: 'OUR VISION',
     tone: 'gold',
-    title: 'A world where your career becomes the foundation for your credentials',
+    title: 'Learning and Growing at Every Stage of Life',
     description:
-      'We envision an education landscape where accomplished professionals are not defined by what they studied at 22 — but empowered by pathways aligned with what they have built, led, and contributed across decades of professional life.',
+      'We believe learning should continue at every stage of life. Our goal is to create more opportunities for people to build on what they have learned through years of work, develop new skills and continue growing in their chosen fields.',
   },
 ];
 
-export const OUR_STORY_DATA = {
-  eyebrow: 'OUR STORY',
-  title: 'Founded to close the gap between professional achievement and academic recognition',
+export const WHY_WE_EXIST_DATA = {
+  eyebrow: 'WHY CHOOSE HAZELBRIDGE',
+  title: 'Education Options That Fit Your Professional Life',
   paragraphs: [
-    'HazelBridge Education was founded to address a problem most education platforms were not designed to solve: accomplished professionals with decades of real-world impact, yet without the academic framing to match their standing.',
-    'We set out to build a platform that connects executive learning, global academic recognition, and applied AI capability into one carefully guided experience — designed for leaders as they actually are, not students as institutions expect them to be.',
-    'The result is a platform where the first conversation is a consultation, not an enrollment form — and where every recommendation is grounded in an honest assessment of what a pathway will actually deliver.',
+    'Going back to education after years of working can feel confusing. Many professionals have strong industry knowledge, years of experience and busy schedules. They may want to study further but are unsure where to begin or which programme suits their background.',
+    'HazelBridge was created to help make these choices easier. We understand that experienced professionals have different needs from people starting their careers. They need clear details, suitable study options and guidance that considers their existing work and responsibilities.',
+    'Our team helps you explore academic programmes through partner institutions, understand their requirements and compare available routes before making a decision.',
+    'Further education should be a meaningful next step, not an unnecessary interruption to your career.',
   ],
-  pillars: [
-    {
-      id: 'executive-first',
-      title: 'Executive-First Design',
-      description:
-        'Every programme, pathway, and process is structured around the working professional — not a traditional student on a campus timeline.',
-    },
-    {
-      id: 'consultation-first',
-      title: 'Consultation Before Enrollment',
-      description:
-        'No programme is recommended without a review of your professional background, goals, and eligibility. We advise before we enrol.',
-    },
-    {
-      id: 'global-credibility',
-      title: 'Global Credibility',
-      description:
-        'Institutional partnerships are selected based on international standing, cross-border recognition, and professional relevance.',
-    },
-    {
-      id: 'ai-academic',
-      title: 'AI & Academic in One Platform',
-      description:
-        'Applied AI capability and academic advancement are offered alongside each other — not as separate or competing product categories.',
-    },
-  ],
+  ctaLabel: 'Discover Learning Options',
 };
 
 export const DIFFERENT_PRINCIPLES = [
   {
     number: '01',
-    title: 'Consultation Before Commitment',
+    title: 'Understand Your Goals First',
     description:
-      'Every engagement begins with a thorough review of your professional background, academic history, and stated goals. No programme is recommended until this assessment is complete. Most institutions sell first; we advise first.',
+      'Before suggesting any programme, we take time to learn about your education, work experience and future plans. This helps us discuss options that may suit your background.',
   },
   {
     number: '02',
-    title: 'Programmes Built Around Existing Expertise',
+    title: 'Build on What You Already Know',
     description:
-      'Your professional history is an asset, not a precondition. Programmes are designed to build on what you have already achieved — not to restart your education from a point that assumes you have none.',
+      'Years of work bring valuable knowledge and skills. We help experienced professionals explore learning opportunities that connect with their existing experience and areas of interest.',
   },
   {
     number: '03',
-    title: 'Transparent Institutional Guidance',
+    title: 'Clear Information About Every Option',
     description:
-      'Every institutional partnership is assessed for international standing, country-level recognition, and the professional relevance of its awards. Candidates are told honestly what a credential will — and will not — mean in their specific context.',
+      'Choosing an institution requires careful thought. We help you understand programme details, entry conditions, awarding institutions and relevant recognition information so you can make an informed choice.',
   },
   {
     number: '04',
-    title: 'Academic and AI Capability Together',
+    title: 'Education and Modern Skills Together',
     description:
-      'Academic advancement and applied AI competency are not separate tracks at HazelBridge Education. A professional pursuing doctoral recognition can simultaneously develop AI practitioner skills — because both are part of the same leadership profile.',
+      'Professional growth involves more than academic study. Along with doctoral and executive learning options, HazelBridge also introduces opportunities to develop knowledge of AI tools and business automation.',
   },
 ];
 
 export const ABOUT_METRICS = [
-  { value: '18+', label: 'Countries Reached' },
-  { value: '5,000+', label: 'Professionals Guided' },
-  { value: '4', label: 'Core Program Categories' },
-  { value: '100%', label: 'Consultation-Led Admissions' },
+  { value: '16+', label: 'Countries with Reach' },
+  { value: '4,000+', label: 'Professionals Supported' },
+  { value: '3', label: 'Main Learning Areas' },
+  { value: 'Consultation First', label: 'A Guidance-Led Approach' },
 ];
 
 export const GLOBAL_REACH_REGIONS = [
   {
     id: 'south-asia',
-    count: '2,400+',
+    count: '3,000+',
     region: 'SOUTH ASIA',
     countries: 'India · Sri Lanka · Bangladesh · Pakistan',
     description:
-      'Largest learner base with strong demand for doctoral and AI leadership pathways.',
+      'Professionals in this region can explore further education, business-focused doctoral studies and practical AI learning options.',
   },
   {
     id: 'mena',
-    count: '900+',
+    count: '800+',
     region: 'MIDDLE EAST & AFRICA',
     countries: 'UAE · Saudi Arabia · Nigeria · Kenya',
     description:
-      'Growing hub for honorary recognition and executive certification pathways.',
+      'Explore opportunities in executive learning, professional development and academic study through available partner institutions.',
   },
   {
     id: 'europe',
-    count: '600+',
-    region: 'EUROPE',
+    count: '500+',
+    region: 'EUROPEAN REGION',
     countries: 'United Kingdom · Germany · France · Switzerland',
     description:
-      'Professionals pursuing academic repositioning and AI leadership credentials.',
+      'Discover further study options and learning opportunities suited to experienced professionals and business leaders.',
   },
   {
     id: 'americas-apac',
-    count: '400+',
+    count: '300+',
     region: 'AMERICAS & ASIA-PACIFIC',
     countries: 'USA · Canada · Singapore · Australia',
     description:
-      'Executive learners seeking international credibility and applied AI capability.',
+      'Explore academic pathways and modern business learning options while reviewing the requirements of each institution.',
   },
 ];
 
 export const EXECUTIVE_PHILOSOPHY_DATA = {
-  eyebrow: 'EXECUTIVE EDUCATION PHILOSOPHY',
-  title: 'Learning that belongs in your professional life — not apart from it',
+  eyebrow: 'LEARNING FOR PROFESSIONALS',
+  title: 'Education That Fits Around Your Work and Life',
   paragraphs: [
-    'The traditional executive education model was built around the campus visit, the cohort intake, and the semester calendar. None of those structures were designed for the executive who has an organisation to run, a team to lead, and no capacity to pause their career for 18 months.',
-    "HazelBridge Education's executive education philosophy begins from a different assumption: that you are already highly capable, and that a programme should accelerate that capability — not interrupt it to start from scratch.",
+    'Managing a business or leading a team leaves little free time for studying. Many professionals want to gain new knowledge but cannot step away from their daily responsibilities.',
+    'HazelBridge helps experienced people explore learning options that can work alongside their careers. Whether you are interested in business studies, executive development or AI, the aim is to make further learning easier to understand and plan.',
   ],
   cards: [
     {
-      id: 'schedule-respectful',
-      title: 'Schedule-Respectful Structure',
+      id: 'flexible-study',
+      title: 'Flexible Study Options',
       description:
-        'All programmes are designed around professional schedules and time zones — not academic calendars or cohort intakes that require you to reorganise your working life.',
+        'Your work schedule matters. Explore programmes with different study formats and time requirements, so you can understand what may fit alongside your professional and personal commitments.',
     },
     {
-      id: 'first-module-relevance',
-      title: 'Relevance From the First Module',
+      id: 'practical-knowledge',
+      title: 'Knowledge You Can Put to Use',
       description:
-        "Learning should produce professional value from the first week of engagement. Every curriculum element is selected for applied utility and direct relevance to the learner's professional context.",
+        'Training is more valuable when it connects with real situations. Explore subjects that can help you understand business challenges, improve your knowledge and develop useful skills for your field.',
     },
     {
-      id: 'guided-progression',
-      title: 'Guided Progression, Not Just Delivery',
+      id: 'guided-journey',
+      title: 'Guidance Throughout Your Journey',
       description:
-        'An academic adviser is involved before enrolment, during the programme, and at completion — not only at the point of sale. Guidance is a structural feature, not an optional add-on.',
+        'Making the right choice takes more than finding a programme online. HazelBridge helps you understand the available options, review important requirements and learn about the next steps before and during your chosen pathway.',
     },
   ],
 };
 
 export const ACADEMIC_ADVANCEMENT_DATA = {
-  eyebrow: 'ACADEMIC ADVANCEMENT PHILOSOPHY',
-  title: 'Credentials that reflect the professional record, not just the academic one',
+  eyebrow: 'CAREER GROWTH',
+  title: 'Turning Years of Experience into New Academic Opportunities',
   paragraphs: [
-    'Academic advancement is not about going back to school. It is about finding the institutional framework that accurately reflects what you have already built — and making that reflection visible in academic and professional contexts.',
-    'HazelBridge Education believes that a professional with two decades of industry leadership, domain expertise, or research contribution does not need to re-enter a classroom to prove their competence. What they need is a structured pathway — with the right institutional partner, the right process, and complete transparency about what the credential will mean in their specific professional and geographic context.',
-    'This is why every academic advancement pathway at HazelBridge Education begins with an assessment of your existing professional record — not your transcripts. Your career is the primary qualification.',
+    'A successful career brings valuable knowledge, practical skills and experience. Many professionals reach a stage where they want to explore further academic opportunities but are unsure which options suit their background.',
+    'HazelBridge helps experienced individuals understand the different routes available through its partner institutions. Whether you are considering a DBA, PhD or another academic programme, we help you review the details and understand the requirements before taking the next step.',
+    'Your work experience is an important part of your professional journey. It can help you identify suitable study options, but each institution has its own admission rules and eligibility criteria.',
+    'Our aim is to make the process easier by sharing clear information about programme details, institutional requirements and the value of different qualifications.',
   ],
-  ctaLabel: 'View Academic Partnerships',
+  ctaLabel: 'View Our Academic Partners',
 };
 
 export const FOUNDER_LETTER_DATA = {
-  eyebrow: 'WHY HAZELBRIDGE EDUCATION EXISTS',
-  title: 'A letter from the founder',
-  founderName: 'Sachin Yadav',
-  founderRole: 'Founder, HazelBridge Education',
+  eyebrow: 'A MESSAGE FROM OUR TEAM',
+  title: 'The Idea and Belief Behind HazelBridge',
+  founderName: 'HazelBridge Team',
+  founderRole: 'Academic Guidance & Partnerships',
   paragraphs: [
-    'HazelBridge Education was created because I saw the same story repeat itself too many times — accomplished professionals with 15, 20, sometimes 30 years of industry leadership, domain expertise, and measurable impact, yet without the academic credentials that reflected any of it.',
-    'The gap between professional achievement and academic recognition is real. The education system was designed for people entering the workforce, not for those who have already shaped it. And for most working professionals, the idea of pausing their careers for two or three years to earn a credential that restates what they already know is neither practical nor appealing.',
-    'I built HazelBridge Education to offer a different kind of pathway — one that begins with a conversation, not an application form. One that takes your professional record seriously as the primary qualification. And one that connects you with institutions and programmes that are designed around the way you actually work and live.',
-    'This is not about shortcuts or vanity credentials. It is about giving experienced professionals access to flexible, globally credible pathways for doctoral advancement, executive education, and academic recognition — without asking them to pretend they are 22-year-old students starting from scratch.',
-    'Every programme, every institutional partnership, and every recommendation at HazelBridge Education is held to one standard: does this genuinely serve the professional sitting in front of us? If the answer is not clearly yes, we do not recommend it.',
+    'When we thought about starting HazelBridge, we wanted to make it easier for experienced professionals to explore further education. Many people spend years building businesses, leading teams and developing knowledge in their fields. Later, they may wish to study further but find it difficult to understand which options are right for them.',
+    'We believe that education should remain open to people at every stage of their careers. Having work and family responsibilities should not stop someone from exploring new areas of knowledge or considering another qualification.',
+    'That is why HazelBridge focuses on helping professionals understand their choices. We connect them with programme information from partner institutions, explain important requirements and help them consider the options that match their plans.',
+    'For us, clear information matters. People should know what a programme involves, which institution offers it and what they can expect before making a decision. We want every person who speaks with our team to feel informed rather than pressured.',
+    'Our goal is to build a place where experience, education and new ideas can come together. Whether someone is exploring a doctoral programme, executive education or AI skills, they should be able to find useful guidance for their next step.',
   ],
   quote: [
-    '“Every conversation starts with listening — not selling.',
-    'We built HazelBridge Education because we believe accomplished professionals deserve clarity, guidance, and educational pathways that respect the journey they have already built.”',
+    "“We believe good guidance begins with understanding a person's goals. Our role is to help people explore their options with honest information and make decisions that suit their future.”",
   ],
   tags: [
-    'EdTech Founder',
-    'Executive Education Architect',
-    'Global University Partnerships',
-    'Professional Pathway Design',
+    'Education Guidance',
+    'Executive Development',
+    'Institutional Partnerships',
+    'Professional Growth',
   ],
+};
+
+export const ABOUT_NEXT_STEP_DATA = {
+  eyebrow: "LET'S MOVE FORWARD",
+  title: 'Take the Next Step Towards Your Goals',
+  subtitle:
+    'Start with a conversation, explore the programmes offered by our partner institutions and decide what works best for you.',
+  primaryLabel: 'Talk to Our Team',
+  primaryTarget: { page: 'contact', hash: '#consultation-form', href: '/contact#consultation-form' },
+  secondaryLabel: 'Browse Programmes',
+  secondaryTarget: { page: 'home', hash: '#programs', href: '#programs' },
 };

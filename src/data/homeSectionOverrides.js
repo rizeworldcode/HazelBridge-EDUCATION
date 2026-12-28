@@ -45,7 +45,7 @@ export const HOME_PROCESS = {
   eyebrow: 'YOUR ROUTE TO SUCCESS',
   title: 'Start Your Academic Journey with the Right Support',
   subtitle:
-    'Moving towards a new qualification becomes easier when you know what to do next. AcdyOn helps professionals explore suitable study options, understand entry requirements and connect with programmes offered by partner institutions.',
+    'Moving towards a new qualification becomes easier when you know what to do next. HazelBridge helps professionals explore suitable study options, understand entry requirements and connect with programmes offered by partner institutions.',
   steps: [
     {
       step: 1,
@@ -78,23 +78,23 @@ export const HOME_PROCESS = {
 
 export const HOME_FAQ = {
   eyebrow: 'FREQUENTLY ASKED QUESTIONS',
-  title: 'What You Should Know Before Exploring AcdyOn',
+  title: 'What You Should Know Before Exploring HazelBridge',
   items: [
     {
       id: 'recognition-countries',
-      question: 'Do AcdyOn programmes offer recognition in different countries?',
+      question: 'Do HazelBridge programmes offer recognition in different countries?',
       answer:
-        'Recognition depends on the qualification, awarding institution and the rules of the country where you want to use it. AcdyOn helps you understand the available programme details and check relevant information before you proceed.',
+        'Recognition depends on the qualification, awarding institution and the rules of the country where you want to use it. HazelBridge helps you understand the available programme details and check relevant information before you proceed.',
     },
     {
       id: 'full-time-jobs',
       question: 'Can people with full-time jobs join these programmes?',
       answer:
-        'Yes. AcdyOn supports working professionals, business owners, consultants and senior managers who want to continue learning alongside their careers. Available study formats and schedules depend on the selected programme and institution.',
+        'Yes. HazelBridge supports working professionals, business owners, consultants and senior managers who want to continue learning alongside their careers. Available study formats and schedules depend on the selected programme and institution.',
     },
     {
       id: 'freshers-ai',
-      question: 'Can Freshers learn AI through AcdyOn?',
+      question: 'Can Freshers learn AI through HazelBridge?',
       answer:
         'Yes. Selected AI courses for business leaders introduce useful concepts in a simple way. Learners can build their understanding step by step, from basic AI tools to automation, AI agents and practical business tasks.',
     },
@@ -102,7 +102,7 @@ export const HOME_FAQ = {
       id: 'mentor-guidance',
       question: 'Will I receive guidance from mentors during the programme?',
       answer:
-        'Mentorship, live sessions and project assistance are available in selected programmes. The support provided can differ, so AcdyOn helps you understand the learning format and guidance included in your chosen option.',
+        'Mentorship, live sessions and project assistance are available in selected programmes. The support provided can differ, so HazelBridge helps you understand the learning format and guidance included in your chosen option.',
     },
     {
       id: 'dba-phd-work',
@@ -111,7 +111,7 @@ export const HOME_FAQ = {
         'Some doctoral programmes offer study formats designed for experienced professionals. The time commitment, attendance requirements and research schedule depend on the partner institution and specific programme. You should review these details before applying.',
     },
   ],
-  footerNote: 'New Goals, Fresh Ideas and More Opportunities to Learn with AcdyOn.',
+  footerNote: 'New Goals, Fresh Ideas and More Opportunities to Learn with HazelBridge.',
 };
 
 export const HOME_NEXT_STEP = {

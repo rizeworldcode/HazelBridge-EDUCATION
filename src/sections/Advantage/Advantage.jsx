@@ -25,7 +25,7 @@ const ADVANTAGE_ICONS = {
 };
 
 /**
- * Why Choose AcdyOn section pairing the dark approach card with
+ * Why Choose HazelBridge section pairing the dark approach card with
  * institutional trust pillars and international learning highlights.
  */
 export default function Advantage() {
@@ -34,13 +34,13 @@ export default function Advantage() {
       <CoralRibbonDecor variant="top-right" />
       <div className="container">
         <div className="advantage__header">
-          <span className="eyebrow">WHY CHOOSE ACDYON</span>
+          <span className="eyebrow">WHY CHOOSE HAZELBRIDGE</span>
           <h2 className="section-heading advantage__title">
             The Right Guidance Makes Every Academic Decision Easier
           </h2>
           <p className="advantage__subtitle">
             Choosing a doctoral programme or professional learning option is an important step.
-            AcdyOn helps you understand your choices, check your eligibility and explore suitable
+            HazelBridge helps you understand your choices, check your eligibility and explore suitable
             academic opportunities through partner institutions.
           </p>
         </div>
@@ -103,7 +103,7 @@ export default function Advantage() {
       <div className="advantage__campus-strip" aria-hidden="true">
         <img src={campusStripImg} alt="" className="advantage__campus-img" />
         <div className="advantage__campus-scrim" />
-        <span className="advantage__campus-wordmark">AcdyOn</span>
+        <span className="advantage__campus-wordmark">HazelBridge</span>
       </div>
     </section>
   );

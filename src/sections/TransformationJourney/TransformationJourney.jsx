@@ -33,7 +33,7 @@ export default function TransformationJourney() {
             </h2>
             <p className="journey__subtitle">
               Your professional journey can open doors to further education and new skills.
-              AcdyOn helps experienced professionals explore academic pathways, doctoral study
+              HazelBridge helps experienced professionals explore academic pathways, doctoral study
               options and professional recognition through its partner institutions.
             </p>
           </div>

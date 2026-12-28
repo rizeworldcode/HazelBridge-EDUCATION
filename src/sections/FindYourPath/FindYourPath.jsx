@@ -47,7 +47,7 @@ export default function FindYourPath() {
           </h2>
           <p className="find-path__subtitle">
             Whether you want to learn new technology, grow in business leadership or continue your
-            academic studies, AcdyOn helps you explore suitable programmes through its partner
+            academic studies, HazelBridge helps you explore suitable programmes through its partner
             institutions.
           </p>
         </div>

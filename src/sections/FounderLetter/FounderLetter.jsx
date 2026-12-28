@@ -19,7 +19,7 @@ export default function FounderLetter() {
 
         <div className="founder-letter__layout">
           <aside className="founder-letter__profile">
-            <span className="founder-letter__desk-label">FROM THE DESK OF</span>
+            <span className="founder-letter__desk-label">MESSAGE FROM</span>
             <div className="founder-letter__name founder-letter__name--hero">
               {FOUNDER_LETTER_DATA.founderName}
             </div>

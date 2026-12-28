@@ -3,7 +3,7 @@ import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor
 import './WhatMakesUsDifferent.css';
 
 /**
- * Numbered 2x2 grid outlining four guiding principles that distinguish HazelBridge Education.
+ * Numbered 2x2 grid outlining four guiding principles of the HazelBridge approach.
  */
 export default function WhatMakesUsDifferent() {
   return (
@@ -11,14 +11,14 @@ export default function WhatMakesUsDifferent() {
       <CoralRibbonDecor variant="top-left" />
       <div className="container">
         <div className="different__header">
-          <span className="eyebrow">WHAT MAKES US DIFFERENT</span>
+          <span className="eyebrow">THE HAZELBRIDGE APPROACH</span>
           <h2 className="section-heading different__title">
-            Four principles that separate HazelBridge Education from traditional institutions
+            A Better Way to Explore Your Next Learning Step
           </h2>
           <p className="different__subtitle">
-            HazelBridge Education is not a university, a course platform, or a training provider. It is a guided
-            academic advancement platform — and that distinction shapes everything about how it
-            operates.
+            Choosing further education is a personal decision. At HazelBridge, we focus on
+            understanding your needs, sharing clear information and helping you explore suitable
+            options through our partner institutions.
           </p>
         </div>
 

@@ -3,7 +3,7 @@ import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor
 import './Purpose.css';
 
 /**
- * Mission and Vision dual-card section defining HazelBridge Education's core purpose.
+ * Mission and Vision dual-card section defining HazelBridge's core objective.
  */
 export default function Purpose() {
   return (
@@ -11,11 +11,11 @@ export default function Purpose() {
       <CoralRibbonDecor variant="bottom-left" />
       <div className="container">
         <div className="purpose__header">
-          <span className="eyebrow">PURPOSE</span>
-          <h2 className="section-heading purpose__title">What we exist to do</h2>
+          <span className="eyebrow">OUR OBJECTIVE</span>
+          <h2 className="section-heading purpose__title">What Drives Our Work</h2>
           <p className="purpose__subtitle">
-            Two clear statements that define every programme, partnership, and professional
-            conversation at HazelBridge Education.
+            We want to make it easier for experienced professionals to find learning opportunities
+            that match their knowledge, career goals and future plans.
           </p>
         </div>
 

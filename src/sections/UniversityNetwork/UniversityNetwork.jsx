@@ -22,7 +22,7 @@ export default function UniversityNetwork() {
             Explore Study Opportunities Across International Institutions
           </h2>
           <p className="uni-network__subtitle">
-            AcdyOn connects professionals with academic options offered by institutions in
+            HazelBridge connects professionals with academic options offered by institutions in
             different countries. Explore available DBA, PhD and honorary recognition pathways, and
             understand the study requirements before choosing an option.
           </p>
