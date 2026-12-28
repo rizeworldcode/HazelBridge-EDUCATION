@@ -524,22 +524,14 @@ export const KENNEDY_DBA_DATA = {
     subtitle:
       'Complete your doctoral journey with academic records and documents that reflect your research, learning, and programme achievements at HazelBridge.',
     certificate: {
-      certNo: 'Certificate no : 0052023004012001',
-      date: 'August 5, 2023',
       university: 'Kennedy University',
-      certificateImage: '/certificates/kennedy-dba.jpg',
-      certificateAlt:
-        'Kennedy University Doctor of Business Administration sample certificate',
-      location: 'City of Paris in France',
-      recipient: 'Johnson Doe',
+      programName: 'Doctor of Business Administration',
       degree: 'Doctor of Business Administration',
-      conferralLine:
-        'with all the rights, honors and privileges thereunto pertaining.',
-      dateLine: 'Given at the University this fifth day of August, 2023',
-      leftSignatory: 'PRESIDENT OF THE UNIVERSITY',
-      rightSignatory: 'CHIEF ACADEMIC OFFICER',
-      sealText: 'KENNEDY UNIVERSITY GLOBAL',
-      caption: 'Official Kennedy University DBA Certificate',
+    },
+    comingSoon: {
+      title: 'Certificate Preview Coming Soon',
+      description:
+        'A sample Kennedy University Doctor of Business Administration certificate preview will be added here shortly.',
     },
     items: [
       {

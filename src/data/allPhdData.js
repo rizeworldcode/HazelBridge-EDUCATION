@@ -470,12 +470,10 @@ export const ALL_PHD_DATA = {
     title: 'Understand the Documents Awarded After a PhD',
     subtitle:
       "After completing the required research and assessments, graduates receive academic documents according to their university's regulations. The exact documents and certificate design may differ between institutions.",
-    certificate: {
-      university: 'Sample Doctoral Degree Certificate',
-      degree: 'Doctor of Philosophy',
-      certificateImage: '/certificates/all-phd-cert-2.webp',
-      certificateAlt: 'Sample Doctoral Degree Certificate',
-      caption: 'An illustrative example of a Doctor of Philosophy certificate.',
+    comingSoon: {
+      title: 'Certificate Preview Coming Soon',
+      description:
+        'An illustrative Doctor of Philosophy sample certificate preview will be added here shortly.',
     },
     itemsTitle: 'Common Academic Documents',
     items: [

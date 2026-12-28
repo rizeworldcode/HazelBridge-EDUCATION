@@ -105,6 +105,38 @@
   object-fit: contain;
 }
 
+.upgrad-cert__coming {
+  padding: 2.25rem 1.75rem;
+  border-radius: 10px;
+  background-color: #ffffff;
+  border: 1px dashed rgba(183, 134, 11, 0.45);
+  text-align: center;
+}
+
+.upgrad-cert__coming-badge {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #fff4de;
+  color: #b7860b;
+  margin-bottom: 0.85rem;
+}
+
+.upgrad-cert__coming-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #062147;
+  margin-bottom: 0.45rem;
+}
+
+.upgrad-cert__coming-desc {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
 .upgrad-cert__paper {
   position: relative;
   overflow: hidden;

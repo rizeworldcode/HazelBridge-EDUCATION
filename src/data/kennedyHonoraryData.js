@@ -313,25 +313,10 @@ export const KENNEDY_HONORARY_DATA = {
     title: 'Understanding the Honorary Doctorate Certificate',
     subtitle:
       "The certificate represents the formal distinction awarded to an approved candidate. It records the honorary recognition granted by Kennedy University and serves as supporting documentation of the individual's achievement.",
-    certificate: {
-      certNo: 'Certificate no : KUH20220143198',
-      date: 'June 20, 2024',
-      programName: 'Honorary Doctorate Recognition',
-      university: 'Kennedy University',
-      certificateImage: '/certificates/kennedy-honorary.png',
-      certificateAlt:
-        'Kennedy University Honorary Doctorate Recognition sample certificate',
-      location: 'of Baptist',
-      recipient: 'Dr. Johnson Doe',
-      degreeLabel: 'the Honorary Degree of',
-      degree: 'Doctor of Philosophy',
-      conferralLine:
-        'with all the rights, honors and privileges thereunto pertaining.',
-      dateLine: 'Given at the University this twentieth day of June, 2024',
-      leftSignatory: 'PRESIDENT OF THE UNIVERSITY',
-      rightSignatory: 'CHIEF ACADEMIC OFFICER',
-      sealText: 'KENNEDY UNIVERSITY GLOBAL',
-      caption: 'Kennedy University Honorary Doctorate – Certificate Preview',
+    comingSoon: {
+      title: 'Certificate Preview Coming Soon',
+      description:
+        'A sample Kennedy University Honorary Doctorate certificate preview will be added here shortly.',
     },
   },
   faqsMeta: {

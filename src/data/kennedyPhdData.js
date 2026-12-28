@@ -523,20 +523,14 @@ export const KENNEDY_PHD_DATA = {
     subtitle:
       'Completing a PhD at Kennedy University is an important academic milestone. Your final documents can reflect your research work, academic progress, and successful completion of the programme requirements.',
     certificate: {
-      certNo: 'Certificate no : 0052025004012008',
-      date: 'March 1, 2025',
       university: 'Kennedy University',
-      certificateImage: '/certificates/kennedy-phd.webp',
-      certificateAlt: 'Kennedy University Doctor of Philosophy sample certificate',
-      location: 'City of Paris in France',
-      recipient: 'Mr. Baki Boke Topac',
+      programName: 'Doctor of Philosophy',
       degree: 'Doctor of Philosophy',
-      conferralLine: 'with all the rights, honors and privileges thereunto pertaining.',
-      dateLine: 'Given at the University this first day of March, 2025',
-      leftSignatory: 'PRESIDENT OF THE UNIVERSITY',
-      rightSignatory: 'CHIEF ACADEMIC OFFICER',
-      sealText: 'KENNEDY UNIVERSITY GLOBAL',
-      caption: 'Official Kennedy University PhD Certificate',
+    },
+    comingSoon: {
+      title: 'Certificate Preview Coming Soon',
+      description:
+        'A sample Kennedy University Doctor of Philosophy (PhD) certificate preview will be added here shortly.',
     },
     items: [
       {

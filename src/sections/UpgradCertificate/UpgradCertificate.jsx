@@ -52,6 +52,19 @@ export default function UpgradCertificate({ data, surface = true }) {
                 loading="lazy"
               />
             </div>
+          ) : data.comingSoon || !certificate.shortProgram ? (
+            <div className="upgrad-cert__coming">
+              <span className="upgrad-cert__coming-badge" aria-hidden="true">
+                <RibbonAwardIcon />
+              </span>
+              <h3 className="upgrad-cert__coming-title">
+                {data.comingSoon?.title || 'Certificate Preview Coming Soon'}
+              </h3>
+              <p className="upgrad-cert__coming-desc">
+                {data.comingSoon?.description ||
+                  'An official sample certificate preview for this programme will be added shortly.'}
+              </p>
+            </div>
           ) : (
             <div
               className={`upgrad-cert__paper${certificate.singlePaper ? ' upgrad-cert__paper--waterloo' : ''}${certificate.paperVariant ? ` upgrad-cert__paper--${certificate.paperVariant}` : ''}`}

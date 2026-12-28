@@ -684,9 +684,9 @@ export const DUNSTER_CREDENTIALS = {
     certNo: 'Registry ID : CHE-206.619.191',
     date: 'Zug, Switzerland',
     university: 'Dunster Business School',
-    certificateImage: '/certificates/dunster-dba.png',
+    certificateImage: '/certificates/dunster-dba.jpg',
     certificateAlt:
-      'Dunster Business School Doctorate of Business Administration sample certificate',
+      'Dunster Business School Doctor of Business Administration sample certificate',
     location: 'Canton of Zug, Switzerland',
     recipient: 'Executive Scholar',
     degree: 'Doctor of Business Administration',

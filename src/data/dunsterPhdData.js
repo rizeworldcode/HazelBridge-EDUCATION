@@ -697,7 +697,8 @@ export const DUNSTER_PHD_CREDENTIALS = {
     date: 'Zug, Switzerland',
     university: 'Dunster Business School',
     certificateImage: '/certificates/dunster-phd.jpg',
-    certificateAlt: 'Dunster Business School Ph.D sample certificate',
+    certificateAlt:
+      'Dunster Business School Ph.D in Finance & Risk Management sample certificate',
     location: 'Canton of Zug, Switzerland',
     recipient: 'Doctoral Scholar',
     degree: 'Doctor of Philosophy',
