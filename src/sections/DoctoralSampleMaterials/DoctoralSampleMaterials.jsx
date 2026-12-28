@@ -8,6 +8,7 @@ import {
   RibbonAwardIcon,
   SparklesIcon,
 } from '../../components/Icons/Icons';
+import { useRouter } from '../../context/useRouter';
 import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor';
 import './DoctoralSampleMaterials.css';
 
@@ -26,9 +27,30 @@ const MATERIAL_ICONS = {
  * Programme Materials showcase pairing a 3-column grid of deliverable documents
  * or downloadable guides with an optional sample certificate preview frame.
  */
-export default function DoctoralSampleMaterials({ data, surface = true }) {
+export default function DoctoralSampleMaterials({
+  data,
+  surface = true,
+  sectionId = undefined,
+  showCardButtons = false,
+}) {
+  const { navigate } = useRouter();
+
+  const handleCardAction = (card) => {
+    if (card.scrollTarget) {
+      const el = document.getElementById(card.scrollTarget);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth' });
+        return;
+      }
+    }
+    navigate(card.targetPage || 'contact', card.targetHash ?? '#consultation-form');
+  };
+
   return (
-    <section className={`doc-mats ${surface ? '' : 'doc-mats--white'}`}>
+    <section
+      id={sectionId}
+      className={`doc-mats ${surface ? '' : 'doc-mats--white'}`}
+    >
       <CoralRibbonDecor variant="top-left" />
       <div className="container doc-mats__inner">
         {data.title && (
@@ -50,6 +72,15 @@ export default function DoctoralSampleMaterials({ data, surface = true }) {
                   </span>
                   <h3 className="doc-mats__card-title">{card.title}</h3>
                   <p className="doc-mats__card-desc">{card.description}</p>
+                  {showCardButtons && card.linkLabel && (
+                    <button
+                      type="button"
+                      className="doc-mats__card-link"
+                      onClick={() => handleCardAction(card)}
+                    >
+                      {card.linkLabel} →
+                    </button>
+                  )}
                 </article>
               );
             })}
@@ -64,9 +95,11 @@ export default function DoctoralSampleMaterials({ data, surface = true }) {
                 : ''
             }`}
           >
-            <h3 className="doc-mats__preview-heading">
-              {data.preview.heading}
-            </h3>
+            {data.preview.heading && (
+              <h3 className="doc-mats__preview-heading">
+                {data.preview.heading}
+              </h3>
+            )}
             <div className="doc-mats__dashed">
               <div className="doc-mats__sample-card">
                 <div className="doc-mats__sample-label">

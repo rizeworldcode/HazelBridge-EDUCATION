@@ -89,12 +89,16 @@ export default function HonoraryInstitutions({
               <p className="hon-inst__card-desc">{item.description}</p>
 
               <div className="hon-inst__meta-block">
-                <div className="hon-inst__meta-label">RECOGNITION CATEGORIES</div>
+                <div className="hon-inst__meta-label">
+                  {data.categoriesLabel || 'RECOGNITION CATEGORIES'}
+                </div>
                 <p className="hon-inst__meta-val">{item.categories}</p>
               </div>
 
               <div className="hon-inst__meta-block">
-                <div className="hon-inst__meta-label">INSTITUTIONAL STANDING</div>
+                <div className="hon-inst__meta-label">
+                  {data.standingLabel || 'INSTITUTIONAL STANDING'}
+                </div>
                 <p className="hon-inst__meta-val">{item.standing}</p>
               </div>
 
@@ -108,6 +112,21 @@ export default function HonoraryInstitutions({
             </article>
           ))}
         </div>
+
+        {data.closingText && (
+          <div className="hon-inst__closing">
+            <p className="hon-inst__closing-text">{data.closingText}</p>
+            {data.closingButtonLabel && (
+              <button
+                type="button"
+                className="btn-primary hon-inst__closing-btn"
+                onClick={() => navigate('contact', '#consultation-form')}
+              >
+                {data.closingButtonLabel}
+              </button>
+            )}
+          </div>
+        )}
 
         {data.footnotePrefix && (
           <p className="hon-inst__footnote">

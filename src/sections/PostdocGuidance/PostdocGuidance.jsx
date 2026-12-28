@@ -1,5 +1,6 @@
 import { CheckCircleSmallIcon } from '../../components/Icons/Icons';
 import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor';
+import { useRouter } from '../../context/useRouter';
 import './PostdocGuidance.css';
 
 /**
@@ -9,7 +10,10 @@ export default function PostdocGuidance({
   data,
   sectionId = 'postdoc-universities',
   surface = true,
+  showButton = false,
 }) {
+  const { navigate } = useRouter();
+
   return (
     <section
       id={sectionId}
@@ -29,6 +33,15 @@ export default function PostdocGuidance({
           </span>
           <h3 className="postdoc-guide__card-title">{data.cardTitle}</h3>
           <p className="postdoc-guide__card-desc">{data.cardDescription}</p>
+          {showButton && data.ctaLabel && (
+            <button
+              type="button"
+              className="btn-primary postdoc-guide__btn"
+              onClick={() => navigate('contact', '#consultation-form')}
+            >
+              {data.ctaLabel}
+            </button>
+          )}
         </div>
       </div>
     </section>

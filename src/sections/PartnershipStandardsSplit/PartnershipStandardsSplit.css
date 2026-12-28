@@ -14,6 +14,23 @@
   background-size: 140px 100%;
 }
 
+.part-split__section-header {
+  max-width: 740px;
+  margin-bottom: 2.75rem;
+}
+
+.part-split__section-title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  margin-bottom: 0.85rem;
+}
+
+.part-split__section-subtitle {
+  font-size: 0.94rem;
+  color: var(--color-muted);
+  line-height: 1.65;
+}
+
 .part-split__grid {
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.25fr);
@@ -30,6 +47,11 @@
   background: linear-gradient(135deg, #e59208 0%, #c47600 100%);
   color: #ffffff;
   box-shadow: 0 28px 54px -26px rgba(229, 146, 8, 0.48);
+}
+
+.part-split__dark--navy {
+  background: linear-gradient(135deg, #061b3a 0%, #0a2b5c 100%);
+  box-shadow: 0 28px 54px -26px rgba(6, 27, 58, 0.45);
 }
 
 .part-split__eyebrow {

@@ -2,7 +2,6 @@ import Navbar from '../components/Navbar/Navbar';
 import DoctoralHonoraryHero from '../sections/DoctoralHonoraryHero/DoctoralHonoraryHero';
 import HonoraryInstitutions from '../sections/HonoraryInstitutions/HonoraryInstitutions';
 import DoctoralAdvantages from '../sections/DoctoralAdvantages/DoctoralAdvantages';
-import DoctoralOverviewSplit from '../sections/DoctoralOverviewSplit/DoctoralOverviewSplit';
 import DoctoralStepGrid from '../sections/DoctoralStepGrid/DoctoralStepGrid';
 import HonoraryProfileExamples from '../sections/HonoraryProfileExamples/HonoraryProfileExamples';
 import Faq from '../sections/Faq/Faq';
@@ -17,8 +16,8 @@ import { HONORARY_OVERVIEW_DATA } from '../data/honoraryOverviewData';
  * and the academic tradition behind the Doctor Honoris Causa pathway.
  */
 export default function HonoraryOverviewPage() {
-  const scrollToInstitutions = () => {
-    const el = document.getElementById('honorary-institutions');
+  const scrollToSection = (sectionId) => {
+    const el = document.getElementById(sectionId);
     if (el) {
       el.scrollIntoView({ behavior: 'smooth' });
     }
@@ -30,7 +29,8 @@ export default function HonoraryOverviewPage() {
       <main>
         <DoctoralHonoraryHero
           data={HONORARY_OVERVIEW_DATA.hero}
-          onExploreClick={scrollToInstitutions}
+          onExploreClick={() => scrollToSection('honorary-institutions')}
+          onThirdClick={() => scrollToSection('programme-resources')}
         />
         <HonoraryInstitutions
           data={HONORARY_OVERVIEW_DATA.institutions}
@@ -50,6 +50,12 @@ export default function HonoraryOverviewPage() {
           cardAlign="center"
         />
         <DoctoralAdvantages
+          data={HONORARY_OVERVIEW_DATA.whyMatters}
+          columns={4}
+          dark={true}
+          iconTheme="gold"
+        />
+        <DoctoralAdvantages
           data={HONORARY_OVERVIEW_DATA.fieldsOfRecognition}
           columns={5}
           surface={false}
@@ -63,15 +69,10 @@ export default function HonoraryOverviewPage() {
           iconTheme="dark-gold"
         />
         <DoctoralAdvantages
-          data={HONORARY_OVERVIEW_DATA.whyMatters}
-          columns={4}
-          dark={true}
-          iconTheme="gold"
-        />
-        <DoctoralOverviewSplit
           data={HONORARY_OVERVIEW_DATA.internationalStanding}
+          columns={4}
           surface={false}
-          highlightsLayout="stats"
+          iconTheme="gold"
         />
         <DoctoralStepGrid
           data={HONORARY_OVERVIEW_DATA.recognitionJourney}
@@ -83,25 +84,28 @@ export default function HonoraryOverviewPage() {
           surface={false}
         />
         <Faq
-          eyebrow="COMMON QUESTIONS"
-          title="Frequently Asked Questions"
-          subtitle="Everything you need to know about honorary doctorate recognition before beginning your journey."
+          eyebrow={HONORARY_OVERVIEW_DATA.faqsMeta.eyebrow}
+          title={HONORARY_OVERVIEW_DATA.faqsMeta.title}
+          subtitle={HONORARY_OVERVIEW_DATA.faqsMeta.subtitle}
           items={HONORARY_OVERVIEW_DATA.faqs}
-          surface={false}
+          surface={true}
         />
         <DoctoralSampleMaterials
           data={HONORARY_OVERVIEW_DATA.downloadableResources}
-          surface={true}
+          sectionId="programme-resources"
+          surface={false}
+          showCardButtons={true}
         />
         <AiAdviserCta
-          eyebrow="YOUR LEGACY AWAITS"
-          title="Begin Your Recognition Journey"
-          subtitle="Submit your credentials for a confidential, obligation-free assessment by our senior facilitation team to determine your eligibility for honorary recognition."
-          primaryLabel="Apply For Assessment"
-          middleLabel="Book Consultation"
-          secondaryLabel="Download Brochure"
+          eyebrow={HONORARY_OVERVIEW_DATA.finalCta.eyebrow}
+          title={HONORARY_OVERVIEW_DATA.finalCta.title}
+          subtitle={HONORARY_OVERVIEW_DATA.finalCta.subtitle}
+          showActions={true}
+          primaryLabel={HONORARY_OVERVIEW_DATA.finalCta.primaryLabel}
+          secondaryLabel={HONORARY_OVERVIEW_DATA.finalCta.secondaryLabel}
+          thirdLabel={HONORARY_OVERVIEW_DATA.finalCta.thirdLabel}
+          closingNote={HONORARY_OVERVIEW_DATA.finalCta.closingNote}
           theme="gold"
-          goldSecondary={true}
         />
       </main>
       <Footer />

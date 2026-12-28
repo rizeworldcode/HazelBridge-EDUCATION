@@ -1,168 +1,269 @@
-import { ALL_DBA_DATA } from './allDbaData';
-
 export const POST_DOCTORATE_DATA = {
   hero: {
-    eyebrow: 'ADVANCED ACADEMIC DISTINCTION',
+    eyebrow: 'ADVANCED RESEARCH OPPORTUNITIES',
     title: 'Post-Doctoral Fellowship',
-    subtitle: 'Advanced academic distinction for existing doctoral holders.',
-    primaryLabel: 'Book Consultation',
-    secondaryLabel: 'View All Pathways',
+    subtitle:
+      'Expand your academic knowledge through further research, new ideas, and continued professional growth.',
+    primaryLabel: 'Schedule a Consultation',
+    secondaryLabel: 'View All Programmes',
   },
   overview: {
     paragraphs: [
-      'The Post-Doctoral Fellowship is for professionals who already hold a doctorate and wish to formalise advanced research contributions, secure institutional affiliation, and position themselves at the highest level of academic recognition. This pathway represents the transition from qualified academic to institutional authority.',
-      "If you hold a PhD or DBA and are seeking further academic recognition, the Post-Doctoral Fellowship represents the next level. It's designed for scholars who have completed their doctoral work and are ready to deepen their research contribution and academic standing.",
+      'A post-doctoral fellowship offers an opportunity to build on your existing doctoral education. It is intended for experienced scholars who want to explore further research, develop academic connections, and contribute new knowledge to their chosen field.',
+      'HazelBridge helps PhD and DBA graduates explore suitable fellowship opportunities based on their qualifications, research interests, and professional experience.',
     ],
     snapshotCard: {
-      title: 'PROGRAMME SNAPSHOT',
+      title: 'Programme Overview',
       metrics: [
-        { label: 'DURATION', value: '1–2 Years' },
-        { label: 'DELIVERY FORMAT', value: 'Research Contribution' },
-        { label: 'FOCUS AREA', value: 'Advanced Research' },
+        { label: 'Duration', value: '1–2 Years' },
+        { label: 'Programme Format', value: 'Independent Research' },
+        { label: 'Academic Focus', value: 'Advanced Studies' },
+        { label: 'Suitable For', value: 'PhD and DBA Graduates' },
       ],
-      idealTitle: 'IDEAL FOR',
+      idealTitle: 'Key Areas',
       idealFor: [
-        'Existing PhD or DBA holders',
-        'Professionals seeking institutional academic affiliation',
-        'Researchers preparing for academic appointments',
-        'Scholars contributing to their field beyond the initial doctorate',
+        'Further academic research',
+        'Professional knowledge development',
+        'Institutional research opportunities',
+        'Scholarly contribution',
       ],
     },
   },
   achieve: {
-    eyebrow: 'ADVANCED RECOGNITION',
-    title: "What you'll achieve",
+    eyebrow: 'ACADEMIC DEVELOPMENT',
+    title: 'Take Your Academic Work Further',
     subtitle:
-      'Post-Doctoral Fellowship elevates your academic standing and institutional affiliation.',
+      'Build on your previous achievements and explore new possibilities through advanced research and academic involvement.',
     items: [
-      'Formal post-doctoral designation from a partner institution',
-      'Advanced research recognition and publication pathway',
-      'Institutional affiliation and academic appointment readiness',
-      'International academic standing at the highest scholarly level',
-      'Access to Honorary distinction and professorial pathways',
+      'Develop your existing research into new academic contributions.',
+      'Explore opportunities to share your work through scholarly publications.',
+      'Strengthen your academic profile and subject expertise.',
+      'Connect with institutions and research communities.',
+      'Prepare for further academic and professional opportunities.',
     ],
     card: {
-      eyebrow: 'PROGRESSION PATHWAYS',
-      lead: 'After your Post-Doctoral Fellowship, you can advance to:',
-      roles:
-        'Honorary Professorship, Academic chair positions, Senior institutional advisory roles',
+      title: 'A New Stage of Academic Growth',
+      paragraphs: [
+        'Your doctoral degree is the foundation of your academic journey. A post-doctoral pathway allows you to explore further research interests, exchange ideas, and develop your contribution to your chosen subject.',
+        'HazelBridge helps you understand available opportunities and the requirements of each partner institution.',
+      ],
     },
   },
   guidance: {
-    eyebrow: 'PARTNERSHIP OPPORTUNITIES',
-    title: 'Post-Doctoral Fellowship Universities',
+    eyebrow: 'INTERNATIONAL UNIVERSITY OPTIONS',
+    title: 'Explore Universities for Post-Doctoral Studies',
     subtitle:
-      'The Post-Doctoral Fellowship is available through select partner institutions. Contact us to discuss which partner is the best fit for your research area and goals.',
-    cardTitle: 'Customized Partnership Guidance',
+      'Discover academic opportunities through selected international partner institutions. HazelBridge helps you explore university options according to your research interests, qualifications, and academic goals.',
+    cardTitle: 'Personalised University Guidance',
     cardDescription:
-      'Post-Doctoral Fellowships are available at our premier partner institutions. We match candidates with the institution and supervision structure best aligned with their research focus.',
+      'Not sure which institution is right for your research? Speak with our team to understand the available options, academic requirements, and application process.',
     ctaLabel: 'Book a Consultation',
   },
   accreditations: {
-    ...ALL_DBA_DATA.accreditations,
-    title: 'Our Partner Institutions',
+    eyebrow: 'INSTITUTIONAL QUALITY',
+    title: 'Our Academic Recognition Partners',
+    subtitle:
+      'Explore the organisations associated with quality assessment and academic standards in higher education. Their recognition and accreditation apply according to individual institutional status and scope.',
+    recognizedTitle: 'Recognised Organisations',
+    recognizedBy: [
+      { id: 'aacsb', code: 'AACSB', label: 'Business School Quality' },
+      { id: 'asic', code: 'ASIC', label: 'International Institutions' },
+      { id: 'equis', code: 'EQUIS', label: 'EFMD Quality System' },
+      { id: 'acbsp', code: 'ACBSP', label: 'Business Education' },
+    ],
+    meaningTitle: 'Partner Overview',
+    meanings: [
+      {
+        id: 'm-aacsb',
+        monogram: 'AACSB',
+        name: 'AACSB',
+        scope: 'Association to Advance Collegiate Schools of Business',
+        description:
+          'An international organisation that evaluates business schools through academic quality, research, and teaching standards.',
+        buttonLabel: 'Learn More',
+      },
+      {
+        id: 'm-asic',
+        monogram: 'ASIC',
+        name: 'ASIC',
+        scope:
+          'Accreditation Service for International Schools, Colleges and Universities',
+        description:
+          'An organisation that reviews educational institutions against established quality standards and institutional practices.',
+        buttonLabel: 'Learn More',
+      },
+      {
+        id: 'm-equis',
+        monogram: 'EQUIS',
+        name: 'EQUIS',
+        scope: 'EFMD Quality Improvement System',
+        description:
+          'An international quality assessment system for business schools, focusing on academic development, international engagement, and industry connections.',
+        buttonLabel: 'Learn More',
+      },
+      {
+        id: 'm-acbsp',
+        monogram: 'ACBSP',
+        name: 'ACBSP',
+        scope: 'Accreditation Council for Business Schools and Programs',
+        description:
+          'An organisation that evaluates business education through teaching quality, student learning, and continuous improvement.',
+        buttonLabel: 'Learn More',
+      },
+    ],
+    whyEyebrow: 'ACADEMIC QUALITY AND TRUST',
+    whyTitle: 'Choose Your Academic Pathway With Confidence',
+    whySubtitle:
+      'Understanding institutional recognition helps you make better decisions about your education. Always review the awarding institution, programme details, and applicable accreditation status.',
+    whyStats: [
+      {
+        id: 'why-review',
+        value: 'Institutional Review',
+        label: '',
+        description:
+          'Understand how educational institutions maintain their academic standards.',
+      },
+      {
+        id: 'why-standards',
+        value: 'Quality Standards',
+        label: '',
+        description:
+          'Explore the frameworks used to assess teaching, research, and institutional development.',
+      },
+      {
+        id: 'why-global',
+        value: 'Global Perspective',
+        label: '',
+        description:
+          'Learn about international academic practices and institutional recognition.',
+      },
+    ],
   },
   sampleCertificate: {
+    eyebrow: 'ACADEMIC CERTIFICATION',
+    title: 'A Look at Your Fellowship Certificate',
+    subtitle:
+      'Explore a sample of the certificate presentation to understand how academic recognition may be documented. The final certificate design and awarding details depend on the selected institution and programme.',
     preview: {
-      heading: 'Your Certificate',
-      cardLabel: 'Sample Certificate',
-      bannerText: 'Certificate Preview',
-      caption:
-        'This is what your Doctor of Business Administration certificate will look like',
+      cardLabel: 'Certificate Sample',
+      bannerText: 'Fellowship Certificate',
+      caption: 'Illustrative certificate preview for reference.',
     },
   },
   eligibility: {
-    eyebrow: 'ENTRY REQUIREMENTS',
+    eyebrow: 'ADMISSION REQUIREMENTS',
     title: 'Post-Doctoral Fellowship Eligibility',
     subtitle:
-      'The Post-Doctorate is exclusively for holders of existing doctoral qualifications.',
+      'This pathway is intended for professionals who have already completed doctoral studies. Candidates are assessed based on their academic qualifications, research background, and professional experience.',
     lead: {
       title: 'Essential Qualification',
       description:
-        'You must hold either a PhD or DBA from an accredited institution. Your existing doctorate serves as the foundation for the Post-Doctoral Fellowship, which builds upon your proven research capability and scholarly achievement.',
+        'Applicants should hold a PhD or DBA from an appropriately recognised institution.',
     },
     cards: [
       {
         id: 'postdoc-focus',
-        title: 'Research Focus',
-        description: 'Clear research interests and proposed contribution',
+        title: 'Research Interests',
+        description:
+          'Applicants should have a clear research area and an understanding of the subject they wish to explore further.',
       },
       {
         id: 'postdoc-pub',
-        title: 'Publication Record',
+        title: 'Academic Publications',
         description:
-          'Evidence of scholarly contribution and academic engagement',
+          'Previous research papers, publications, academic projects, or other scholarly contributions may support your application.',
       },
       {
         id: 'postdoc-standing',
-        title: 'Professional Standing',
-        description: 'Demonstrated expertise and reputation in your field',
+        title: 'Professional Experience',
+        description:
+          'Relevant industry knowledge, academic involvement, and professional achievements help demonstrate your subject expertise.',
       },
     ],
   },
   process: {
-    eyebrow: 'YOUR JOURNEY',
-    title: 'The Fellowship Application Process',
-    subtitle: 'From initial consultation to formal affiliation.',
+    eyebrow: 'YOUR APPLICATION JOURNEY',
+    title: 'How to Begin Your Fellowship Application',
+    subtitle:
+      'Follow a simple process with guidance from HazelBridge, from your first discussion to selecting a suitable academic opportunity.',
     steps: [
       {
         step: 1,
-        title: 'Consultation',
+        title: 'Initial Consultation',
         description:
-          'Clarify your goals, timeline, professional profile, and ideal pathway.',
+          'Discuss your academic background, research interests, and future plans with our team.',
       },
       {
         step: 2,
-        title: 'Eligibility Review',
+        title: 'Profile Assessment',
         description:
-          'Assess academic background, experience, and recognition fit.',
+          'Your qualifications and professional experience are reviewed against the available programme criteria.',
       },
       {
         step: 3,
-        title: 'Program Selection',
+        title: 'University Selection',
         description:
-          'Choose the program route aligned with your career and authority goals.',
+          'Explore suitable institutions and understand their research expectations and admission requirements.',
       },
       {
         step: 4,
-        title: 'Enrollment & Guidance',
+        title: 'Application Guidance',
         description:
-          'Receive structured next steps and ongoing academic support.',
+          'Get assistance with the required documents and understand the next steps in your application.',
       },
     ],
   },
+  guidanceBanner: {
+    eyebrow: 'PERSONALISED ACADEMIC SUPPORT',
+    title: 'Need Help Choosing the Right Fellowship?',
+    subtitle:
+      'Every academic journey is different. Speak with a HazelBridge adviser to discuss your qualifications, research interests, university options, and the requirements for your preferred pathway.',
+    ctaLabel: 'Book Free Consultation',
+  },
+  faqsMeta: {
+    eyebrow: 'FREQUENTLY ASKED QUESTIONS',
+    title: 'Post-Doctoral Fellowship – Common Questions',
+    subtitle:
+      'Find useful answers to questions about eligibility, academic requirements, research, and the application process.',
+  },
   faqs: [
     {
-      id: 'postdoc-faq-phd',
-      question:
-        'Is a Post-Doctoral Fellowship available if I already hold a PhD?',
+      id: 'postdoc-faq-1',
+      question: 'Who can apply for a Post-Doctoral Fellowship?',
       answer:
-        'Yes. The Post-Doctoral Fellowship is specifically designed for scholars and professionals who already hold an earned PhD or DBA from an accredited institution and wish to formalise advanced post-doctoral research contributions and institutional affiliation.',
+        "This pathway is designed for individuals who already hold a PhD or DBA. Applicants should also have relevant academic interests and a background that meets the selected institution's requirements.",
     },
     {
-      id: 'postdoc-faq-dba',
-      question:
-        'Can DBA holders also apply for a Post-Doctoral Fellowship?',
+      id: 'postdoc-faq-2',
+      question: 'Can I apply with a DBA qualification?',
       answer:
-        'Yes. Holders of either a PhD or a Doctor of Business Administration (DBA) are eligible, provided they bring a defined research focus, scholarly publication or practitioner impact record, and strong professional standing.',
+        'Yes, DBA holders may be considered, depending on the academic requirements and admission criteria of the partner institution.',
     },
     {
-      id: 'postdoc-faq-duration',
-      question: 'How long does the Post-Doctoral Fellowship take?',
+      id: 'postdoc-faq-3',
+      question: 'How long does the fellowship take?',
       answer:
-        'The fellowship typically spans 1 to 2 years depending on your research scope, publication objectives, and partner institution supervision milestones.',
+        'The expected duration is generally 1–2 years. The actual timeline may vary depending on the institution and research arrangement.',
     },
     {
-      id: 'postdoc-faq-outcomes',
-      question: 'What academic progression follows a Post-Doctoral Fellowship?',
+      id: 'postdoc-faq-4',
+      question: 'Do I need to have published research papers?',
       answer:
-        'Fellows build formal institutional affiliation, advanced peer-reviewed publication output, and readiness for Honorary Professorships, Academic Chair roles, and senior institutional advisory appointments.',
+        'Previous publications can strengthen your academic profile. Other research work and scholarly contributions may also be considered during the eligibility review.',
     },
     {
-      id: 'postdoc-faq-matching',
-      question: 'How are partner universities selected for my fellowship?',
+      id: 'postdoc-faq-5',
+      question: 'Does HazelBridge help with university selection?',
       answer:
-        'During consultation, our academic advisory team reviews your completed doctorate and research proposal to match you with the accredited partner university and supervision structure best aligned with your domain.',
+        'Yes. HazelBridge helps candidates explore suitable partner institutions based on their academic background, research interests, and programme requirements.',
     },
   ],
+  finalCta: {
+    eyebrow: 'YOUR NEXT ACADEMIC CHAPTER',
+    title: 'Speak With an Academic Adviser',
+    subtitle:
+      'Have questions about your eligibility or future research plans? Connect with HazelBridge to discuss available fellowship opportunities and get guidance on your next academic step.',
+    primaryLabel: 'Book a Free Consultation',
+    secondaryLabel: 'Explore All Academic Programmes',
+  },
 };

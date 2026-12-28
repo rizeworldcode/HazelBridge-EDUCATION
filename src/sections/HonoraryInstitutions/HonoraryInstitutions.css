@@ -183,6 +183,27 @@
   color: var(--color-muted);
 }
 
+.hon-inst__closing {
+  margin: 2.5rem auto 0;
+  max-width: 680px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.hon-inst__closing-text {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--color-muted);
+}
+
+.hon-inst__closing-btn {
+  padding: 0.85rem 1.75rem;
+  font-size: 0.84rem;
+}
+
 .hon-inst__footnote-link {
   color: var(--color-primary-bright);
   font-weight: 600;

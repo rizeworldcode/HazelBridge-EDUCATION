@@ -84,12 +84,22 @@ export default function DoctoralAccreditationsSummary({ data, surface = false })
         </div>
 
         <div className="doc-accred-sum__why">
+          {data.whyEyebrow && (
+            <span className="eyebrow doc-accred-sum__why-eyebrow">
+              {data.whyEyebrow}
+            </span>
+          )}
           <h3 className="doc-accred-sum__why-title">{data.whyTitle}</h3>
+          {data.whySubtitle && (
+            <p className="doc-accred-sum__why-subtitle">{data.whySubtitle}</p>
+          )}
           <div className="doc-accred-sum__stats">
             {data.whyStats.map((stat) => (
-              <div key={stat.label}>
+              <div key={stat.id || stat.label || stat.value}>
                 <div className="doc-accred-sum__stat-val">{stat.value}</div>
-                <div className="doc-accred-sum__stat-label">{stat.label}</div>
+                {stat.label && (
+                  <div className="doc-accred-sum__stat-label">{stat.label}</div>
+                )}
                 {stat.description && (
                   <p className="doc-accred-sum__stat-desc">
                     {stat.description}

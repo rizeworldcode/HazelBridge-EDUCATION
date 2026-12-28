@@ -34,11 +34,25 @@ export default function PostdocAchieve({ data }) {
           </ul>
 
           <div className="postdoc-achieve__card">
-            <div className="postdoc-achieve__card-eyebrow">
-              {data.card.eyebrow}
-            </div>
-            <p className="postdoc-achieve__card-lead">{data.card.lead}</p>
-            <p className="postdoc-achieve__card-roles">{data.card.roles}</p>
+            {data.card.eyebrow && (
+              <div className="postdoc-achieve__card-eyebrow">
+                {data.card.eyebrow}
+              </div>
+            )}
+            {data.card.title && (
+              <h3 className="postdoc-achieve__card-title">{data.card.title}</h3>
+            )}
+            {data.card.lead && (
+              <p className="postdoc-achieve__card-lead">{data.card.lead}</p>
+            )}
+            {data.card.roles && (
+              <p className="postdoc-achieve__card-roles">{data.card.roles}</p>
+            )}
+            {data.card.paragraphs?.map((para, idx) => (
+              <p key={idx} className="postdoc-achieve__card-lead">
+                {para}
+              </p>
+            ))}
           </div>
         </div>
       </div>

@@ -73,6 +73,14 @@
   margin-bottom: 0.75rem;
 }
 
+.postdoc-achieve__card-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.75rem;
+  line-height: 1.35;
+}
+
 .postdoc-achieve__card-lead {
   font-size: 0.82rem;
   color: rgba(255, 244, 222, 0.82);

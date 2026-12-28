@@ -6,6 +6,12 @@
   text-align: center;
 }
 
+.next-step--green {
+  background-color: #0a2e22;
+  background-image: radial-gradient(circle at 50% 45%, rgba(229, 146, 8, 0.2), transparent 58%),
+    linear-gradient(135deg, #07261c 0%, #0e3f30 100%);
+}
+
 .next-step__inner {
   max-width: 720px;
   margin-inline: auto;

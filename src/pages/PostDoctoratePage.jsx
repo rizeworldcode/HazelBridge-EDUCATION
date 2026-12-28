@@ -22,13 +22,6 @@ import { POST_DOCTORATE_DATA } from '../data/postDoctorateData';
 export default function PostDoctoratePage() {
   const { navigate } = useRouter();
 
-  const scrollToUniversities = () => {
-    const el = document.getElementById('postdoc-universities');
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
   return (
     <>
       <Navbar />
@@ -40,7 +33,7 @@ export default function PostDoctoratePage() {
           primaryLabel={POST_DOCTORATE_DATA.hero.primaryLabel}
           onPrimaryClick={() => navigate('contact', '#consultation-form')}
           secondaryLabel={POST_DOCTORATE_DATA.hero.secondaryLabel}
-          onSecondaryClick={scrollToUniversities}
+          onSecondaryClick={() => navigate('home', '#programs')}
         />
         <DoctoralOverviewSplit
           data={POST_DOCTORATE_DATA.overview}
@@ -51,6 +44,7 @@ export default function PostDoctoratePage() {
           data={POST_DOCTORATE_DATA.guidance}
           sectionId="postdoc-universities"
           surface={true}
+          showButton={true}
         />
         <DoctoralAccreditationsSummary
           data={POST_DOCTORATE_DATA.accreditations}
@@ -58,11 +52,11 @@ export default function PostDoctoratePage() {
         />
         <DoctoralSampleMaterials
           data={POST_DOCTORATE_DATA.sampleCertificate}
-          surface={false}
+          surface={true}
         />
         <PostdocEligibility
           data={POST_DOCTORATE_DATA.eligibility}
-          surface={true}
+          surface={false}
         />
         <Process
           sectionId="postdoc-process"
@@ -70,23 +64,32 @@ export default function PostDoctoratePage() {
           title={POST_DOCTORATE_DATA.process.title}
           subtitle={POST_DOCTORATE_DATA.process.subtitle}
           steps={POST_DOCTORATE_DATA.process.steps}
-          surface={false}
+          surface={true}
           connected={true}
         />
-        <AcademicGuidanceBanner white={true} />
+        <AcademicGuidanceBanner
+          white={false}
+          eyebrow={POST_DOCTORATE_DATA.guidanceBanner.eyebrow}
+          title={POST_DOCTORATE_DATA.guidanceBanner.title}
+          subtitle={POST_DOCTORATE_DATA.guidanceBanner.subtitle}
+          ctaLabel={POST_DOCTORATE_DATA.guidanceBanner.ctaLabel}
+          onCtaClick={() => navigate('contact', '#consultation-form')}
+        />
         <Faq
-          eyebrow="QUESTIONS"
-          title="Frequently Asked Questions"
-          subtitle="Find answers to common questions about the Post-Doctoral Fellowship."
+          eyebrow={POST_DOCTORATE_DATA.faqsMeta.eyebrow}
+          title={POST_DOCTORATE_DATA.faqsMeta.title}
+          subtitle={POST_DOCTORATE_DATA.faqsMeta.subtitle}
           items={POST_DOCTORATE_DATA.faqs}
           surface={true}
         />
         <AiAdviserCta
-          eyebrow="EXPERT GUIDANCE"
-          title="Speak with an Academic Adviser"
-          subtitle="Discuss your research interests, fellowship eligibility, and partner institution options with one of our doctoral advisers."
-          primaryLabel="Book a Free Consultation"
-          secondaryLabel="Explore All Doctoral Pathways"
+          eyebrow={POST_DOCTORATE_DATA.finalCta.eyebrow}
+          title={POST_DOCTORATE_DATA.finalCta.title}
+          subtitle={POST_DOCTORATE_DATA.finalCta.subtitle}
+          showActions={true}
+          primaryLabel={POST_DOCTORATE_DATA.finalCta.primaryLabel}
+          primaryTarget={{ page: 'contact', hash: '#consultation-form' }}
+          secondaryLabel={POST_DOCTORATE_DATA.finalCta.secondaryLabel}
           secondaryTarget={{ page: 'home', hash: '#programs' }}
         />
       </main>

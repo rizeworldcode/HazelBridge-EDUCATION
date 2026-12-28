@@ -26,12 +26,16 @@ export default function HonoraryProfileExamples({ data, surface = false }) {
 
               <div className="hon-ex__body">
                 <div className="hon-ex__group">
-                  <div className="hon-ex__label">ACHIEVEMENTS</div>
+                  <div className="hon-ex__label">
+                    {data.achievementLabel || 'ACHIEVEMENTS'}
+                  </div>
                   <p className="hon-ex__text">{card.achievements}</p>
                 </div>
 
                 <div className="hon-ex__group">
-                  <div className="hon-ex__label">RECOGNITION</div>
+                  <div className="hon-ex__label">
+                    {data.recognitionLabel || 'RECOGNITION'}
+                  </div>
                   <p className="hon-ex__text">{card.recognition}</p>
                 </div>
               </div>

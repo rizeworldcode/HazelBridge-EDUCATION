@@ -142,6 +142,17 @@ export default function DoctoralAdvantages({
           <p className="doc-adv__closing">{data.closingNote}</p>
         )}
 
+        {data.statsRow?.length > 0 && (
+          <div className="doc-adv__stats-row">
+            {data.statsRow.map((stat) => (
+              <div key={stat.label} className="doc-adv__stat-item">
+                <div className="doc-adv__stat-value">{stat.value}</div>
+                <div className="doc-adv__stat-label">{stat.label}</div>
+              </div>
+            ))}
+          </div>
+        )}
+
         {data.badges && (
           <div
             className={`doc-adv__badges ${

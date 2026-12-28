@@ -9,6 +9,15 @@
   color: #ffffff;
 }
 
+.cred-std--green {
+  background-color: #0a2e22;
+  background-image:
+    radial-gradient(circle at 86% 24%, rgba(229, 146, 8, 0.2), transparent 42%),
+    linear-gradient(to right, rgba(255, 244, 222, 0.04) 1px, transparent 1px),
+    linear-gradient(135deg, #07261c 0%, #0e3f30 100%);
+  background-size: 100% 100%, 140px 100%, 100% 100%;
+}
+
 .cred-std__grid {
   display: grid;
   grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.18fr);

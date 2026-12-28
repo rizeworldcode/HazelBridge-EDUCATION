@@ -15,6 +15,8 @@ export default function NextStepCta({
   primaryTarget = null,
   secondaryLabel = '',
   secondaryTarget = null,
+  theme = 'default',
+  bgImage = '',
 }) {
   const { navigate } = useRouter();
 
@@ -25,8 +27,23 @@ export default function NextStepCta({
     }
   };
 
+  const bgStyle = bgImage
+    ? {
+        backgroundImage:
+          theme === 'green'
+            ? `linear-gradient(rgba(7, 38, 28, 0.86), rgba(11, 51, 39, 0.92)), url(${bgImage})`
+            : `linear-gradient(rgba(6, 27, 58, 0.85), rgba(6, 27, 58, 0.9)), url(${bgImage})`,
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+      }
+    : undefined;
+
   return (
-    <section id="contact" className="next-step">
+    <section
+      id="contact"
+      className={`next-step ${theme === 'green' ? 'next-step--green' : ''}`}
+      style={bgStyle}
+    >
       <CoralRibbonDecor variant="bottom-right" />
       <div className="container next-step__inner">
         <span className="eyebrow next-step__eyebrow">{eyebrow}</span>

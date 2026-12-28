@@ -16,6 +16,7 @@ import {
   PARTNER_PROCESS,
   PARTNER_UNIVERSITIES_CAROUSEL,
   PARTNER_UNIVERSITIES_FAQ,
+  PARTNER_UNIVERSITIES_FINAL_CTA,
   PARTNER_UNIVERSITIES_HERO,
   RECOGNITION_PATHWAYS,
   REGIONAL_PATHWAYS,
@@ -23,16 +24,25 @@ import {
 
 /**
  * Unified Universities page (`/universities`) serving Partner Universities,
- * Academic Recognition, and Global Network links with all 15 partner
- * institutions, regional pathways, recognition routes, vetting standards,
- * 4-step consultation process, credibility standards, FAQs, and next step CTA.
+ * Academic Recognition, and Global Network links.
  */
 export default function PartnerUniversitiesPage() {
+  const scrollToUniversities = () => {
+    const el = document.getElementById('university-network');
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <div id="top">
       <Navbar />
       <main>
-        <UpgradHero data={PARTNER_UNIVERSITIES_HERO} />
+        <UpgradHero
+          data={PARTNER_UNIVERSITIES_HERO}
+          showActions={true}
+          onSecondaryClick={scrollToUniversities}
+        />
 
         <UniversityPartnersCarousel
           data={PARTNER_UNIVERSITIES_CAROUSEL}
@@ -43,7 +53,11 @@ export default function PartnerUniversitiesPage() {
 
         <RecognitionPathways data={RECOGNITION_PATHWAYS} surface={false} />
 
-        <PartnershipStandardsSplit data={PARTNERSHIP_STANDARDS} surface={true} />
+        <PartnershipStandardsSplit
+          data={PARTNERSHIP_STANDARDS}
+          surface={true}
+          darkLeft={true}
+        />
 
         <Process
           sectionId="recognition-process"
@@ -55,16 +69,27 @@ export default function PartnerUniversitiesPage() {
           whiteCards={true}
         />
 
-        <CredibilityStandards data={CREDIBILITY_STANDARDS} />
+        <CredibilityStandards data={CREDIBILITY_STANDARDS} theme="green" />
 
         <Faq
           eyebrow={PARTNER_UNIVERSITIES_FAQ.eyebrow}
           title={PARTNER_UNIVERSITIES_FAQ.title}
+          subtitle={PARTNER_UNIVERSITIES_FAQ.subtitle}
           items={PARTNER_UNIVERSITIES_FAQ.items}
           surface={false}
         />
 
-        <NextStepCta />
+        <NextStepCta
+          eyebrow={PARTNER_UNIVERSITIES_FINAL_CTA.eyebrow}
+          title={PARTNER_UNIVERSITIES_FINAL_CTA.title}
+          subtitle={PARTNER_UNIVERSITIES_FINAL_CTA.subtitle}
+          primaryLabel={PARTNER_UNIVERSITIES_FINAL_CTA.primaryLabel}
+          primaryTarget={{ page: 'contact', hash: '#consultation-form' }}
+          secondaryLabel={PARTNER_UNIVERSITIES_FINAL_CTA.secondaryLabel}
+          secondaryTarget={{ page: 'home', hash: '#programs' }}
+          theme="green"
+          bgImage={PARTNER_UNIVERSITIES_FINAL_CTA.bgImage}
+        />
       </main>
       <Footer />
       <FloatingActions />

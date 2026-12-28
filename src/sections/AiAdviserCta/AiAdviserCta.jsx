@@ -20,6 +20,7 @@ export default function AiAdviserCta({
   onSecondaryClick = null,
   thirdLabel = '',
   thirdTarget = null,
+  closingNote = '',
 }) {
   const { navigate } = useRouter();
 
@@ -86,6 +87,10 @@ export default function AiAdviserCta({
               </button>
             )}
           </div>
+        )}
+
+        {closingNote && (
+          <p className="adviser-cta__closing-note">{closingNote}</p>
         )}
       </div>
     </section>

@@ -196,6 +196,36 @@
   line-height: 1.6;
 }
 
+.doc-adv__stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+  padding: 1.75rem 1.5rem;
+  border-radius: 6px;
+  background-color: #fff4de;
+  border: 1px solid rgba(6, 33, 71, 0.12);
+  text-align: center;
+}
+
+.doc-adv__stat-value {
+  font-family: var(--font-sans);
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #062147;
+  line-height: 1.1;
+  margin-bottom: 0.3rem;
+}
+
+.doc-adv__stat-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
 .doc-adv__card-title {
   font-size: 0.98rem;
   font-weight: 700;
@@ -267,7 +297,8 @@
   }
 
   .doc-adv__grid,
-  .doc-adv__badges {
+  .doc-adv__badges,
+  .doc-adv__stats-row {
     grid-template-columns: 1fr;
   }
 }

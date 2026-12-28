@@ -1,33 +1,31 @@
+import campusBackdrop from '../assets/kennedy-phd-campus.jpg';
+
 export const PARTNER_UNIVERSITIES_HERO = {
-  eyebrow: 'UNIVERSITIES',
-  title: 'A global academic network built for professional advancement',
+  eyebrow: 'GLOBAL UNIVERSITY NETWORK',
+  title: 'Explore Global University Partnerships for Your Academic Growth',
   subtitle:
-    'Partner-style pathways, recognition guidance, and country-led clarity for ambitious professionals pursuing academic distinction.',
-  primaryLabel: 'Book Consultation',
+    'Connect with international universities and explore academic opportunities that match your education, professional experience and future ambitions. HazelBridge helps you understand different institutions and choose a suitable learning pathway.',
+  primaryLabel: 'Book a Consultation',
   primaryArrow: true,
-  secondaryLabel: 'Explore Programs',
+  secondaryLabel: 'Explore Universities',
   secondaryArrow: true,
-  secondaryPage: 'home',
-  secondaryHash: '#programs',
 };
 
 export const PARTNER_UNIVERSITIES_CAROUSEL = {
-  eyebrow: 'UNIVERSITY NETWORK',
-  title: 'Our global university partners',
+  eyebrow: 'OUR UNIVERSITY NETWORK',
+  title: 'Discover Universities Across the World',
   subtitle:
-    'Each institution is selected based on international standing, recognition signals, and suitability for the professional learners HazelBridge Education serves.',
-  footnote:
-    'Pathway suitability is assessed individually during consultation. Not all institutions are available for all program types or nationalities.',
+    'Explore a range of international institutions offering academic programmes, executive education and professional development opportunities. HazelBridge helps you learn about their programmes, locations and admission requirements before making a decision.',
   cards: [
     {
       id: 'kennedy-university',
       name: 'Kennedy University',
       country: 'United States',
       description:
-        'Private higher education institution with 25+ years of academic excellence across the USA, France, and Africa. Serving executives and thought leaders pursuing doctoral advancement.',
+        'Explore higher education opportunities at an institution with an international presence and programmes for experienced professionals.',
       programs: ['DBA', 'PhD', 'Honorary Doctorate'],
       targetPage: 'kennedy-dba',
-      ctaLabel: 'View University',
+      ctaLabel: 'Explore University',
       logo: {
         icon: 'ribbon',
         accent: '#15803d',
@@ -44,10 +42,10 @@ export const PARTNER_UNIVERSITIES_CAROUSEL = {
       name: 'Dunster Business School',
       country: 'Switzerland',
       description:
-        'QS 4-Star rated Swiss business school with EAHEA & QAHE accreditation. Executive-focused doctoral programmes with strong international recognition.',
+        'Discover business education and doctoral study options designed for professionals looking to develop their leadership and academic knowledge.',
       programs: ['DBA', 'PhD', 'Honorary Doctorate'],
       targetPage: 'dunster-dba',
-      ctaLabel: 'View University',
+      ctaLabel: 'Explore University',
       logo: {
         icon: 'shield',
         accent: '#b91c1c',
@@ -59,71 +57,14 @@ export const PARTNER_UNIVERSITIES_CAROUSEL = {
       },
     },
     {
-      id: 'lsmt',
-      name: 'London School of Management and Technology',
-      country: 'United Kingdom',
-      description:
-        'Pioneering online education with global reach. Research-driven DBA programme designed for executive leaders with flexible learning pathways.',
-      programs: ['DBA'],
-      targetPage: 'lsmt-dba',
-      ctaLabel: 'View University',
-      logo: {
-        icon: 'ribbon',
-        accent: '#b45309',
-        sealBg: '#fffbeb',
-        sealBorder: '#fde68a',
-        abbr: 'LSMT',
-        lines: 'LONDON SCHOOL OF MANAGEMENT & TECHNOLOGY',
-        textColor: '#1e293b',
-      },
-    },
-    {
-      id: 'eimt',
-      name: 'European Institute of Management and Technology',
-      country: 'Switzerland',
-      description:
-        'Swiss innovation-focused institution offering executive DBA programmes. Combining European academic rigour with practical business application.',
-      programs: ['DBA'],
-      targetPage: 'eimt-dba',
-      ctaLabel: 'View University',
-      logo: {
-        icon: 'shield',
-        accent: '#1d4ed8',
-        sealBg: '#eff6ff',
-        sealBorder: '#bfdbfe',
-        abbr: 'EIMT',
-        lines: 'EUROPEAN INSTITUTE OF MANAGEMENT & TECHNOLOGY',
-        textColor: '#1e3a8a',
-      },
-    },
-    {
-      id: 'birchwood-university',
-      name: 'Birchwood University',
-      country: 'Belgium',
-      description:
-        'Accelerated 2-year executive DBA programme with European accreditation frameworks and strong cross-border professional recognition.',
-      programs: ['DBA'],
-      targetPage: 'birchwood-dba',
-      ctaLabel: 'View University',
-      logo: {
-        icon: 'shield',
-        accent: '#7f1d1d',
-        sealBg: '#fef2f2',
-        sealBorder: '#fecaca',
-        abbr: 'BIRCHWOOD',
-        lines: 'UNIVERSITY',
-        textColor: '#0f172a',
-      },
-    },
-    {
       id: 'lsbs',
       name: 'London School of Business and Science',
       country: 'United Kingdom',
       description:
-        'Prestigious London institution specialising in executive recognition and honorary awards for distinguished professionals and leaders.',
+        'Learn about honorary recognition opportunities for individuals with notable professional achievements and contributions.',
       programs: ['Honorary Doctorate'],
       targetPage: 'lsbs-honorary',
-      ctaLabel: 'View University',
+      ctaLabel: 'Explore University',
       logo: {
         variant: 'solid-bar',
         bg: '#0a1e5e',
@@ -132,387 +73,250 @@ export const PARTNER_UNIVERSITIES_CAROUSEL = {
         lines: 'LONDON SCHOOL OF BUSINESS & SCIENCE',
       },
     },
-    {
-      id: 'florida-coastal-university',
-      name: 'Florida Coastal University',
-      country: 'United States',
-      description:
-        "Online institution based in Jacksonville, Florida, provisionally licensed by the Florida Commission for Independent Education to offer bachelor's, master's and doctoral programmes.",
-      programs: ['DBA', 'DCS', 'Ed.D.'],
-      targetPage: 'florida-coastal-dba',
-      ctaLabel: 'View University',
-      logo: {
-        icon: 'ribbon',
-        accent: '#0f766e',
-        sealBg: '#f0fdfa',
-        sealBorder: '#99f6e4',
-        abbr: 'FLORIDA COASTAL',
-        lines: 'UNIVERSITY',
-        textColor: '#0f766e',
-      },
-    },
-    {
-      id: 'sabal-university',
-      featured: true,
-      bannerTheme: 'navy',
-      name: 'Sabal University',
-      country: 'United States',
-      description:
-        'Private institution in Doral, Florida, licensed by the Florida Commission for Independent Education, with programmes spanning business administration, education and information systems.',
-      programs: ['DBA', 'Ed.D.'],
-      targetPage: 'sabal-dba',
-      ctaLabel: 'View University',
-      logo: {
-        variant: 'dark-crest',
-        icon: 'shield',
-        sealBg: '#172554',
-        sealBorder: '#eab308',
-        sealColor: '#fde047',
-        abbr: 'SABAL',
-        lines: 'University',
-      },
-    },
-    {
-      id: 'iiitb-iimu',
-      name: 'IIIT-Bangalore & IIM Udaipur',
-      country: 'India',
-      description:
-        "From HazelBridge Education x upGrad. Dual-school institutions offering the CTO & AI Leadership Programme, combining IIIT-Bangalore's deep-tech mastery with IIM Udaipur's boardroom strategy training.",
-      programs: ['HazelBridge Education x upGrad'],
-      targetPage: 'iiitb-iimu-cto',
-      ctaLabel: 'View University',
-      logo: {
-        variant: 'wordmark-tile',
-        abbr: 'iiit·b',
-        accent: '#2563eb',
-      },
-    },
-    {
-      id: 'ssbm',
-      name: 'Swiss School of Business and Management (SSBM)',
-      country: 'Switzerland',
-      description:
-        'From HazelBridge Education × upGrad. Geneva-based business school offering a Global Doctor of Business Administration with 19+ specializations and a PwC Board Advisory Certification add-on.',
-      programs: ['HazelBridge Education × upGrad'],
-      targetPage: 'ssbm-global-dba',
-      ctaLabel: 'View University',
-      logo: {
-        icon: 'shield',
-        accent: '#dc2626',
-        sealBg: '#fef2f2',
-        sealBorder: '#fecaca',
-        abbr: 'SSBM',
-        lines: 'SWISS SCHOOL OF BUSINESS & MANAGEMENT',
-        textColor: '#0f172a',
-      },
-    },
-    {
-      id: 'edgewood-university',
-      featured: true,
-      name: 'Edgewood University',
-      country: 'United States',
-      description:
-        'From HazelBridge Education × upGrad. Madison, Wisconsin institution (est. 1927) offering an accelerated 24-month Doctorate of Business Administration with no GRE/GMAT required.',
-      programs: ['HazelBridge Education × upGrad'],
-      targetPage: 'edgewood-dba',
-      ctaLabel: 'View University',
-      logo: {
-        icon: 'shield',
-        accent: '#b91c1c',
-        sealBg: '#fef2f2',
-        sealBorder: '#fecaca',
-        abbr: 'EDGEWOOD',
-        lines: 'UNIVERSITY',
-        textColor: '#0f172a',
-      },
-    },
-    {
-      id: 'esgci-paris',
-      name: 'ESGCI, Paris',
-      country: 'France',
-      description:
-        'From HazelBridge Education × upGrad. Paris-based institution offering a Doctorate of Business Administration with a Leadership & AI Strategy concentration.',
-      programs: ['HazelBridge Education × upGrad'],
-      targetPage: 'esgci-paris-dba',
-      ctaLabel: 'View University',
-      logo: {
-        variant: 'circle-letter',
-        bg: '#040814',
-        fg: '#ffffff',
-        abbr: 'E',
-      },
-    },
-    {
-      id: 'golden-gate-university',
-      name: 'Golden Gate University',
-      country: 'United States',
-      description:
-        'From HazelBridge Education × upGrad. San Francisco institution (est. 1901), WASC-accredited since 1959, offering a Doctor of Business Administration plus a DBA in Emerging Technologies with a Generative AI concentration.',
-      programs: ['HazelBridge Education × upGrad'],
-      targetPage: 'ggu-sf-dba',
-      ctaLabel: 'View University',
-      logo: {
-        variant: 'solid-bar',
-        bg: '#0f172a',
-        fg: '#ffffff',
-        abbr: 'GOLDEN GATE',
-        lines: 'UNIVERSITY',
-      },
-    },
-    {
-      id: 'rushford-business-school',
-      featured: true,
-      name: 'Rushford Business School, Switzerland',
-      country: 'Switzerland',
-      description:
-        'From HazelBridge Education × upGrad. EduQua-certified Swiss business school with AACSB, ACBSP and IACBE affiliations, offering a specialization-rich Doctor of Business Administration.',
-      programs: ['HazelBridge Education × upGrad'],
-      targetPage: 'rushford-dba',
-      ctaLabel: 'View University',
-      logo: {
-        icon: 'shield',
-        accent: '#1d4ed8',
-        sealBg: '#eff6ff',
-        sealBorder: '#bfdbfe',
-        abbr: 'RUSHFORD',
-        lines: 'BUSINESS SCHOOL',
-        textColor: '#1d4ed8',
-      },
-    },
-    {
-      id: 'university-of-waterloo',
-      name: 'University of Waterloo',
-      country: 'Canada',
-      description:
-        "From HazelBridge Education × upGrad. Canada's top-ranked innovation university, offering the Chief Technology and AI Officer Program with access to the Velocity startup ecosystem.",
-      programs: ['HazelBridge Education × upGrad'],
-      targetPage: 'waterloo-ai-cto',
-      ctaLabel: 'View University',
-      logo: {
-        icon: 'shield',
-        accent: '#b45309',
-        sealBg: '#fffbeb',
-        sealBorder: '#fde68a',
-        abbr: 'WATERLOO',
-        lines: 'UNIVERSITY OF WATERLOO',
-        textColor: '#0f172a',
-      },
-    },
   ],
 };
 
 export const REGIONAL_PATHWAYS = {
-  eyebrow: 'GEOGRAPHIC PRESENCE',
-  title: 'Regional pathways for every professional context',
+  eyebrow: 'INTERNATIONAL LEARNING OPPORTUNITIES',
+  title: 'Academic Opportunities Across Different Regions',
   subtitle:
-    "HazelBridge Education's network spans four major regions — each with specific institutional partners, recognition norms, and eligibility considerations.",
+    'Every country has its own education system and academic requirements. HazelBridge helps professionals explore international study options while understanding the regional considerations that may affect their academic journey.',
   cards: [
     {
       id: 'europe',
-      region: 'EUROPE',
+      region: 'Europe',
       description:
-        'Academic partnerships across UK, Germany, France, and Switzerland — serving senior professionals pursuing recognition and doctoral advancement.',
+        'Explore business schools and academic institutions across Europe offering professional education and advanced learning opportunities.',
       countries: ['United Kingdom', 'Germany', 'France', 'Switzerland', 'Netherlands'],
     },
     {
       id: 'americas',
-      region: 'AMERICAS',
+      region: 'Americas',
       description:
-        'Programs for North and South American professionals seeking international academic credibility and AI-era capability.',
+        'Discover educational opportunities across North and South America for professionals interested in international business and leadership development.',
       countries: ['United States', 'Canada', 'Brazil'],
     },
     {
       id: 'asia-pacific',
-      region: 'ASIA-PACIFIC',
+      region: 'Asia-Pacific',
       description:
-        'Fastest-growing region. Strong demand from India, Singapore, and Australia for executive doctorate and AI leadership pathways.',
+        'Explore growing academic opportunities across Asia-Pacific, including programmes in business, technology and executive education.',
       countries: ['India', 'Singapore', 'Australia', 'Sri Lanka'],
     },
     {
       id: 'middle-east-africa',
-      region: 'MIDDLE EAST & AFRICA',
+      region: 'Middle East & Africa',
       description:
-        'A hub for honorary recognition and corporate learning among C-suite executives and entrepreneurs across GCC and Africa.',
+        'Find academic and professional learning opportunities for business leaders, entrepreneurs and experienced professionals across these regions.',
       countries: ['UAE', 'Saudi Arabia', 'Kenya', 'Nigeria'],
     },
   ],
 };
 
 export const RECOGNITION_PATHWAYS = {
-  eyebrow: 'RECOGNITION PATHWAYS',
-  title: 'Three routes to academic distinction',
+  eyebrow: 'CHOOSE YOUR ACADEMIC DIRECTION',
+  title: 'Find an Academic Path That Matches Your Goals',
   subtitle:
-    'HazelBridge Education guides professionals through three core recognition pathways — each suited to a different stage of career, professional background, and academic goal.',
+    'Whether you want to pursue advanced research, receive professional recognition or build new leadership skills, HazelBridge helps you explore different academic routes based on your experience and future plans.',
   cards: [
     {
       id: 'doctoral-pathways',
       featured: true,
       icon: 'cap',
-      title: 'Doctoral Pathways',
+      title: 'Doctoral Study Programmes',
       description:
-        'DBA, PhD, and Post-Doctoral Fellowship routes for leaders pursuing research authority and academic identity aligned with their professional record.',
-      tags: ['DBA', 'PhD', 'Post-Doctoral Fellowship'],
-      ctaLabel: 'Explore Pathway',
+        'Take your academic and professional knowledge further through advanced study and research-based qualifications.',
+      tags: [
+        'Doctor of Business Administration',
+        'Doctor of Philosophy',
+        'Post-Doctoral Fellowship',
+      ],
+      ctaLabel: 'Discover Doctoral Options',
       targetPage: 'all-dba',
     },
     {
       id: 'honorary-recognition',
       icon: 'ribbon',
-      title: 'Honorary Recognition',
+      title: 'Honorary Academic Awards',
       description:
-        'Honorary Doctorate and Professorship for professionals whose contributions to their field merit formal academic distinction from a partner institution.',
+        'Explore institutional recognition opportunities for individuals who have made meaningful contributions through leadership, professional work or public service.',
       tags: ['Honorary Doctorate', 'Honorary Professorship'],
-      ctaLabel: 'Explore Pathway',
+      ctaLabel: 'Explore Recognition',
       targetPage: 'honorary-overview',
     },
     {
       id: 'executive-certifications',
       icon: 'check',
-      title: 'Executive Certifications',
+      title: 'Professional Certificate Programmes',
       description:
-        'Compact, credential-focused programs designed for career mobility, AI-era capability, and leadership depth — built for working professionals.',
-      tags: ['Executive AI Certificate', 'Leadership Certificate', 'Corporate Learning'],
-      ctaLabel: 'Explore Pathway',
+        'Develop specialist knowledge and practical capabilities through focused learning programmes for modern business and leadership roles.',
+      tags: [
+        'Executive AI Certificate',
+        'Leadership Certificate',
+        'Corporate Learning',
+      ],
+      ctaLabel: 'View Certificate Options',
       targetPage: 'agentic-ai',
     },
   ],
 };
 
 export const PARTNERSHIP_STANDARDS = {
-  eyebrow: 'INSTITUTIONAL PARTNERSHIPS',
-  title: 'A partnership that exists only on a website is not a partnership',
+  sectionEyebrow: 'OUR APPROACH',
+  sectionTitle: 'Meaningful Academic Connections Beyond University Names',
+  sectionSubtitle:
+    'Choosing an institution involves more than looking at its name or location. HazelBridge encourages applicants to understand the programme structure, institutional background and recognition requirements before moving forward.',
+  eyebrow: 'OUR PARTNERSHIP APPROACH',
+  title: 'The Right Institution Makes a Difference',
   paragraphs: [
-    'Every institution in the HazelBridge Education network is reviewed for international standing, country-level academic registration, accreditation body affiliations, and the professional suitability of their awards. If a partnership cannot serve the professionals we guide, it is not maintained.',
-    'Our institutional relationships are built on programme delivery, candidate welfare, and long-term recognition value — not on name recognition or logo visibility.',
+    'A suitable academic programme should support your professional direction and meet your learning expectations. We focus on helping applicants understand their choices rather than simply presenting university names.',
   ],
   cards: [
     {
-      id: 'beyond-marketing',
-      title: 'Beyond Marketing Relationships',
+      id: 'programme-understanding',
+      title: 'Programme Understanding',
       description:
-        'Partnerships are structured around real programme delivery and candidate outcomes — not logo licensing or institutional name-dropping.',
+        'Learn about course structure, academic expectations and the learning approach before applying.',
     },
     {
-      id: 'country-compatibility',
-      title: 'Country-Level Compatibility',
+      id: 'recognition-information',
+      title: 'Recognition Information',
       description:
-        "Each institution's awards are reviewed against the recognition norms of the professional's home country and target professional market.",
+        "Understand the institution's credentials, relevant affiliations and country-specific recognition considerations.",
     },
     {
-      id: 'industry-signal',
-      title: 'Industry Signal Value',
+      id: 'professional-relevance',
+      title: 'Professional Relevance',
       description:
-        'A credential is only as strong as how it is perceived by the industries, employers, and peers that matter to the professional holding it.',
+        'Explore how a programme connects with your career experience and future professional plans.',
     },
     {
-      id: 'sustained-review',
-      title: 'Sustained Suitability Review',
+      id: 'ongoing-evaluation',
+      title: 'Ongoing Evaluation',
       description:
-        'Institutional partnerships are maintained only when they continue to serve the professionals we guide. If the relationship no longer delivers, it is reassessed.',
+        'Review available institutional information and programme suitability before making an academic commitment.',
     },
   ],
 };
 
 export const PARTNER_PROCESS = {
-  eyebrow: 'PROCESS',
-  title: 'How academic recognition works at HazelBridge Education',
+  eyebrow: 'YOUR ACADEMIC JOURNEY',
+  title: 'Your Journey From Enquiry to Enrolment',
   subtitle:
-    'A structured, consultation-led process that ensures every professional is matched to the right institution and pathway before any commitment is made.',
+    'HazelBridge follows a clear guidance process to help applicants understand their options, review admission requirements and prepare for their chosen academic programme.',
   steps: [
     {
       step: 1,
-      title: 'Initial Consultation',
+      title: 'Personal Consultation',
       description:
-        'A detailed conversation to understand your professional background, career goals, and eligibility for academic recognition pathways.',
+        'Share your educational background, professional experience and what you want to achieve through further study.',
     },
     {
       step: 2,
-      title: 'Eligibility Assessment',
+      title: 'Profile & Eligibility Review',
       description:
-        'We review your academic history, professional record, and target outcomes against program criteria and partner institution requirements.',
+        'Your qualifications and experience are reviewed against the relevant programme and institution requirements.',
     },
     {
       step: 3,
-      title: 'Institution Matching',
+      title: 'Programme Selection',
       description:
-        'Based on your profile, we identify the most appropriate partner institution and recognition pathway for your specific situation.',
+        'Explore suitable institutions and identify an academic route that matches your background and career direction.',
     },
     {
       step: 4,
-      title: 'Guided Enrollment',
+      title: 'Application Assistance',
       description:
-        'Structured next steps, documentation guidance, and continued support through to program start and beyond enrollment.',
+        'Receive guidance with application steps, required documents and the next stages of the admission process.',
     },
   ],
 };
 
 export const CREDIBILITY_STANDARDS = {
-  eyebrow: 'CREDIBILITY STANDARDS',
-  title: 'Transparency before enrollment — always',
+  eyebrow: 'CLEAR INFORMATION. CONFIDENT DECISIONS.',
+  title: 'Understand Your Options Before You Apply',
   subtitle:
-    'HazelBridge Education does not recommend any institution or pathway until a thorough eligibility review has been completed. Every professional receives an honest assessment of what a credential will mean in their specific regional and professional context.',
-  ctaLabel: 'Book Eligibility Review',
+    'Academic decisions deserve proper attention. HazelBridge encourages applicants to review programme details, institutional information and eligibility conditions before choosing a university or qualification.',
+  ctaLabel: 'Book Your Consultation',
   cards: [
     {
-      id: 'institution-review',
-      title: 'Institution Review',
+      id: 'institution-details',
+      title: 'Institution Details',
       description:
-        'Every partner institution is assessed for international recognition and accreditation standing.',
+        'Review available information about the university, its location and academic offerings.',
     },
     {
-      id: 'regional-guidance',
-      title: 'Regional Guidance',
+      id: 'recognition-guidance',
+      title: 'Recognition Guidance',
       description:
-        'Recognition norms vary by country. We advise on what works where, before you commit.',
+        'Learn how academic recognition requirements can differ across countries and professional sectors.',
     },
     {
-      id: 'eligibility-first',
-      title: 'Eligibility First',
+      id: 'admission-requirements',
+      title: 'Admission Requirements',
       description:
-        'No program is recommended without reviewing your background, goals, and fit.',
+        'Understand the qualifications, experience and documents needed for your selected programme.',
     },
     {
-      id: 'honest-assessment',
-      title: 'Honest Assessment',
+      id: 'clear-programme-info',
+      title: 'Clear Programme Information',
       description:
-        'If a pathway is not suitable, we say so clearly — and help find a better fit.',
+        'Get a better understanding of programme expectations, available options and important conditions before enrolling.',
     },
   ],
 };
 
 export const PARTNER_UNIVERSITIES_FAQ = {
-  eyebrow: 'FAQ',
-  title: 'Questions about university partnerships and recognition',
+  eyebrow: 'HELPFUL INFORMATION',
+  title: 'Common Questions About Universities and Academic Programmes',
+  subtitle:
+    'Find answers to common questions about international universities, programme selection, academic recognition and the admission process.',
   items: [
     {
       id: 'pu-faq-1',
-      question: "Are HazelBridge Education's partner universities globally accredited?",
+      question: 'How can I explore universities through HazelBridge?',
       answer:
-        'Partner institutions hold jurisdiction-specific registrations, academic licences, or quality accreditations relevant to their country and programme model — such as WASC, HLC, EduQua, French Ministry registration, Florida CIE licensure, EAHEA, QAHE, AACSB, ACBSP, or IACBE affiliations. During consultation, we walk through the exact standing of each university for your target country and goals.',
+        'You can browse the available university profiles and learn about their academic programmes, locations and study options. Our team can also help you understand which opportunities may match your background.',
     },
     {
       id: 'pu-faq-2',
-      question: 'What is the difference between an honorary and an earned doctorate?',
+      question: 'Are all international universities recognised in every country?',
       answer:
-        'An earned doctorate (such as a DBA, PhD, DCS, or Ed.D.) requires formal academic admission, structured coursework or research milestones, and an original doctoral dissertation or capstone. An honorary doctorate or professorship is an institutional distinction conferred in recognition of significant professional, entrepreneurial, or societal achievement rather than a taught academic research degree.',
+        'No. Recognition requirements can vary depending on the country, institution and purpose of the qualification. It is important to check the relevant education authority and professional requirements before applying.',
     },
     {
       id: 'pu-faq-3',
-      question: 'How does HazelBridge Education verify the legitimacy of partner institutions?',
+      question: 'What is the difference between a DBA and a PhD?',
       answer:
-        'Each partner university is evaluated against its regulatory registrations, accreditation bodies, degree-granting authority, programme delivery track record, and industry recognition value across our key regions before being recommended to candidates.',
+        'A DBA generally focuses on applying business knowledge and research to professional challenges. A PhD usually involves original research that contributes to an academic field. Both have different academic objectives and admission requirements.',
     },
     {
       id: 'pu-faq-4',
-      question: 'Will a credential from a partner university be recognised for employment?',
+      question: 'Can working professionals apply for international programmes?',
       answer:
-        'Recognition depends on the country, sector, employer type, and specific credential selected. Before enrollment, our advisers review your target market — whether corporate leadership, consulting, board advisory, or academia — and provide transparent guidance on where and how each credential carries standing.',
+        'Many institutions offer programmes designed for experienced professionals. However, admission depends on the specific qualification, work experience and entry conditions of the selected institution.',
     },
     {
       id: 'pu-faq-5',
-      question: "Which countries do HazelBridge Education's university programs serve?",
+      question: 'Does HazelBridge help with university applications?',
       answer:
-        'HazelBridge Education supports working professionals across 18+ countries spanning Europe, the Americas, Asia-Pacific, and the Middle East & Africa, connecting learners with partner institutions across the United States, Switzerland, the United Kingdom, France, Belgium, Canada, and India.',
+        'Yes. HazelBridge provides guidance with programme selection, eligibility information, application preparation and the admission process, depending on the services available for each programme.',
+    },
+    {
+      id: 'pu-faq-6',
+      question: "Which countries are covered by HazelBridge's university network?",
+      answer:
+        'The university network includes institutions across countries such as the United States, United Kingdom, Switzerland, Belgium, France, Canada and India. Programme availability depends on the institution and selected academic pathway.',
     },
   ],
+};
+
+export const PARTNER_UNIVERSITIES_FINAL_CTA = {
+  eyebrow: 'YOUR NEXT ACADEMIC STEP',
+  title: 'Take the Next Step Towards Your Academic Goals',
+  subtitle:
+    'Explore international universities, understand your study options and find a programme that supports your professional ambitions. Connect with HazelBridge to begin your academic journey with the right information.',
+  primaryLabel: 'Book a Consultation',
+  secondaryLabel: 'Explore Programmes',
+  bgImage: campusBackdrop,
 };
