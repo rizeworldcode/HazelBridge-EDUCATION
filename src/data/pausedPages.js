@@ -9,6 +9,9 @@
  * (or set `PAUSED_PAGES = []`) and update `PROJECT_FLOW.md`.
  */
 export const PAUSED_PAGES = [
+  // Honorary Doctorate (London School of Business & Science)
+  'lsbs-honorary',
+
   // Core Doctoral (Florida Coastal University, Sabal University)
   'florida-coastal-dba',
   'dcs',
@@ -36,6 +39,10 @@ const INSTITUTION_PAGES = [
     pages: ['florida-coastal-dba', 'dcs', 'edd'],
   },
   { pattern: /\bsabal\b/i, pages: ['sabal-dba', 'sabal-edd'] },
+  {
+    pattern: /\b(lsbs|london school of business(?:\s*(?:&|and)\s*science)?)\b/i,
+    pages: ['lsbs-honorary'],
+  },
   {
     pattern: /\b(iiit|iim udaipur|waterloo|esgci|golden gate|ggu|ssbm|edgewood|rushford|upgrad)\b/i,
     pages: [

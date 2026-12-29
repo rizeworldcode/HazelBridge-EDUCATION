@@ -154,7 +154,7 @@ Reuse existing sections inside `src/sections/` and pass the exact expected prop 
 | **PhD** | Dunster Business School PhD | `dunster-phd` | `/doctoral/dunster-phd` | `DunsterPhdPage` | Done |
 | **Honorary Doctorate** | Kennedy University | `kennedy-honorary` | `/doctoral/kennedy-honorary` | `KennedyHonoraryPage` | Done |
 | **Honorary Doctorate** | Dunster Business School | `dunster-honorary` | `/doctoral/dunster-honorary` | `DunsterHonoraryPage` | Done |
-| **Honorary Doctorate** | London School of Business & Science | `lsbs-honorary` | `/doctoral/lsbs-honorary` | `LsbsHonoraryPage` | Done |
+| **Honorary Doctorate** | London School of Business & Science | `lsbs-honorary` | `/doctoral/lsbs-honorary` | `LsbsHonoraryPage` | Paused |
 | **Overview** | All DBA Programs | `all-dba` | `/doctoral/dba` | `AllDbaPage` | Done |
 | **Overview** | All PhD Programs | `all-phd` | `/doctoral/phd` | `AllPhdPage` | Done |
 | **Overview** | Honorary Recognition | `honorary-overview` | `/doctoral/honorary` | `HonoraryOverviewPage` | Done |
@@ -192,6 +192,7 @@ Reuse existing sections inside `src/sections/` and pass the exact expected prop 
 
 | Page Name | `pageId` | Original Route | Category / Original Locations | Paused Date | Status |
 | --- | --- | --- | --- | --- | --- |
+| LSBS Honorary Doctorate | `lsbs-honorary` | `/doctoral/lsbs-honorary` | Doctoral → Honorary Doctorate, Honorary Institutions, Partner Universities, Footer Honorary, Home Marquee/Network | 2026-12-29 | Paused |
 | LSMT DBA | `lsmt-dba` | `/doctoral/lsmt-dba` | Doctoral → DBA, All DBA, Partner Universities, Footer DBA, Home Hero/Marquee/Network | 2026-12-16 | Paused |
 | EIMT DBA | `eimt-dba` | `/doctoral/eimt-dba` | Doctoral → DBA, All DBA, Partner Universities, Footer DBA, Home Hero/Marquee/Network | 2026-12-16 | Paused |
 | Birchwood DBA | `birchwood-dba` | `/doctoral/birchwood-dba` | Doctoral → DBA, All DBA, Partner Universities, Footer DBA, Home Hero/Marquee/Network | 2026-12-16 | Paused |

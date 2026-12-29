@@ -1,4 +1,5 @@
 import { NETWORK_STATS, UNIVERSITY_PARTNERS } from '../../data/networkData';
+import { isUniversityPaused } from '../../data/pausedPages';
 import CoralRibbonDecor from '../../components/CoralRibbonDecor/CoralRibbonDecor';
 import UniversityLogoImg from '../../components/UniversityLogoImg/UniversityLogoImg';
 import './AcademicNetwork.css';
@@ -36,10 +37,17 @@ function GeometricStarDivider() {
  * full-width horizontal partner university marquee.
  */
 export default function AcademicNetwork() {
+  const activePartners = UNIVERSITY_PARTNERS.filter(
+    (partner) => !isUniversityPaused(partner.id) && !isUniversityPaused(partner.name)
+  );
   const repeatedPartners =
-    UNIVERSITY_PARTNERS.length === 1
-      ? Array(4).fill(UNIVERSITY_PARTNERS[0])
-      : [...UNIVERSITY_PARTNERS, ...UNIVERSITY_PARTNERS];
+    activePartners.length === 0
+      ? []
+      : activePartners.length === 1
+        ? Array(4).fill(activePartners[0])
+        : activePartners.length === 2
+          ? [...activePartners, ...activePartners, ...activePartners, ...activePartners]
+          : [...activePartners, ...activePartners];
 
   return (
     <section id="network" className="network">
@@ -81,26 +89,28 @@ export default function AcademicNetwork() {
         </div>
       </div>
 
-      <div className="network__marquee" aria-label="Partner universities">
-        <div className="network__track">
-          {repeatedPartners.map((partner, idx) => (
-            <div key={`${partner.id}-${idx}`} className="network__ticker-item">
-              <GeometricStarDivider />
-              <UniversityLogoImg
-                candidates={[partner.id, partner.name, partner.badge]}
-                size="md"
-              />
-              <span
-                className={`network__ticker-name ${
-                  idx % 2 === 1 ? 'network__ticker-name--coral' : ''
-                }`}
-              >
-                {partner.name}
-              </span>
-            </div>
-          ))}
+      {repeatedPartners.length > 0 && (
+        <div className="network__marquee" aria-label="Partner universities">
+          <div className="network__track">
+            {repeatedPartners.map((partner, idx) => (
+              <div key={`${partner.id}-${idx}`} className="network__ticker-item">
+                <GeometricStarDivider />
+                <UniversityLogoImg
+                  candidates={[partner.id, partner.name, partner.badge]}
+                  size="md"
+                />
+                <span
+                  className={`network__ticker-name ${
+                    idx % 2 === 1 ? 'network__ticker-name--coral' : ''
+                  }`}
+                >
+                  {partner.name}
+                </span>
+              </div>
+            ))}
+          </div>
         </div>
-      </div>
+      )}
     </section>
   );
 }

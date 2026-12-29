@@ -172,7 +172,11 @@ export default function UniversityPartnersCarousel({ data, surface = false }) {
           <p className="uni-partners__subtitle">{data.subtitle}</p>
         </div>
 
-        <div className="uni-partners__grid">
+        <div
+          className={`uni-partners__grid ${
+            visibleCards.length <= 2 ? 'uni-partners__grid--two' : ''
+          }`.trim()}
+        >
           {visibleCards.map((card) => (
             <article
               key={card.id}
@@ -241,7 +245,7 @@ export default function UniversityPartnersCarousel({ data, surface = false }) {
             </div>
 
             <div className="uni-partners__dots" aria-hidden="true">
-              {data.cards.map((card, idx) => {
+              {activeCards.map((card, idx) => {
                 const isActive = idx >= startIndex && idx < endNum;
                 return (
                   <button

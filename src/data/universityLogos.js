@@ -1,3 +1,5 @@
+import { isUniversityPaused } from './pausedPages';
+
 /**
  * Centralized mapping of partner universities and institutions to real logo assets
  * located in `/public/logo/`.
@@ -182,7 +184,7 @@ export function getUniversityLogo(...candidates) {
     if (!candidate || typeof candidate !== 'string') continue;
     const normalized = candidate.trim().toLowerCase().replace(/\s+/g, ' ');
     const key = ALIAS_TO_KEY[normalized];
-    if (key && UNIVERSITY_LOGOS[key]) {
+    if (key && UNIVERSITY_LOGOS[key] && !isUniversityPaused(key)) {
       return UNIVERSITY_LOGOS[key];
     }
   }

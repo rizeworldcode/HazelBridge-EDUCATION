@@ -59,6 +59,7 @@ export default function HonoraryInstitutions({
   surface = false,
 }) {
   const { navigate } = useRouter();
+  const visibleCards = filterActiveItems(data.cards);
 
   return (
     <section
@@ -73,8 +74,12 @@ export default function HonoraryInstitutions({
           <p className="hon-inst__subtitle">{data.subtitle}</p>
         </div>
 
-        <div className="hon-inst__grid">
-          {filterActiveItems(data.cards).map((item) => (
+        <div
+          className={`hon-inst__grid ${
+            visibleCards.length <= 2 ? 'hon-inst__grid--two' : ''
+          }`.trim()}
+        >
+          {visibleCards.map((item) => (
             <article key={item.id} className="hon-inst__card">
               <div className="hon-inst__logo-wrap">
                 <InstitutionLogoBadge item={item} />
