@@ -54,9 +54,9 @@ export const IB_HOME_DATA = {
       ],
       consentLabel: 'Consent to be contacted by call or WhatsApp',
     },
-    submitLabel: 'Request a Callback',
+    submitLabel: 'Request a Callback on WhatsApp',
     successMessage:
-      'Thank you! Your callback request has been received. A HazelBridge advisor will reach out via call or WhatsApp shortly.',
+      'Opening WhatsApp with your query! If WhatsApp did not open automatically, click below:',
   },
   tracksBanner: {
     eyebrow: 'CAREER TRACKS',

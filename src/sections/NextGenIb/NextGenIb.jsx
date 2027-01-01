@@ -19,6 +19,7 @@ import {
   FolderIcon,
   GlobeIcon,
   MapPinIcon,
+  PhoneIcon,
   RocketIcon,
   SettingsGearIcon,
   ShieldIcon,
@@ -27,8 +28,12 @@ import {
   WhatsAppIcon,
 } from '../../components/Icons/Icons';
 import { useRouter } from '../../context/useRouter';
+import { CONTACT_PHONES } from '../../data/contactData';
 import { IB_SUBNAV_LINKS } from '../../data/nextGenIbData';
 import './NextGenIb.css';
+
+const PRIMARY_CONTACT_PHONE = CONTACT_PHONES[0]?.phone || '+91 9205278866';
+const WHATSAPP_NUMBER = PRIMARY_CONTACT_PHONE.replace(/\D/g, '');
 
 const ICON_MAP = {
   briefcase: BriefcaseIcon,
@@ -114,11 +119,11 @@ export function IbHomeHero({ hero, enquiryForm }) {
     track: enquiryForm.fields.tracks[0],
     consent: false,
   });
-  const [submitted, setSubmitted] = useState(false);
+  const [submittedUrl, setSubmittedUrl] = useState('');
 
   const handleChange = (event) => {
     const { name, value, type, checked } = event.target;
-    setSubmitted(false);
+    setSubmittedUrl('');
     setFormState((prev) => ({
       ...prev,
       [name]: type === 'checkbox' ? checked : value,
@@ -127,7 +132,23 @@ export function IbHomeHero({ hero, enquiryForm }) {
 
   const handleSubmit = (event) => {
     event.preventDefault();
-    setSubmitted(true);
+    const queryMessage = [
+      'Hello HazelBridge Team,',
+      'I would like to enquire about the NextGen Investment Banking Program.',
+      '',
+      `Name: ${formState.name.trim()}`,
+      `Email: ${formState.email.trim()}`,
+      `Phone: ${formState.phone.trim()}`,
+      `Preferred Track: ${formState.track}`,
+      `Call/WhatsApp Consent: ${formState.consent ? 'Yes' : 'No'}`,
+    ].join('\n');
+
+    const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(queryMessage)}`;
+    setSubmittedUrl(waUrl);
+    if (typeof window !== 'undefined') {
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+    }
+
     setFormState({
       name: '',
       email: '',
@@ -208,6 +229,13 @@ export function IbHomeHero({ hero, enquiryForm }) {
             <span className="ib-enquiry__eyebrow">{enquiryForm.eyebrow}</span>
             <h2 className="ib-enquiry__title">{enquiryForm.title}</h2>
             <p className="ib-enquiry__subtitle">{enquiryForm.subtitle}</p>
+            <a
+              href={`tel:${PRIMARY_CONTACT_PHONE.replace(/\s+/g, '')}`}
+              className="ib-enquiry__helpline"
+            >
+              <PhoneIcon />
+              <span>Counselor Desk: {PRIMARY_CONTACT_PHONE}</span>
+            </a>
           </div>
 
           <form className="ib-enquiry__form" onSubmit={handleSubmit}>
@@ -280,13 +308,22 @@ export function IbHomeHero({ hero, enquiryForm }) {
             </label>
 
             <button type="submit" className="btn-primary ib-enquiry__submit">
+              <WhatsAppIcon size={18} />
               <span>{enquiryForm.submitLabel}</span>
               <ArrowRightIcon />
             </button>
 
-            {submitted && (
+            {submittedUrl && (
               <div className="ib-enquiry__success" role="status">
-                {enquiryForm.successMessage}
+                <span>{enquiryForm.successMessage}</span>
+                <a
+                  href={submittedUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="ib-enquiry__success-link"
+                >
+                  Send Query on WhatsApp ({PRIMARY_CONTACT_PHONE}) →
+                </a>
               </div>
             )}
           </form>
@@ -948,7 +985,7 @@ export function IbAdmissionsSection({ routeSteps, investment }) {
                 <ArrowRightIcon />
               </button>
               <a
-                href="https://wa.me/919205278866"
+                href={`https://wa.me/${WHATSAPP_NUMBER}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="ib-fee-card__wa"
