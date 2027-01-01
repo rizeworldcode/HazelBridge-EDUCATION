@@ -1,5 +1,7 @@
+import { useEffect } from 'react';
 import { RouterProvider } from './context/RouterContext';
 import { useRouter } from './context/useRouter';
+import { IB_DEFAULT_TITLE, IB_SEO_TITLES } from './data/nextGenIbData';
 import { useScrollMotion } from './utils/useScrollMotion';
 import AboutPage from './pages/AboutPage';
 import AgenticAiPage from './pages/AgenticAiPage';
@@ -23,6 +25,10 @@ import GguGenAiDbaPage from './pages/GguGenAiDbaPage';
 import GguSfDbaPage from './pages/GguSfDbaPage';
 import HomePage from './pages/HomePage';
 import HonoraryOverviewPage from './pages/HonoraryOverviewPage';
+import IbAdmissionsPage from './pages/IbAdmissionsPage';
+import IbCareersPage from './pages/IbCareersPage';
+import IbCurriculumPage from './pages/IbCurriculumPage';
+import IbProgramPage from './pages/IbProgramPage';
 import IiitbIimuCtoPage from './pages/IiitbIimuCtoPage';
 import InvestmentBankingPage from './pages/InvestmentBankingPage';
 import KennedyDbaPage from './pages/KennedyDbaPage';
@@ -49,6 +55,10 @@ const PAGE_COMPONENTS = {
   'ai-business-leaders': AiBusinessLeadersPage,
   'corporate-training': CorporateTrainingPage,
   'investment-banking': InvestmentBankingPage,
+  'ib-program': IbProgramPage,
+  'ib-curriculum': IbCurriculumPage,
+  'ib-careers': IbCareersPage,
+  'ib-admissions': IbAdmissionsPage,
   'kennedy-dba': KennedyDbaPage,
   'dunster-dba': DunsterDbaPage,
   'florida-coastal-dba': FloridaCoastalDbaPage,
@@ -84,6 +94,11 @@ const PAGE_COMPONENTS = {
 function AppRoutes() {
   const { page } = useRouter();
   useScrollMotion(page);
+
+  useEffect(() => {
+    document.title = IB_SEO_TITLES[page] || IB_DEFAULT_TITLE;
+  }, [page]);
+
   const ActivePage = PAGE_COMPONENTS[page] || HomePage;
   return <ActivePage key={page} />;
 }

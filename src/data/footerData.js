@@ -30,6 +30,13 @@ export const FOOTER_DIRECTORY_GROUPS = [
     links: (NAV_LINKS.find((l) => l.label === 'Programs')?.items || []).map(toFooterLink),
   },
   {
+    id: 'investment-banking',
+    title: 'Investment Banking',
+    links: (NAV_LINKS.find((l) => l.label === 'Investment Banking')?.items || []).map(
+      toFooterLink,
+    ),
+  },
+  {
     id: 'dba',
     title: 'DBA Pathways',
     links: [findOverview('all-dba'), ...getDoctoralCategory('dba')].filter(Boolean),
@@ -72,6 +79,7 @@ export const FOOTER_EXPLORE_LINKS = [
   { label: 'Programs', href: '/', page: 'home', hash: '#programs' },
   { label: 'Universities', href: '/universities', page: 'partner-universities' },
   { label: 'Doctoral Pathways', href: '/doctoral/dba', page: 'all-dba' },
+  { label: 'Investment Banking', href: '/programs/investment-banking', page: 'investment-banking' },
   { label: 'HazelBridge Education x upGrad', href: '/programs/all-upgrad', page: 'all-upgrad' },
   { label: 'Honorary Recognition', href: '/doctoral/honorary', page: 'honorary-overview' },
   { label: 'AI & Technology', href: '/programs/agentic-ai', page: 'agentic-ai' },

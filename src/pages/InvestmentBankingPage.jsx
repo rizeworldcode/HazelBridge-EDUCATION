@@ -1,65 +1,48 @@
-import ibHeroImg from '../assets/edd-career.jpg';
-import Navbar from '../components/Navbar/Navbar';
-import {
-  AiTechHero,
-  AiTechLearners,
-  AiTechOutcomes,
-  AiTechOverview,
-  AiTechPractice,
-  AiTechTopics,
-} from '../sections/AiTechCourses/AiTechCourses';
-import Faq from '../sections/Faq/Faq';
-import NextStepCta from '../sections/NextStepCta/NextStepCta';
-import Footer from '../components/Footer/Footer';
 import FloatingActions from '../components/FloatingActions/FloatingActions';
+import Footer from '../components/Footer/Footer';
+import Navbar from '../components/Navbar/Navbar';
+import { IB_HOME_DATA } from '../data/nextGenIbData';
+import NextStepCta from '../sections/NextStepCta/NextStepCta';
 import {
-  IB_PAGE_CTA_DATA,
-  IB_PAGE_FAQ_DATA,
-  IB_PAGE_HERO_DATA,
-  IB_PAGE_LEARNERS_DATA,
-  IB_PAGE_OUTCOMES_DATA,
-  IB_PAGE_OVERVIEW_DATA,
-  IB_PAGE_PRACTICE_DATA,
-  IB_PAGE_TOPICS_DATA,
-} from '../data/investmentBankingData';
+  IbHomeHero,
+  IbIconCardGrid,
+  IbProjectsGrid,
+  IbSubnav,
+  IbTracksBand,
+} from '../sections/NextGenIb/NextGenIb';
 
 /**
- * Programme page for Investment Banking (route: /programs/investment-banking).
+ * NextGen Investment Banking overview page (route: /programs/investment-banking).
  */
 export default function InvestmentBankingPage() {
   return (
     <div id="top">
       <Navbar />
       <main>
-        <AiTechHero
-          data={IB_PAGE_HERO_DATA}
-          overviewId="ib-overview"
-          imageSrc={ibHeroImg}
-          imageAlt="Investment banking, corporate finance and global markets discussion"
+        <IbHomeHero
+          hero={IB_HOME_DATA.hero}
+          enquiryForm={IB_HOME_DATA.enquiryForm}
         />
-        <AiTechOverview
-          data={IB_PAGE_OVERVIEW_DATA}
-          sectionId="ib-overview"
+        <IbSubnav />
+        <IbTracksBand data={IB_HOME_DATA.tracksBanner} />
+        <IbIconCardGrid
+          data={IB_HOME_DATA.advantages}
+          dark={true}
         />
-        <AiTechTopics data={IB_PAGE_TOPICS_DATA} />
-        <AiTechOutcomes data={IB_PAGE_OUTCOMES_DATA} />
-        <AiTechLearners data={IB_PAGE_LEARNERS_DATA} />
-        <AiTechPractice data={IB_PAGE_PRACTICE_DATA} />
-        <Faq
-          eyebrow={IB_PAGE_FAQ_DATA.eyebrow}
-          title={IB_PAGE_FAQ_DATA.title}
-          subtitle={IB_PAGE_FAQ_DATA.subtitle}
-          items={IB_PAGE_FAQ_DATA.items}
-          surface={true}
+        <IbIconCardGrid
+          data={IB_HOME_DATA.skills}
+          surface={false}
+          cardTone="cream"
         />
+        <IbProjectsGrid data={IB_HOME_DATA.projects} surface={true} showCta={true} />
         <NextStepCta
-          eyebrow={IB_PAGE_CTA_DATA.eyebrow}
-          title={IB_PAGE_CTA_DATA.title}
-          subtitle={IB_PAGE_CTA_DATA.subtitle}
-          primaryLabel={IB_PAGE_CTA_DATA.primaryLabel}
-          primaryTarget={IB_PAGE_CTA_DATA.primaryTarget}
-          secondaryLabel={IB_PAGE_CTA_DATA.secondaryLabel}
-          secondaryTarget={IB_PAGE_CTA_DATA.secondaryTarget}
+          eyebrow={IB_HOME_DATA.closingCta.eyebrow}
+          title={IB_HOME_DATA.closingCta.title}
+          subtitle={IB_HOME_DATA.closingCta.subtitle}
+          primaryLabel={IB_HOME_DATA.closingCta.primaryLabel}
+          primaryTarget={IB_HOME_DATA.closingCta.primaryTarget}
+          secondaryLabel={IB_HOME_DATA.closingCta.secondaryLabel}
+          secondaryTarget={IB_HOME_DATA.closingCta.secondaryTarget}
         />
       </main>
       <Footer />

@@ -35,11 +35,46 @@ export const NAV_LINKS = [
         href: '/programs/corporate-training',
         page: 'corporate-training',
       },
+    ],
+  },
+  {
+    label: 'Investment Banking',
+    href: '/programs/investment-banking',
+    featuredHeader: {
+      eyebrow: 'NEXTGEN INVESTMENT BANKING',
+      description:
+        '9-month career-focused program combining valuation, AI workflows, global compliance, and a 3-month UBS internship track.',
+    },
+    items: [
       {
-        label: 'Investment Banking',
-        description: 'Corporate finance, valuation, M&A, and capital markets.',
+        label: 'Overview',
+        description: 'Learn the deal, command the AI, and explore career tracks.',
         href: '/programs/investment-banking',
         page: 'investment-banking',
+      },
+      {
+        label: 'Program Overview',
+        description: '9-month structure, global standards & HazelBridge comparison.',
+        href: '/investment-banking/program',
+        page: 'ib-program',
+      },
+      {
+        label: 'Curriculum',
+        description: 'Months 1–6 roadmap, 4 projects, 6 case studies & AI toolkit.',
+        href: '/investment-banking/curriculum',
+        page: 'ib-curriculum',
+      },
+      {
+        label: 'Internship & Careers',
+        description: 'Months 7–9 UBS internship track, roles & target employers.',
+        href: '/investment-banking/careers',
+        page: 'ib-careers',
+      },
+      {
+        label: 'Admissions, Fees & FAQs',
+        description: '4-step route in, ₹1,50,000 fee & student FAQs.',
+        href: '/investment-banking/admissions',
+        page: 'ib-admissions',
       },
     ],
   },
